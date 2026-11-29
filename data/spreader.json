@@ -1,55 +1,55 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T06:17:14.996Z",
-  "lede": "Counter-Strike 2 is the day's clearest cross-feed signal, turning up in two places with real money behind it: 1,206,781 concurrent players on Steam, and the PGL Major Singapore playoffs trading on Polymarket, where the Astralis versus Imperial match alone drew roughly $1.45M in 24-hour volume. Wikipedia went its own way, sending 385,182 readers to Joe Milton, its most-viewed article by a wide margin. The heavier story crossed Hacker News and Lemmy at once: a group of state attorneys general suing SpaceX's X and xAI over Grok generating child sexual abuse and non-consensual images.",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:16:59.413Z",
+  "lede": "Counter-Strike 2 owned the day from two directions at once: it topped Steam with 1,281,718 concurrent players, and its NIP versus MIBR match at the PGL Major in Singapore led Polymarket with about $1.8 million in 24-hour volume, the crowd leaning 61 percent toward MIBR. Wikipedia went its own way, handing wrestler Bronson Reed 705,423 views, roughly 2.7 times the next article. A magnitude 5.0 quake 5 km southwest of Manhattan Beach, California surfaced on both USGS and Hacker News, though the day's largest was a magnitude 6.7 near Yelizovo, Russia.",
   "throughlines": [
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "gist": "State attorneys general are suing SpaceX's X and xAI to stop Grok from producing child sexual abuse images and non-consensual sexual content; the filing surfaced on Hacker News and Lemmy the same day.",
+      "title": "5 km SW of Manhattan Beach, CA",
+      "gist": "A magnitude 5.0 earthquake 5 km southwest of Manhattan Beach, California registered on USGS and climbed Hacker News the same day.",
       "sources": [
         "hackernews",
-        "lemmy"
+        "usgs"
       ],
-      "url": "https://news.ycombinator.com/item?id=50670855",
+      "url": "https://news.ycombinator.com/item?id=50680175",
       "kind": "cluster",
-      "topic_id": "states-sue-spacex-to-stop-grok-from-generating-child-sex-ima",
+      "topic_id": "5-km-sw-of-manhattan-beach-ca",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#states-sue-spacex-to-stop-grok-from-generating-child-sex-ima"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#5-km-sw-of-manhattan-beach-ca"
     },
     {
-      "title": "Avengers: Doomsday",
-      "gist": "Marvel's next Avengers film is still climbing on Wikipedia while trailer breakdowns and TV spots crowd YouTube's charts.",
+      "title": "mike love",
+      "gist": "The name Mike Love surged on Bluesky and Google Trends at once, driven by tribute posts.",
       "sources": [
-        "wikipedia",
-        "youtube"
+        "bluesky",
+        "google-trends"
       ],
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
       "kind": "cluster",
-      "topic_id": "avengers-doomsday",
-      "phase": "climbing",
-      "days_seen": 3,
-      "first_seen": "2026-11-24",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
-    },
-    {
-      "title": "Counter-Strike 2",
-      "gist": "The PGL Major Singapore playoffs put Counter-Strike 2 at the top of Steam's live player counts and onto Polymarket's most-traded board on the same day.",
-      "sources": [
-        "polymarket",
-        "steam"
-      ],
-      "url": "https://store.steampowered.com/app/730",
-      "kind": "cluster",
-      "topic_id": "counter-strike-2",
+      "topic_id": "mike-love",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#mike-love"
+    },
+    {
+      "title": "Survivor Series: WarGames (2026)",
+      "gist": "WWE's Survivor Series: WarGames drew traffic on both Google Trends and Wikipedia, the same event that lifted Bronson Reed to the top of the page-view chart.",
+      "sources": [
+        "google-trends",
+        "wikipedia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+      "kind": "cluster",
+      "topic_id": "survivor-series-wargames-2026",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-11-29",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#survivor-series-wargames-2026"
     }
   ],
   "strength": 66,

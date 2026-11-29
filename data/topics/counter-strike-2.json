@@ -5,9 +5,9 @@
     "Counter-Strike 2"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-11-29",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "polymarket",
     "steam"
@@ -48,6 +48,37 @@
           "url": "https://store.steampowered.com/app/730",
           "rank": 1,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "signal": 1.42,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Counter-Strike 2",
+          "url": "https://store.steampowered.com/app/730",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
+          "url": "https://polymarket.com/event/cs2-nip-mibr-2026-11-29",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: TheMongolz vs FlyQuest (BO1) - PGL Major Singapore Stage 2",
+          "url": "https://polymarket.com/event/cs2-mglz-fly-2026-11-29",
+          "rank": 20,
+          "movement": "new"
         }
       ]
     }

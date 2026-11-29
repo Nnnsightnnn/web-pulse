@@ -1,0 +1,411 @@
+{
+  "source": "stackoverflow",
+  "label": "Stack Overflow — hot questions",
+  "fetched_at": "2026-11-29T06:16:17.651Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Subject: Hosting site \"velvet-tz\" — TLS handshake hangs/fails consistently (not an ISP/regional issue)",
+      "url": "https://stackoverflow.com/questions/80019280/subject-hosting-site-velvet-tz-tls-handshake-hangs-fails-consistently-not",
+      "score": -7,
+      "answers": 0,
+      "views": 26,
+      "tags": [
+        "firebase",
+        "ssl",
+        "hosting",
+        "firebase-hosting"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Error with wheel while trying to install pygame",
+      "url": "https://stackoverflow.com/questions/80019268/error-with-wheel-while-trying-to-install-pygame",
+      "score": 2,
+      "answers": 3,
+      "views": 55,
+      "tags": [
+        "python",
+        "windows",
+        "pip",
+        "pygame",
+        "setuptools"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "how to find record-breaking max temperatures with numpy masking",
+      "url": "https://stackoverflow.com/questions/80019272/how-to-find-record-breaking-max-temperatures-with-numpy-masking",
+      "score": 1,
+      "answers": 0,
+      "views": 33,
+      "tags": [
+        "numpy"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.js process?",
+      "url": "https://stackoverflow.com/questions/80019265/how-can-i-launch-a-gui-child-process-as-the-original-interactive-windows-user-fr",
+      "score": -1,
+      "answers": 0,
+      "views": 39,
+      "tags": [
+        "node.js",
+        "windows",
+        "child-process",
+        "named-pipes",
+        "windows-security"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID",
+      "url": "https://stackoverflow.com/questions/80019264/google-calendar-api-v3-secondary-calendar-returns-an-owner-acl-matching-its-ow",
+      "score": -4,
+      "answers": 0,
+      "views": 37,
+      "tags": [
+        "google-calendar-api",
+        "google-workspace"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "Generic-Type Linked Lists with void Pointers and memcpy",
+      "url": "https://stackoverflow.com/questions/80019187/generic-type-linked-lists-with-void-pointers-and-memcpy",
+      "score": 1,
+      "answers": 3,
+      "views": 147,
+      "tags": [
+        "c",
+        "pointers",
+        "linked-list",
+        "game-development",
+        "game-engine"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps",
+      "url": "https://stackoverflow.com/questions/80019241/gas-molecular-dynamics-particle-annihilation-despite-1fs-and-0-5fs-timesteps",
+      "score": 1,
+      "answers": 0,
+      "views": 80,
+      "tags": [
+        "python",
+        "numpy",
+        "pytorch",
+        "physics",
+        "chemistry"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "Is it undefined behavior if const member function changes *this through its argument?",
+      "url": "https://stackoverflow.com/questions/80019008/is-it-undefined-behavior-if-const-member-function-changes-this-through-its-argu",
+      "score": 8,
+      "answers": 4,
+      "views": 436,
+      "tags": [
+        "c++",
+        "language-lawyer",
+        "member-functions"
+      ],
+      "days_on": 2,
+      "prior_rank": 4,
+      "movement": "falling"
+    },
+    {
+      "rank": 9,
+      "title": "Apache can't follow symlink it has access to",
+      "url": "https://stackoverflow.com/questions/80019254/apache-cant-follow-symlink-it-has-access-to",
+      "score": -7,
+      "answers": 0,
+      "views": 41,
+      "tags": [
+        "linux",
+        "permissions",
+        "filesystems",
+        "apache2",
+        "symlink"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "C++ error: no matching function for call to ‘construct_at",
+      "url": "https://stackoverflow.com/questions/80019233/c-error-no-matching-function-for-call-to-construct-at",
+      "score": -4,
+      "answers": 0,
+      "views": 129,
+      "tags": [
+        "c++",
+        "game-engine"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Trying to write a console app in Kotlin, getting errors",
+      "url": "https://stackoverflow.com/questions/80019231/trying-to-write-a-console-app-in-kotlin-getting-errors",
+      "score": -7,
+      "answers": 1,
+      "views": 65,
+      "tags": [
+        "android-studio"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "AADSTS700213 \"No matching federated identity record found\" in GitHub Actions azure/login – which subject does GitHub send?",
+      "url": "https://stackoverflow.com/questions/80019248/aadsts700213-no-matching-federated-identity-record-found-in-github-actions-azu",
+      "score": -3,
+      "answers": 1,
+      "views": 53,
+      "tags": [
+        "azure",
+        "azure-active-directory",
+        "github-actions",
+        "openid-connect",
+        "azure-cli"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Is it possible to get a pointer to the current function using a macro in C?",
+      "url": "https://stackoverflow.com/questions/80019118/is-it-possible-to-get-a-pointer-to-the-current-function-using-a-macro-in-c",
+      "score": 7,
+      "answers": 4,
+      "views": 435,
+      "tags": [
+        "c",
+        "function",
+        "macros"
+      ],
+      "days_on": 2,
+      "prior_rank": 9,
+      "movement": "falling"
+    },
+    {
+      "rank": 14,
+      "title": "Why can I not git-ignore \"androidTestResultsUserPreferences.xml\"?",
+      "url": "https://stackoverflow.com/questions/80019247/why-can-i-not-git-ignore-androidtestresultsuserpreferences-xml",
+      "score": -6,
+      "answers": 0,
+      "views": 61,
+      "tags": [
+        "android-studio"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?",
+      "url": "https://stackoverflow.com/questions/80019232/why-do-my-training-and-testing-dataframes-have-different-columns-after-using-pd",
+      "score": 2,
+      "answers": 1,
+      "views": 76,
+      "tags": [
+        "python",
+        "pandas",
+        "machine-learning",
+        "scikit-learn"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Which is the best way to use Google Sans on my Android Compose app?",
+      "url": "https://stackoverflow.com/questions/80019200/which-is-the-best-way-to-use-google-sans-on-my-android-compose-app",
+      "score": -1,
+      "answers": 0,
+      "views": 46,
+      "tags": [
+        "android",
+        "material-ui",
+        "fonts",
+        "android-jetpack-compose",
+        "material-design"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo",
+      "url": "https://stackoverflow.com/questions/80019213/definesitemapschema-loop-image-error-nuxt-content-nuxt-seo",
+      "score": 1,
+      "answers": 1,
+      "views": 30,
+      "tags": [
+        "nuxt.js",
+        "nuxt-content"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "How to `git revert` with a dirty tree/unstaged changes?",
+      "url": "https://stackoverflow.com/questions/80019229/how-to-git-revert-with-a-dirty-tree-unstaged-changes",
+      "score": -4,
+      "answers": 0,
+      "views": 52,
+      "tags": [
+        "git",
+        "git-revert"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "CreateProcessWithTokenW fails with Access Denied",
+      "url": "https://stackoverflow.com/questions/80019185/createprocesswithtokenw-fails-with-access-denied",
+      "score": 0,
+      "answers": 1,
+      "views": 65,
+      "tags": [
+        "winapi",
+        "impersonation",
+        "createprocess"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "How to make an element ignore overflow:hidden property of a higher-level ancestor",
+      "url": "https://stackoverflow.com/questions/80019216/how-to-make-an-element-ignore-overflowhidden-property-of-a-higher-level-ancesto",
+      "score": 0,
+      "answers": 2,
+      "views": 81,
+      "tags": [
+        "html",
+        "css"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Converting any PDF to PDF/X-4 format in a FOSS workflow",
+      "url": "https://stackoverflow.com/questions/80019214/converting-any-pdf-to-pdf-x-4-format-in-a-foss-workflow",
+      "score": -1,
+      "answers": 0,
+      "views": 43,
+      "tags": [
+        "pdf",
+        "printing",
+        "open-source",
+        "ghostscript",
+        "cmyk"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "Heredoc Bash syntax with a redirection",
+      "url": "https://stackoverflow.com/questions/80019010/heredoc-bash-syntax-with-a-redirection",
+      "score": 3,
+      "answers": 3,
+      "views": 175,
+      "tags": [
+        "bash",
+        "heredoc"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "retrieving all comments on posts",
+      "url": "https://stackoverflow.com/questions/80019218/retrieving-all-comments-on-posts",
+      "score": -4,
+      "answers": 0,
+      "views": 61,
+      "tags": [
+        "laravel",
+        "vue.js"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "Understanding ESP32S3 progmem",
+      "url": "https://stackoverflow.com/questions/80019211/understanding-esp32s3-progmem",
+      "score": -2,
+      "answers": 0,
+      "views": 80,
+      "tags": [
+        "c++",
+        "esp32"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "After upgrade to Gradle 9.9.1, getting \"Supplied proguard configuration does not exist\" error for Flutter app",
+      "url": "https://stackoverflow.com/questions/80019203/after-upgrade-to-gradle-9-9-1-getting-supplied-proguard-configuration-does-not",
+      "score": 0,
+      "answers": 1,
+      "views": 67,
+      "tags": [
+        "android",
+        "flutter",
+        "gradle"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mike-love",
+  "name": "mike love",
+  "aliases": [
+    "mike love"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "bluesky",
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "bluesky",
+        "google-trends"
+      ],
+      "signal": 1.8909090909090909,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "mike love",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "R.I.P. Mike Love",
+          "url": "https://bsky.app/profile/kaiserbeamz.bsky.social/post/3n3geo2owik2n",
+          "rank": 11,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "winter-storm-warning",
+  "name": "winter storm warning",
+  "aliases": [
+    "winter storm warning"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "winter storm warning",
+          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

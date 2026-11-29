@@ -1,0 +1,44 @@
+{
+  "id": "5-km-sw-of-manhattan-beach-ca",
+  "name": "5 km SW of Manhattan Beach, CA",
+  "aliases": [
+    "5 km SW of Manhattan Beach, CA"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "usgs"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "hackernews",
+        "usgs"
+      ],
+      "signal": 1.126984126984127,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+          "url": "https://news.ycombinator.com/item?id=50680175",
+          "rank": 18,
+          "movement": "new"
+        },
+        {
+          "source": "usgs",
+          "title": "5 km SW of Manhattan Beach, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

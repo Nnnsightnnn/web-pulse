@@ -1,26 +1,370 @@
 {
-  "generated_at": "2026-11-28T06:15:00.000Z",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-29T06:16:59.413Z",
+  "date": "2026-11-29",
   "topics": [
+    {
+      "id": "mike-love",
+      "name": "mike love",
+      "aliases": [
+        "mike love"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "bluesky",
+        "google-trends"
+      ],
+      "signal": 1.891,
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
     {
       "id": "counter-strike-2",
       "name": "Counter-Strike 2",
       "aliases": [
         "Counter-Strike 2"
       ],
-      "phase": "new",
+      "phase": "holding",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "days_seen": 1,
+      "last_seen": "2026-11-29",
+      "days_seen": 2,
       "sources_seen": [
         "polymarket",
         "steam"
       ],
-      "signal": 1.35,
-      "url": "https://polymarket.com/event/cs2-ast10-imp11-2026-11-28",
+      "signal": 1.42,
+      "url": "https://store.steampowered.com/app/730",
       "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
       "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
       "researched_at": "2026-11-28T07:41:10.206Z",
+      "needs_research": false
+    },
+    {
+      "id": "5-km-sw-of-manhattan-beach-ca",
+      "name": "5 km SW of Manhattan Beach, CA",
+      "aliases": [
+        "5 km SW of Manhattan Beach, CA"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "usgs"
+      ],
+      "signal": 1.127,
+      "url": "https://news.ycombinator.com/item?id=50680175",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "bronson-reed",
+      "name": "Bronson Reed",
+      "aliases": [
+        "Bronson Reed"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "attention-kmart-shoppers-music-played-over-the-store-pa",
+      "name": "Attention Kmart shoppers – music played over the store PA",
+      "aliases": [
+        "Attention Kmart shoppers – music played over the store PA"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50684400",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "archaic-smile",
+      "name": "Archaic smile",
+      "aliases": [
+        "Archaic smile"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cat-exam-instructions",
+      "name": "cat exam instructions",
+      "aliases": [
+        "cat exam instructions"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.ndtv.com/education/cat-2026-live-updates-slot-1-2-3-students-reactions-paper-analysis-experts-feedback-difficulty-level-12391068",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "beating-floating-point-at-its-own-game-posit-arithmetic-pdf",
+      "name": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "aliases": [
+        "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50685334",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "survivor-series-wargames-2026",
+      "name": "Survivor Series: WarGames (2026)",
+      "aliases": [
+        "Survivor Series: WarGames (2026)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "wikipedia"
+      ],
+      "signal": 0.316,
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-part-1",
+      "name": "Ramayana: Part 1",
+      "aliases": [
+        "Ramayana: Part 1"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
+      "days_seen": 15,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
+      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
+      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
+      "researched_at": "2026-11-24T14:39:52.304Z",
+      "needs_research": false
+    },
+    {
+      "id": "1-fc-magdeburg",
+      "name": "1. fc magdeburg",
+      "aliases": [
+        "1. fc magdeburg"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.mdr.de/sport/sport-im-osten/video-sander-vor-cottbus-100.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "optimizing-rustc-s-next-trait-solver",
+      "name": "Optimizing Rustc's next trait solver",
+      "aliases": [
+        "Optimizing Rustc's next trait solver"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50641990",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
+      "days_seen": 9,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "raf-lakenheath",
+      "name": "raf lakenheath",
+      "aliases": [
+        "raf lakenheath"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "p-j-gallagher-comedian",
+      "name": "P. J. Gallagher (comedian)",
+      "aliases": [
+        "P. J. Gallagher (comedian)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "winter-storm-warning",
+      "name": "winter storm warning",
+      "aliases": [
+        "winter storm warning"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "elizabeth-holmes",
+      "name": "Elizabeth Holmes",
+      "aliases": [
+        "Elizabeth Holmes"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "jess-wilson",
+      "name": "Jess Wilson",
+      "aliases": [
+        "Jess Wilson"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -29,7 +373,7 @@
       "aliases": [
         "Joe Milton"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -49,7 +393,7 @@
       "aliases": [
         "pizza"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -69,7 +413,7 @@
       "aliases": [
         "Unkernel: Real Linux kernel, compiled to WebAssembly"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -89,7 +433,7 @@
       "aliases": [
         "Google's DeepCrossAttention achieves comparable model quality up to 3x faster"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -109,7 +453,7 @@
       "aliases": [
         "new zealand national cricket team vs india national cricket team"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -124,53 +468,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-28",
-      "days_seen": 8,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ramayana-part-1",
-      "name": "Ramayana: Part 1",
-      "aliases": [
-        "Ramayana: Part 1"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-28",
-      "days_seen": 14,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
-      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
-      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
-      "researched_at": "2026-11-24T14:39:52.304Z",
-      "needs_research": false
-    },
-    {
       "id": "the-balatro-timeline",
       "name": "The Balatro Timeline",
       "aliases": [
         "The Balatro Timeline"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -190,7 +493,7 @@
       "aliases": [
         "lotto"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -210,7 +513,7 @@
       "aliases": [
         "Mason Rudolph (American football)"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -230,7 +533,7 @@
       "aliases": [
         "mega millions winning numbers"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -245,32 +548,12 @@
       "needs_research": false
     },
     {
-      "id": "elizabeth-holmes",
-      "name": "Elizabeth Holmes",
-      "aliases": [
-        "Elizabeth Holmes"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "states-sue-spacex-to-stop-grok-from-generating-child-sex-ima",
       "name": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
       "aliases": [
         "States sue SpaceX to stop Grok from generating child sex images, revenge porn"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "days_seen": 1,
@@ -291,7 +574,7 @@
       "aliases": [
         "Ansel Adams"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-28",
       "days_seen": 3,
@@ -311,7 +594,7 @@
       "aliases": [
         "Avengers: Doomsday"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
       "days_seen": 3,
@@ -333,7 +616,7 @@
         "Aaron Rodgers was released by the Stealers?",
         "Aaron Rodgers"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-28",
       "days_seen": 3,
@@ -355,7 +638,7 @@
         "Grand Theft Auto VI",
         "Grand Theft Auto"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-28",
       "days_seen": 11,
@@ -835,7 +1118,7 @@
       "aliases": [
         "bangladesh vs south africa"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -855,7 +1138,7 @@
       "aliases": [
         "Matrix Multiplication is Θ(n^2.25) [pdf]"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -875,7 +1158,7 @@
       "aliases": [
         "Button Sounds – collection of professionally-recorded button clicks and presses"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -895,7 +1178,7 @@
       "aliases": [
         "royal derby hospital critical incident"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -915,7 +1198,7 @@
       "aliases": [
         "Models Can Communicate via Inference Servers Despite Being Sandboxed"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -935,7 +1218,7 @@
       "aliases": [
         "Ternary Bonsai 2.5 27B"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -956,7 +1239,7 @@
       "aliases": [
         "today gold rate delhi"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -976,7 +1259,7 @@
       "aliases": [
         "Moon"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
       "days_seen": 2,
@@ -996,7 +1279,7 @@
       "aliases": [
         "volkswagen ag"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -1016,7 +1299,7 @@
       "aliases": [
         "ben stiller"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
       "days_seen": 1,
@@ -1036,7 +1319,7 @@
       "aliases": [
         "The Hunger Games: Sunrise on the Reaping"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-25",
       "days_seen": 5,
@@ -1056,7 +1339,7 @@
       "aliases": [
         "Linux"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
       "days_seen": 2,
@@ -1076,7 +1359,7 @@
       "aliases": [
         "Blood"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
       "days_seen": 2,
@@ -1098,7 +1381,7 @@
         "Lean verification of the Riemann Hypothesis",
         "Masullo on the Riemann Hypothesis"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-25",
       "days_seen": 5,
@@ -1120,7 +1403,7 @@
       "aliases": [
         "Experience machine"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
       "days_seen": 2,
@@ -2284,211 +2567,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "hayden-panettiere",
-      "name": "hayden panettiere",
-      "aliases": [
-        "hayden panettiere"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://people.com/hayden-panettieres-mom-for-the-best-didnt-attend-celebration-life-12260317",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "java4shell-rce-in-openjdk-when-processing-base64",
-      "name": "Java4Shell: RCE in OpenJDK when processing Base64",
-      "aliases": [
-        "Java4Shell: RCE in OpenJDK when processing Base64"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50538240",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "screen-studio-4-0",
-      "name": "Screen Studio 4.0",
-      "aliases": [
-        "Screen Studio 4.0"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "product-hunt",
-        "stackoverflow"
-      ],
-      "signal": 0.445,
-      "url": "https://news.ycombinator.com/item?id=50537156",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "id-me-terms-required-for-irs-sign-in",
-      "name": "ID.me terms required for IRS sign-in",
-      "aliases": [
-        "ID.me terms required for IRS sign-in"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50540437",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "gpt-6-2-astra-and-sol",
-      "name": "GPT‑6.2 Astra and Sol",
-      "aliases": [
-        "GPT‑6.2 Astra and Sol"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50535230",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "sam-curran",
-      "name": "sam curran",
-      "aliases": [
-        "sam curran"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.iplt20.com/news/article/mohd-shami-and-m-siddharth-traded-to-rajasthan-royals-sam-curran-traded-to-lucknow-super-giants",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "taiwan-index",
-      "name": "taiwan index",
-      "aliases": [
-        "taiwan index"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.reuters.com/markets/europe/taiwan-stock-exchange-says-it-will-take-stabilisation-measures-if-needed-2026-11-16/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "jordan-cox",
-      "name": "jordan cox",
-      "aliases": [
-        "jordan cox"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.cricinfo.com/story/jordan-cox-embraces-all-formats-opportunity-1562937",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "2026-27-uefa-nations-league",
-      "name": "2026–27 UEFA Nations League",
-      "aliases": [
-        "2026–27 UEFA Nations League"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-18",
-      "days_seen": 2,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.129,
-      "url": "https://polymarket.com/event/uefa-champions-league-2027-champion-20260701202025549",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "mary-peltola-finally-closes-it-out-in-alaska-politics",
-      "name": "Mary Peltola finally closes it out in Alaska. #politics",
-      "aliases": [
-        "Mary Peltola finally closes it out in Alaska. #politics"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "mastodon-trending",
-        "polymarket"
-      ],
-      "signal": 0.09,
-      "url": "https://mastodon.social/@WarnerCrocker/117635325010179263",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "mike-love",
+    "counter-strike-2",
+    "5-km-sw-of-manhattan-beach-ca",
+    "bronson-reed"
+  ]
 }

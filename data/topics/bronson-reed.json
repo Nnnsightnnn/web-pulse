@@ -1,0 +1,35 @@
+{
+  "id": "bronson-reed",
+  "name": "Bronson Reed",
+  "aliases": [
+    "Bronson Reed"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Bronson Reed",
+          "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

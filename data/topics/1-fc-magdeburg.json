@@ -1,0 +1,35 @@
+{
+  "id": "1-fc-magdeburg",
+  "name": "1. fc magdeburg",
+  "aliases": [
+    "1. fc magdeburg"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "1. fc magdeburg",
+          "url": "https://www.mdr.de/sport/sport-im-osten/video-sander-vor-cottbus-100.html",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

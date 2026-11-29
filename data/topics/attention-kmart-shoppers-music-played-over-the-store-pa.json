@@ -1,0 +1,35 @@
+{
+  "id": "attention-kmart-shoppers-music-played-over-the-store-pa",
+  "name": "Attention Kmart shoppers – music played over the store PA",
+  "aliases": [
+    "Attention Kmart shoppers – music played over the store PA"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "url": "https://news.ycombinator.com/item?id=50684400",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
