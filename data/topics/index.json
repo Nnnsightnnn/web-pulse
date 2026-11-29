@@ -21,7 +21,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "counter-strike-2",
@@ -39,9 +39,9 @@
       ],
       "signal": 1.42,
       "url": "https://store.steampowered.com/app/730",
-      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
-      "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
-      "researched_at": "2026-11-28T07:41:10.206Z",
+      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
+      "researched_at": "2026-11-29T07:40:19.204Z",
       "needs_research": false
     },
     {
@@ -63,27 +63,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "bronson-reed",
-      "name": "Bronson Reed",
-      "aliases": [
-        "Bronson Reed"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "attention-kmart-shoppers-music-played-over-the-store-pa",
@@ -100,6 +80,26 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50684400",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bronson-reed",
+      "name": "Bronson Reed",
+      "aliases": [
+        "Bronson Reed"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -126,26 +126,6 @@
       "needs_research": false
     },
     {
-      "id": "cat-exam-instructions",
-      "name": "cat exam instructions",
-      "aliases": [
-        "cat exam instructions"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.ndtv.com/education/cat-2026-live-updates-slot-1-2-3-students-reactions-paper-analysis-experts-feedback-difficulty-level-12391068",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "beating-floating-point-at-its-own-game-posit-arithmetic-pdf",
       "name": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "aliases": [
@@ -160,6 +140,26 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50685334",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cat-exam-instructions",
+      "name": "cat exam instructions",
+      "aliases": [
+        "cat exam instructions"
+      ],
+      "phase": "new",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.ndtv.com/education/cat-2026-live-updates-slot-1-2-3-students-reactions-paper-analysis-experts-feedback-difficulty-level-12391068",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -184,27 +184,6 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ramayana-part-1",
-      "name": "Ramayana: Part 1",
-      "aliases": [
-        "Ramayana: Part 1"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-29",
-      "days_seen": 15,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
-      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
-      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
-      "researched_at": "2026-11-24T14:39:52.304Z",
       "needs_research": false
     },
     {
@@ -248,23 +227,24 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
+      "id": "ramayana-part-1",
+      "name": "Ramayana: Part 1",
       "aliases": [
-        ".xxx"
+        "Ramayana: Part 1"
       ],
       "phase": "holding",
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-29",
-      "days_seen": 9,
+      "days_seen": 15,
       "sources_seen": [
-        "wikipedia"
+        "wikipedia",
+        "youtube"
       ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
+      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
+      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
+      "researched_at": "2026-11-24T14:39:52.304Z",
       "needs_research": false
     },
     {
@@ -282,6 +262,26 @@
       ],
       "signal": 0.2,
       "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
+      "days_seen": 9,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2569,10 +2569,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "mike-love",
-    "counter-strike-2",
-    "5-km-sw-of-manhattan-beach-ca",
-    "bronson-reed"
-  ]
+  "research_queue": []
 }

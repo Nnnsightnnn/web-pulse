@@ -84,29 +84,48 @@
     }
   ],
   "explainer": {
-    "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
-    "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
+    "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+    "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
     "background": [
-      "The PGL Major Singapore runs from November 24 or 25 (sources differ) to December 13, 2026, with 32 teams and a prize pool of US$1,250,000. It is billed as the first CS2 Major in Southeast Asia.",
-      "Stage 1 was a 16-team Swiss event, and eight teams advanced. Stage 2 runs November 28 to December 1 with eight invited teams, including G2, THE ONE and Astralis, plus eight qualifiers, and eight teams advance to Stage 3.",
-      "Playoffs are December 10 to 13 at the Singapore Indoor Stadium, with best-of-three quarterfinals and semifinals and a best-of-five Grand Final."
+      "The Major is played in Singapore Indoor Stadium from 24 November to 13 December 2026. It has three Swiss stages followed by a four-day playoff from 10 to 13 December, with a best-of-5 final.",
+      "Stage 1 had 16 teams and the top eight advanced. In Stage 2, eight invited teams join those eight qualifiers, and the top eight move on to Stage 3. NIP and FlyQuest are listed as 3-0 in Stage 1."
     ],
     "sources": [
       {
-        "url": "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/",
-        "title": "PGL Singapore Major 2026: Format, Teams, Schedule and Opening Matches",
-        "fetched_at": "2026-11-28T07:41:10Z"
-      },
-      {
-        "url": "https://www.thekallang.com.sg/events/pgl-major-singapore-2026",
-        "title": "PGL Major Singapore 2026 (The Kallang)",
-        "fetched_at": "2026-11-28T07:41:10Z"
+        "url": "https://theloadout.com/pgl-major-singapore-2026",
+        "title": "PGL Major Singapore 2026 (The Loadout)",
+        "fetched_at": "2026-11-29T07:40:19Z"
       }
     ],
-    "researched_at": "2026-11-28T07:41:10.206Z",
-    "phase_at_research": "new",
+    "researched_at": "2026-11-29T07:40:19.204Z",
+    "phase_at_research": "holding",
     "engine": "ai"
   },
-  "explainer_history": [],
+  "explainer_history": [
+    {
+      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
+      "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
+      "background": [
+        "The PGL Major Singapore runs from November 24 or 25 (sources differ) to December 13, 2026, with 32 teams and a prize pool of US$1,250,000. It is billed as the first CS2 Major in Southeast Asia.",
+        "Stage 1 was a 16-team Swiss event, and eight teams advanced. Stage 2 runs November 28 to December 1 with eight invited teams, including G2, THE ONE and Astralis, plus eight qualifiers, and eight teams advance to Stage 3.",
+        "Playoffs are December 10 to 13 at the Singapore Indoor Stadium, with best-of-three quarterfinals and semifinals and a best-of-five Grand Final."
+      ],
+      "sources": [
+        {
+          "url": "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/",
+          "title": "PGL Singapore Major 2026: Format, Teams, Schedule and Opening Matches",
+          "fetched_at": "2026-11-28T07:41:10Z"
+        },
+        {
+          "url": "https://www.thekallang.com.sg/events/pgl-major-singapore-2026",
+          "title": "PGL Major Singapore 2026 (The Kallang)",
+          "fetched_at": "2026-11-28T07:41:10Z"
+        }
+      ],
+      "researched_at": "2026-11-28T07:41:10.206Z",
+      "phase_at_research": "new",
+      "engine": "ai"
+    }
+  ],
   "needs_research": false
 }
