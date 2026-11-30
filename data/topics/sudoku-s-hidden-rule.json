@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A blog post argues that sudoku solvers can use the unstated rule that a valid puzzle has exactly one solution to make deductions such as Unique Rectangles and Bivalue Universal Graves.",
+    "why_now": "The post reached the top of Hacker News on November 30, 2026, where commenters debated whether relying on uniqueness is legitimate.",
+    "background": [
+      "The author explains that a deadly pattern is a layout of cells that would allow two solutions. Because a valid puzzle has only one, such a pattern cannot occur, which forces certain cells. In a Bivalue Universal Grave, every unfilled cell having two candidates would give two solutions, so one cell must hold a third candidate.",
+      "The Hacker News thread of 62 comments was split. Some commenters called the technique circular or said they want deductions that prove a solution, while others said they use it routinely. One commenter noted that the Cracking the Cryptic channel avoids uniqueness unless a puzzle's rules state it."
+    ],
+    "sources": [
+      {
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "title": "Sudoku's Hidden Rule",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50695539",
+        "title": "Sudoku's Hidden Rule | Hacker News",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      }
+    ],
+    "researched_at": "2026-11-30T07:41:27.662Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

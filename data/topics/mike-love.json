@@ -56,11 +56,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Mike Love, co-founder and longtime lead singer of the Beach Boys, died on November 28, 2026, at his home in Malibu, California, at age 85.",
+    "why_now": "News of his death spread on November 28 and 29, after months of reported health problems and cancelled Beach Boys concerts.",
+    "background": [
+      "His press representative, Katie Altman, confirmed the death in a statement to Variety. Reports say paramedics responded to a medical emergency in Malibu around 5 p.m. KCRA reports that no cause of death was disclosed, while Wikipedia's article states cardiac arrest.",
+      "Love co-founded the Beach Boys in 1961 with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine, and sang lead on most of the band's recordings. The band was inducted into the Rock and Roll Hall of Fame in 1988.",
+      "Wikipedia's timeline for 2026 says Bruce Johnston left the band in March, leaving Love as the only official member still touring. Love confirmed on October 22 that he was in a rehab facility, and the band cancelled its final 2026 concert on November 9."
+    ],
+    "sources": [
+      {
+        "url": "https://www.kcra.com/article/beach-boys-mike-love-dies/74555819",
+        "title": "Beach Boys cofounder Mike Love dies - KCRA",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mike_Love",
+        "title": "Mike Love - Wikipedia",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      }
+    ],
+    "researched_at": "2026-11-30T07:41:27.536Z",
+    "phase_at_research": "holding",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": false,
-  "research_skipped": {
-    "at": "2026-11-29T07:40:19.254Z",
-    "reason": "Could not open the BBC page and found no corroborating report of a death; unverified"
-  }
+  "needs_research": false
 }

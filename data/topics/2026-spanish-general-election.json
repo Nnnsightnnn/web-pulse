@@ -38,7 +38,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Spain held a general election on November 29, 2026, in which the conservative People's Party finished first and, with the far-right Vox, appears to hold a majority in the 350-seat Congress.",
+    "why_now": "Results were still being finalized on November 29 and 30, and the outcome ends Pedro Sánchez's time as prime minister if a PP-led government forms.",
+    "background": [
+      "With nearly all votes counted, Euronews reports the PP at 132 seats, the Socialists (PSOE) at 116 and Vox at 52. A majority is 176. Wikipedia's page lists slightly different totals (PP 134 seats), so exact figures may shift as counting finishes. Reports also differ on turnout.",
+      "Sánchez conceded defeat and said his party would return to government. PP leader Alberto Núñez Feijóo claimed a mandate for change without explicitly mentioning a coalition with Vox. Euronews says a far-right role in national government would be a first since Spain's transition to democracy."
+    ],
+    "sources": [
+      {
+        "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+        "title": "Spain's Popular Party wins election, secures majority with far-right Vox - Euronews",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+        "title": "2026 Spanish general election - Wikipedia",
+        "fetched_at": "2026-11-30T07:41:27Z"
+      }
+    ],
+    "researched_at": "2026-11-30T07:41:27.703Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

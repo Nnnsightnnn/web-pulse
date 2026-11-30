@@ -18,9 +18,9 @@
       ],
       "signal": 1.316,
       "url": "https://store.steampowered.com/app/730",
-      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
-      "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
-      "researched_at": "2026-11-28T07:41:10.206Z",
+      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
+      "researched_at": "2026-11-29T07:40:19.204Z",
       "needs_research": false
     },
     {
@@ -41,10 +41,10 @@
       ],
       "signal": 0.8,
       "url": "https://en.wikipedia.org/wiki/Mike_Love",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Mike Love, co-founder and longtime lead singer of the Beach Boys, died on November 28, 2026, at his home in Malibu, California, at age 85.",
+      "why_now": "News of his death spread on November 28 and 29, after months of reported health problems and cancelled Beach Boys concerts.",
+      "researched_at": "2026-11-30T07:41:27.536Z",
+      "needs_research": false
     },
     {
       "id": "shane-steichen",
@@ -61,10 +61,10 @@
       ],
       "signal": 0.8,
       "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Shane Steichen is the head coach of the Indianapolis Colts, who lost 34-30 to the New York Giants on November 29, 2026, in a game started by quarterback Anthony Richardson Sr.",
+      "why_now": "Steichen is drawing attention for the late quarterback change that put Richardson in the lineup in place of Daniel Jones.",
+      "researched_at": "2026-11-30T07:41:37.016Z",
+      "needs_research": false
     },
     {
       "id": "sudoku-s-hidden-rule",
@@ -81,10 +81,10 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50695539",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A blog post argues that sudoku solvers can use the unstated rule that a valid puzzle has exactly one solution to make deductions such as Unique Rectangles and Bivalue Universal Graves.",
+      "why_now": "The post reached the top of Hacker News on November 30, 2026, where commenters debated whether relying on uniqueness is legitimate.",
+      "researched_at": "2026-11-30T07:41:27.662Z",
+      "needs_research": false
     },
     {
       "id": "2026-spanish-general-election",
@@ -102,30 +102,9 @@
       ],
       "signal": 0.618,
       "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "survivor-series-wargames-2026",
-      "name": "Survivor Series: WarGames (2026)",
-      "aliases": [
-        "Survivor Series: WarGames (2026)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Spain held a general election on November 29, 2026, in which the conservative People's Party finished first and, with the far-right Vox, appears to hold a majority in the 350-seat Congress.",
+      "why_now": "Results were still being finalized on November 29 and 30, and the outcome ends Pedro Sánchez's time as prime minister if a PP-led government forms.",
+      "researched_at": "2026-11-30T07:41:27.703Z",
       "needs_research": false
     },
     {
@@ -163,6 +142,27 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50693649",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "survivor-series-wargames-2026",
+      "name": "Survivor Series: WarGames (2026)",
+      "aliases": [
+        "Survivor Series: WarGames (2026)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends",
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -250,26 +250,6 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-30",
-      "days_seen": 10,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "tv9-marathi-live",
       "name": "tv9 marathi live",
       "aliases": [
@@ -284,6 +264,26 @@
       ],
       "signal": 0.16,
       "url": "https://marathi.abplive.com/news/politics/delimitation-bill-ncp-supriya-sule-meeting-with-ncp-mps-in-delhi-sharad-pawar-rohit-pawar-marathi-news-1446679",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-30",
+      "days_seen": 10,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2612,10 +2612,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "mike-love",
-    "shane-steichen",
-    "sudoku-s-hidden-rule",
-    "2026-spanish-general-election"
-  ]
+  "research_queue": []
 }

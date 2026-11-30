@@ -29,7 +29,48 @@
       ]
     }
   ],
-  "explainer": null,
-  "explainer_history": [],
-  "needs_research": true
+  "explainer": {
+    "summary": "Shane Steichen is the head coach of the Indianapolis Colts, who lost 34-30 to the New York Giants on November 29, 2026, in a game started by quarterback Anthony Richardson Sr.",
+    "why_now": "Steichen is drawing attention for the late quarterback change that put Richardson in the lineup in place of Daniel Jones.",
+    "background": [
+      "According to ABC7 New York, Richardson was making his first start since December 22, 2024. The Colts scored 30 points, tying their season high, and running back Jonathan Taylor rushed for 133 yards. The team waived Daniel Jones on November 20.",
+      "The article asks why Steichen waited so long to change quarterbacks. Steichen defended the timing, saying the team made the change when it made it and that he likes Jones."
+    ],
+    "sources": [
+      {
+        "url": "https://abc7ny.com/post/anthony-richardson-makes-most-starting-nod-ignites-colts-offense-loss/20100895/",
+        "title": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss - ABC7 New York",
+        "fetched_at": "2026-11-30T07:41:36Z"
+      }
+    ],
+    "researched_at": "2026-11-30T07:41:37.016Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
+  "explainer_history": [
+    {
+      "summary": "Shane Steichen is the head coach of the Indianapolis Colts, who lost 34-30 to the New York Giants on November 29, 2026, in a game started by quarterback Anthony Richardson Sr.",
+      "why_now": "Steichen is drawing attention for the quarterback change that put Richardson in the lineup and for his game decisions in a late collapse.",
+      "background": [
+        "The Colts scored 30 points behind Richardson, tying their season high, in his first start since December 22, 2024. ESPN reports the Colts waived Daniel Jones on November 20, and the game plan leaned on Richardson's mobility.",
+        "Other reports say the Colts led by 10 in the fourth quarter before a Giants punt return for a touchdown. Coverage of the loss questioned Steichen's play calling, including a fourth-down decision near the Giants' goal line. Steichen defended the timing of the quarterback switch, saying the team made the change when it made it."
+      ],
+      "sources": [
+        {
+          "url": "https://abc7ny.com/post/anthony-richardson-makes-most-starting-nod-ignites-colts-offense-loss/20100895/",
+          "title": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss - ABC7 New York",
+          "fetched_at": "2026-11-30T07:41:27Z"
+        },
+        {
+          "url": "https://www.archysport.com/2026/11/anthony-richardson-sr-ignites-colts-offense-in-34-30-loss-to-giants/",
+          "title": "Anthony Richardson Sr. Ignites Colts Offense in 34-30 Loss to Giants",
+          "fetched_at": "2026-11-30T07:41:27Z"
+        }
+      ],
+      "researched_at": "2026-11-30T07:41:27.599Z",
+      "phase_at_research": "new",
+      "engine": "ai"
+    }
+  ],
+  "needs_research": false
 }
