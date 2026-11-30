@@ -1,0 +1,35 @@
+{
+  "id": "the-beach-boys",
+  "name": "The Beach Boys",
+  "aliases": [
+    "The Beach Boys"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "The Beach Boys",
+          "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

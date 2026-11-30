@@ -1,0 +1,35 @@
+{
+  "id": "sudoku-s-hidden-rule",
+  "name": "Sudoku's Hidden Rule",
+  "aliases": [
+    "Sudoku's Hidden Rule"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Sudoku's Hidden Rule",
+          "url": "https://news.ycombinator.com/item?id=50695539",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

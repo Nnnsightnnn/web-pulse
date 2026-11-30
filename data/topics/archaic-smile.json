@@ -5,9 +5,9 @@
     "Archaic smile"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-29",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-11-30",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Archaic_smile",
           "rank": 2,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Archaic smile",
+          "url": "https://en.wikipedia.org/wiki/Archaic_smile",
+          "rank": 8,
+          "movement": "falling"
         }
       ]
     }

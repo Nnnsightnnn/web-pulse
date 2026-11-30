@@ -1,0 +1,35 @@
+{
+  "id": "tv9-marathi-live",
+  "name": "tv9 marathi live",
+  "aliases": [
+    "tv9 marathi live"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "tv9 marathi live",
+          "url": "https://marathi.abplive.com/news/politics/delimitation-bill-ncp-supriya-sule-meeting-with-ncp-mps-in-delhi-sharad-pawar-rohit-pawar-marathi-news-1446679",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

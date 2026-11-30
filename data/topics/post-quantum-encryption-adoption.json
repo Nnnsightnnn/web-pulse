@@ -1,0 +1,35 @@
+{
+  "id": "post-quantum-encryption-adoption",
+  "name": "Post-quantum encryption adoption",
+  "aliases": [
+    "Post-quantum encryption adoption"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Post-quantum encryption adoption",
+          "url": "https://news.ycombinator.com/item?id=50693569",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

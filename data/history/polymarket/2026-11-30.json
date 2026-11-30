@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-11-30T06:16:29.233Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+      "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
+      "volume_24h": 1834996.3736620003,
+      "volume_total": 4435069.778157,
+      "liquidity": 172866.00382,
+      "yes_price": 0.0065,
+      "leader": {
+        "name": "No",
+        "price": 0.9935
+      },
+      "end_date": "2026-11-30T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 7,
+      "movement": "climbing"
+    },
+    {
+      "rank": 2,
+      "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+      "url": "https://polymarket.com/event/cs2-tl1-mibr-2026-11-30",
+      "volume_24h": 1527772.9507740003,
+      "volume_total": 1451143.0962850002,
+      "liquidity": 123039.3769,
+      "yes_price": 0.455,
+      "leader": {
+        "name": "MIBR",
+        "price": 0.545
+      },
+      "end_date": "2026-11-30T12:00:00Z",
+      "outcomes": [
+        "Liquid",
+        "MIBR"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+      "volume_24h": 860286.5779910003,
+      "volume_total": 15176075.322028998,
+      "liquidity": 1916900.4868,
+      "yes_price": 0.955,
+      "leader": {
+        "name": "Yes",
+        "price": 0.955
+      },
+      "end_date": "2026-12-09T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 4,
+      "title": "Will Sturm Graz win the 2026-27 UEFA Europa League Championship?",
+      "url": "https://polymarket.com/event/uefa-europa-league-2027-champion-20260701202403681",
+      "volume_24h": 599259.82,
+      "volume_total": 605822.508,
+      "liquidity": 26920.8939,
+      "yes_price": 0.002,
+      "leader": {
+        "name": "No",
+        "price": 0.998
+      },
+      "end_date": "2027-05-30T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
+      "url": "https://polymarket.com/event/cs2-one6-nemi1-2026-11-30",
+      "volume_24h": 380288.13489199994,
+      "volume_total": 264490.288946,
+      "liquidity": 115219.9786,
+      "yes_price": 0.395,
+      "leader": {
+        "name": "Nemiga",
+        "price": 0.605
+      },
+      "end_date": "2026-11-30T12:00:00Z",
+      "outcomes": [
+        "THE ONE",
+        "Nemiga"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 291888.879295,
+      "volume_total": 29187182.781078003,
+      "liquidity": 355981.12534,
+      "yes_price": 0.1155,
+      "leader": {
+        "name": "No",
+        "price": 0.8845
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Strait of Hormuz traffic returns to normal by November 30?",
+      "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-november-30-20260810151158765",
+      "volume_24h": 234991.45980200003,
+      "volume_total": 2732133.1019259994,
+      "liquidity": 454993.57114,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "Will AI solve the Riemann Hypothesis in 2026?",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+      "volume_24h": 234376.58099300007,
+      "volume_total": 1068477.3529509997,
+      "liquidity": 54595.8859,
+      "yes_price": 0.58,
+      "leader": {
+        "name": "Yes",
+        "price": 0.58
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 25,
+      "movement": "climbing"
+    },
+    {
+      "rank": 9,
+      "title": "Will Portland Trail Blazers win the 2027 NBA Finals?",
+      "url": "https://polymarket.com/event/nba-2027-champion",
+      "volume_24h": 223322.90721,
+      "volume_total": 1898205.9401510006,
+      "liquidity": 150019.80241,
+      "yes_price": 0.0435,
+      "leader": {
+        "name": "No",
+        "price": 0.9565
+      },
+      "end_date": "2027-07-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+      "url": "https://polymarket.com/event/2026-world-chess-championship-winner",
+      "volume_24h": 203893.093159,
+      "volume_total": 610523.8979869998,
+      "liquidity": 394428.8664,
+      "yes_price": 0.875,
+      "leader": {
+        "name": "Yes",
+        "price": 0.875
+      },
+      "end_date": "2027-01-01T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 11,
+      "title": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
+      "url": "https://polymarket.com/event/cs2-ast10-mglz-2026-11-30",
+      "volume_24h": 178370.160163,
+      "volume_total": 178315.16016300002,
+      "liquidity": 644021.6066,
+      "yes_price": 0.405,
+      "leader": {
+        "name": "TheMongolz",
+        "price": 0.595
+      },
+      "end_date": "2026-11-30T14:30:00Z",
+      "outcomes": [
+        "Astralis",
+        "TheMongolz"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
+      "url": "https://polymarket.com/event/cs2-fly-ef1-2026-11-30",
+      "volume_24h": 175804.497854,
+      "volume_total": 175804.49785400002,
+      "liquidity": 1071175.7353,
+      "yes_price": 0.375,
+      "leader": {
+        "name": "Eternal Fire",
+        "price": 0.625
+      },
+      "end_date": "2026-11-30T14:30:00Z",
+      "outcomes": [
+        "FlyQuest",
+        "Eternal Fire"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "volume_24h": 155831.96526099998,
+      "volume_total": 37034333.393154,
+      "liquidity": 175483.54478,
+      "yes_price": 0.0815,
+      "leader": {
+        "name": "No",
+        "price": 0.9185
+      },
+      "end_date": "2026-10-28T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 14,
+      "movement": "holding"
+    },
+    {
+      "rank": 14,
+      "title": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027",
+      "volume_24h": 154363.96330999996,
+      "volume_total": 426182.5341279999,
+      "liquidity": 20882.0904,
+      "yes_price": 0.525,
+      "leader": {
+        "name": "Yes",
+        "price": 0.525
+      },
+      "end_date": "2027-02-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Will Dallas Cowboys win the 2026 NFC East?",
+      "url": "https://polymarket.com/event/pro-football-nfc-east-champion",
+      "volume_24h": 151419.4938860001,
+      "volume_total": 495709.51915199996,
+      "liquidity": 47300.57807,
+      "yes_price": 0.0255,
+      "leader": {
+        "name": "No",
+        "price": 0.9745
+      },
+      "end_date": "2027-01-04T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Israel x Iran ceasefire continues through November 30?",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume_24h": 150718.82192199997,
+      "volume_total": 3489841.382601001,
+      "liquidity": 72545.12899,
+      "yes_price": 0.994,
+      "leader": {
+        "name": "Yes",
+        "price": 0.994
+      },
+      "end_date": "2026-11-30T20:29:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 24,
+      "movement": "climbing"
+    },
+    {
+      "rank": 17,
+      "title": "Will Club León FC win on 2026-11-29?",
+      "url": "https://polymarket.com/event/mex-caz-leo-2026-11-29",
+      "volume_24h": 148105.84518299997,
+      "volume_total": 147728.37683000002,
+      "liquidity": 349734.93296,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-11-30T03:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "volume_24h": 146559.196335,
+      "volume_total": 295056.038358,
+      "liquidity": 34073.8603,
+      "yes_price": 0.745,
+      "leader": {
+        "name": "Yes",
+        "price": 0.745
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
+      "url": "https://polymarket.com/event/next-prime-minister-of-sweden",
+      "volume_24h": 145528.79648000002,
+      "volume_total": 3582500.111332,
+      "liquidity": 51495.30205,
+      "yes_price": 0.991,
+      "leader": {
+        "name": "Yes",
+        "price": 0.991
+      },
+      "end_date": "2027-07-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 20,
+      "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-january-2027",
+      "volume_24h": 127959.87359100001,
+      "volume_total": 347611.272637,
+      "liquidity": 25205.1199,
+      "yes_price": 0.675,
+      "leader": {
+        "name": "Yes",
+        "price": 0.675
+      },
+      "end_date": "2027-02-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Will David Lisnard win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 123771.92298300001,
+      "volume_total": 9640243.846071001,
+      "liquidity": 396552.09445,
+      "yes_price": 0.2165,
+      "leader": {
+        "name": "No",
+        "price": 0.7835
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 22,
+      "title": "Spain General Election: PP + Vox Majority?",
+      "url": "https://polymarket.com/event/spain-general-election-pp-vox-majority",
+      "volume_24h": 123398.148216,
+      "volume_total": 324651.82337900007,
+      "liquidity": 43905.10122,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9995
+      },
+      "end_date": "2026-11-30T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 121709.237587,
+      "volume_total": 7611860.568741,
+      "liquidity": 127447.2163,
+      "yes_price": 0.2915,
+      "leader": {
+        "name": "No",
+        "price": 0.7085
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 24,
+      "title": "Will Anthropic announce bankruptcy by December 31, 2027?",
+      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+      "volume_24h": 118409.59023000002,
+      "volume_total": 2695013.956713,
+      "liquidity": 95080.1857,
+      "yes_price": 0.085,
+      "leader": {
+        "name": "No",
+        "price": 0.915
+      },
+      "end_date": "2028-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 25,
+      "title": "Will India win?",
+      "url": "https://polymarket.com/event/crint-nzl-ind-2026-11-26",
+      "volume_24h": 117979.03725199992,
+      "volume_total": 145471.10139399997,
+      "liquidity": 8325.81737,
+      "yes_price": 0.0705,
+      "leader": {
+        "name": "No",
+        "price": 0.9295
+      },
+      "end_date": "2026-12-03T22:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

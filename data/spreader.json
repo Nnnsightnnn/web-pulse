@@ -1,58 +1,51 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T06:16:59.413Z",
-  "lede": "Counter-Strike 2 owned the day from two directions at once: it topped Steam with 1,281,718 concurrent players, and its NIP versus MIBR match at the PGL Major in Singapore led Polymarket with about $1.8 million in 24-hour volume, the crowd leaning 61 percent toward MIBR. Wikipedia went its own way, handing wrestler Bronson Reed 705,423 views, roughly 2.7 times the next article. A magnitude 5.0 quake 5 km southwest of Manhattan Beach, California surfaced on both USGS and Hacker News, though the day's largest was a magnitude 6.7 near Yelizovo, Russia.",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:16:44.368Z",
+  "lede": "Two stories surfaced on two feeds at once today. Counter-Strike 2 held the top of Steam with 1,285,021 players online, while its PGL Major match, Liquid against MIBR, drew about $1.5 million in trading on Polymarket. The 2026 Spanish general election was the other crossover, ranking third on Wikipedia at 275,039 reads beside a prediction market that gives Pedro Sanchez under a 1% chance of becoming the next Prime Minister. On Wikipedia itself, Mike Love led everything with 428,230 views, just 1.1 times the runner-up.",
   "throughlines": [
     {
-      "title": "5 km SW of Manhattan Beach, CA",
-      "gist": "A magnitude 5.0 earthquake 5 km southwest of Manhattan Beach, California registered on USGS and climbed Hacker News the same day.",
+      "title": "2026 Spanish general election",
+      "gist": "The 2026 Spanish general election drew heavy attention on two feeds at once, ranking third on Wikipedia by reads while a prediction market priced Pedro Sanchez's chance of becoming the next Prime Minister at well under one percent.",
       "sources": [
-        "hackernews",
-        "usgs"
-      ],
-      "url": "https://news.ycombinator.com/item?id=50680175",
-      "kind": "cluster",
-      "topic_id": "5-km-sw-of-manhattan-beach-ca",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-11-29",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#5-km-sw-of-manhattan-beach-ca"
-    },
-    {
-      "title": "mike love",
-      "gist": "The name Mike Love surged on Bluesky and Google Trends at once, driven by tribute posts.",
-      "sources": [
-        "bluesky",
-        "google-trends"
-      ],
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-      "kind": "cluster",
-      "topic_id": "mike-love",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-11-29",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#mike-love"
-    },
-    {
-      "title": "Survivor Series: WarGames (2026)",
-      "gist": "WWE's Survivor Series: WarGames drew traffic on both Google Trends and Wikipedia, the same event that lifted Bronson Reed to the top of the page-view chart.",
-      "sources": [
-        "google-trends",
+        "polymarket",
         "wikipedia"
       ],
-      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
       "kind": "cluster",
-      "topic_id": "survivor-series-wargames-2026",
+      "topic_id": "2026-spanish-general-election",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#survivor-series-wargames-2026"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#2026-spanish-general-election"
+    },
+    {
+      "title": "Counter-Strike 2",
+      "gist": "Valve's competitive shooter stayed the most-played game on Steam at more than 1.28 million concurrent players, and its PGL Major Singapore matches also drew trading on Polymarket.",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "url": "https://store.steampowered.com/app/730",
+      "kind": "cluster",
+      "topic_id": "counter-strike-2",
+      "phase": "holding",
+      "days_seen": 3,
+      "first_seen": "2026-11-28",
+      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
+    },
+    {
+      "title": "elementalsouls/Claude-BugHunter",
+      "gist": "A Claude Code skill bundle for bug hunting and red-team work that has held the top of GitHub's trending list, adding about 1,200 stars today toward nearly 29,000 in total.",
+      "sources": [
+        "github"
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "single"
     }
   ],
-  "strength": 66,
+  "strength": 42,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

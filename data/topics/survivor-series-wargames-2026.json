@@ -5,9 +5,9 @@
     "Survivor Series: WarGames (2026)"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-29",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-11-30",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends",
     "wikipedia"
@@ -34,6 +34,22 @@
           "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis",
           "rank": 17,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Survivor Series: WarGames (2026)",
+          "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+          "rank": 2,
+          "movement": "climbing"
         }
       ]
     }

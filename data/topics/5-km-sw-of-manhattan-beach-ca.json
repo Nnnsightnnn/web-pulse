@@ -7,7 +7,7 @@
   "first_seen": "2026-11-29",
   "last_seen": "2026-11-29",
   "days_seen": 1,
-  "phase": "new",
+  "phase": "fading",
   "sources_seen": [
     "hackernews",
     "usgs"
@@ -40,9 +40,5 @@
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false,
-  "research_skipped": {
-    "at": "2026-11-29T07:40:19.294Z",
-    "reason": "USGS page content did not load and no outlet confirmed the M5.0 event"
-  }
+  "needs_research": false
 }
