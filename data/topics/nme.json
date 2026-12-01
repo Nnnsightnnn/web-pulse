@@ -1,0 +1,35 @@
+{
+  "id": "nme",
+  "name": "nme",
+  "aliases": [
+    "nme"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "nme",
+          "url": "https://www.bbc.com/news/articles/cjn50165p149o",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

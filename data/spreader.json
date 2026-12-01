@@ -1,27 +1,43 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T06:16:44.368Z",
-  "lede": "Two stories surfaced on two feeds at once today. Counter-Strike 2 held the top of Steam with 1,285,021 players online, while its PGL Major match, Liquid against MIBR, drew about $1.5 million in trading on Polymarket. The 2026 Spanish general election was the other crossover, ranking third on Wikipedia at 275,039 reads beside a prediction market that gives Pedro Sanchez under a 1% chance of becoming the next Prime Minister. On Wikipedia itself, Mike Love led everything with 428,230 views, just 1.1 times the runner-up.",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:16:41.400Z",
+  "lede": "Counter-Strike 2 was the day's clearest cross-feed story. It held first on Steam with 1,090,035 concurrent players, while a Stage 2 match of the PGL Major Singapore, Nemiga against MIBR, drew about $590,000 of 24-hour volume on Polymarket, with Nemiga favored at 62.5 percent. Hacker News spent the day on cryptography, where an assessment of Anthropic's findings on lattice cryptography topped the board at 488 points and a paper on quantum algorithms for lattices sat close behind. On Wikipedia, the most-read article was Mike Love, at 428,230 views.",
   "throughlines": [
     {
-      "title": "2026 Spanish general election",
-      "gist": "The 2026 Spanish general election drew heavy attention on two feeds at once, ranking third on Wikipedia by reads while a prediction market priced Pedro Sanchez's chance of becoming the next Prime Minister at well under one percent.",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "gist": "Kandinsky-ImageSR-2.0, an image super-resolution model from Kandinsky Lab, held a fifth day on Hugging Face's trending list.",
       "sources": [
-        "polymarket",
-        "wikipedia"
+        "huggingface",
+        "product-hunt"
       ],
-      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
-      "topic_id": "2026-spanish-general-election",
+      "topic_id": "kandinskylab-kandinsky-imagesr-2-0",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-01",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#2026-spanish-general-election"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#kandinskylab-kandinsky-imagesr-2-0"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "gist": "Advent of Puzzles, a Hacker News project offering 25 daily logic puzzles for December, surfaced as advent calendar searches climbed Google Trends.",
+      "sources": [
+        "google-trends",
+        "hackernews"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50708657",
+      "kind": "cluster",
+      "topic_id": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-01",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles"
     },
     {
       "title": "Counter-Strike 2",
-      "gist": "Valve's competitive shooter stayed the most-played game on Steam at more than 1.28 million concurrent players, and its PGL Major Singapore matches also drew trading on Polymarket.",
+      "gist": "Counter-Strike 2 held first on Steam at 1,090,035 players while its PGL Major Singapore run drew live betting on Polymarket, the Nemiga versus MIBR match running near $590,000 in 24-hour volume.",
       "sources": [
         "polymarket",
         "steam"
@@ -30,22 +46,13 @@
       "kind": "cluster",
       "topic_id": "counter-strike-2",
       "phase": "holding",
-      "days_seen": 3,
+      "days_seen": 4,
       "first_seen": "2026-11-28",
-      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
+      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
-    },
-    {
-      "title": "elementalsouls/Claude-BugHunter",
-      "gist": "A Claude Code skill bundle for bug hunting and red-team work that has held the top of GitHub's trending list, adding about 1,200 stars today toward nearly 29,000 in total.",
-      "sources": [
-        "github"
-      ],
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "kind": "single"
     }
   ],
-  "strength": 42,
+  "strength": 54,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

@@ -1,0 +1,35 @@
+{
+  "id": "poundland",
+  "name": "poundland",
+  "aliases": [
+    "poundland"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "poundland",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko",
+          "rank": 4,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

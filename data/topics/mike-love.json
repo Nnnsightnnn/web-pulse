@@ -6,8 +6,8 @@
     "Mike Love"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-30",
-  "days_seen": 2,
+  "last_seen": "2026-12-01",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "bluesky",
@@ -54,6 +54,22 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Mike Love",
+          "url": "https://en.wikipedia.org/wiki/Mike_Love",
+          "rank": 1,
+          "movement": "holding"
+        }
+      ]
     }
   ],
   "explainer": {
@@ -81,5 +97,9 @@
     "engine": "ai"
   },
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": false,
+  "research_skipped": {
+    "at": "2026-11-29T07:40:19.254Z",
+    "reason": "Could not open the BBC page and found no corroborating report of a death; unverified"
+  }
 }

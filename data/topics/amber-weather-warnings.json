@@ -1,0 +1,35 @@
+{
+  "id": "amber-weather-warnings",
+  "name": "amber weather warnings",
+  "aliases": [
+    "amber weather warnings"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "amber weather warnings",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

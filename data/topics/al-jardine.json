@@ -5,9 +5,9 @@
     "Al Jardine"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-01",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Al_Jardine",
           "rank": 10,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Al Jardine",
+          "url": "https://en.wikipedia.org/wiki/Al_Jardine",
+          "rank": 10,
+          "movement": "holding"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "id": "india-gold-price-drop",
+  "name": "india gold price drop",
+  "aliases": [
+    "india gold price drop"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "india gold price drop",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,9 +5,9 @@
     "2026 Spanish general election"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-01",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "polymarket",
     "wikipedia"
@@ -34,6 +34,22 @@
           "url": "https://polymarket.com/event/spain-general-election-pp-vox-majority",
           "rank": 22,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "2026 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+          "rank": 3,
+          "movement": "holding"
         }
       ]
     }

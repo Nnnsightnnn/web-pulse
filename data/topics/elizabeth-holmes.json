@@ -5,8 +5,8 @@
     "Elizabeth Holmes"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
-  "days_seen": 3,
+  "last_seen": "2026-12-01",
+  "days_seen": 4,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -57,6 +57,22 @@
           "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
           "rank": 9,
           "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Elizabeth Holmes",
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+          "rank": 9,
+          "movement": "holding"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T06:16:44.368Z",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T06:16:41.400Z",
+  "date": "2026-12-01",
   "topics": [
     {
       "id": "counter-strike-2",
@@ -10,18 +10,58 @@
       ],
       "phase": "holding",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
-      "days_seen": 3,
+      "last_seen": "2026-12-01",
+      "days_seen": 4,
       "sources_seen": [
         "polymarket",
         "steam"
       ],
-      "signal": 1.316,
+      "signal": 1.133,
       "url": "https://store.steampowered.com/app/730",
       "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
       "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
       "researched_at": "2026-11-29T07:40:19.204Z",
       "needs_research": false
+    },
+    {
+      "id": "immigration-news",
+      "name": "immigration news",
+      "aliases": [
+        "immigration news"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/news/articles/ck792ly4p1ngo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+      "name": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "aliases": [
+        "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50707834",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
     },
     {
       "id": "mike-love",
@@ -32,8 +72,8 @@
       ],
       "phase": "holding",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "days_seen": 2,
+      "last_seen": "2026-12-01",
+      "days_seen": 3,
       "sources_seen": [
         "bluesky",
         "google-trends",
@@ -47,12 +87,337 @@
       "needs_research": false
     },
     {
+      "id": "best-buy-will-officially-sell-physical-media-in-stores-again",
+      "name": "Best Buy will officially sell physical media in stores again",
+      "aliases": [
+        "Best Buy will officially sell physical media in stores again"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50707866",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "nme",
+      "name": "nme",
+      "aliases": [
+        "nme"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.bbc.com/news/articles/cjn50165p149o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "survivor-series-wargames-2026",
+      "name": "Survivor Series: WarGames (2026)",
+      "aliases": [
+        "Survivor Series: WarGames (2026)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "days_seen": 3,
+      "sources_seen": [
+        "google-trends",
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "2026-spanish-general-election",
+      "name": "2026 Spanish general election",
+      "aliases": [
+        "2026 Spanish general election"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "days_seen": 2,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "summary": "Spain held a general election on November 29, 2026, in which the conservative People's Party finished first and, with the far-right Vox, appears to hold a majority in the 350-seat Congress.",
+      "why_now": "Results were still being finalized on November 29 and 30, and the outcome ends Pedro Sánchez's time as prime minister if a PP-led government forms.",
+      "researched_at": "2026-11-30T07:41:27.703Z",
+      "needs_research": false
+    },
+    {
+      "id": "amber-weather-warnings",
+      "name": "amber weather warnings",
+      "aliases": [
+        "amber weather warnings"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cloudflare-clairic-system-one-extraction-models-are-now-open",
+      "name": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "aliases": [
+        "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50710269",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "kandinskylab-kandinsky-imagesr-2-0",
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "aliases": [
+        "kandinskylab/Kandinsky-ImageSR-2.0"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.25,
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "poundland",
+      "name": "poundland",
+      "aliases": [
+        "poundland"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-part-1",
+      "name": "Ramayana: Part 1",
+      "aliases": [
+        "Ramayana: Part 1"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-01",
+      "days_seen": 17,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
+      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
+      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
+      "researched_at": "2026-11-24T14:39:52.304Z",
+      "needs_research": false
+    },
+    {
+      "id": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles",
+      "name": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "aliases": [
+        "Advent of Puzzles – An advent calendar with 25 logic puzzles"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "hackernews"
+      ],
+      "signal": 0.192,
+      "url": "https://news.ycombinator.com/item?id=50708657",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "india-gold-price-drop",
+      "name": "india gold price drop",
+      "aliases": [
+        "india gold price drop"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-01",
+      "days_seen": 11,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-beach-boys",
+      "name": "The Beach Boys",
+      "aliases": [
+        "The Beach Boys"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "archaic-smile",
+      "name": "Archaic smile",
+      "aliases": [
+        "Archaic smile"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "elizabeth-holmes",
+      "name": "Elizabeth Holmes",
+      "aliases": [
+        "Elizabeth Holmes"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
+      "days_seen": 4,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "al-jardine",
+      "name": "Al Jardine",
+      "aliases": [
+        "Al Jardine"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Al_Jardine",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "shane-steichen",
       "name": "shane steichen",
       "aliases": [
         "shane steichen"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -72,7 +437,7 @@
       "aliases": [
         "Sudoku's Hidden Rule"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -87,33 +452,12 @@
       "needs_research": false
     },
     {
-      "id": "2026-spanish-general-election",
-      "name": "2026 Spanish general election",
-      "aliases": [
-        "2026 Spanish general election"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.618,
-      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
-      "summary": "Spain held a general election on November 29, 2026, in which the conservative People's Party finished first and, with the far-right Vox, appears to hold a majority in the 350-seat Congress.",
-      "why_now": "Results were still being finalized on November 29 and 30, and the outcome ends Pedro Sánchez's time as prime minister if a PP-led government forms.",
-      "researched_at": "2026-11-30T07:41:27.703Z",
-      "needs_research": false
-    },
-    {
       "id": "aftershock",
       "name": "aftershock",
       "aliases": [
         "aftershock"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -133,7 +477,7 @@
       "aliases": [
         "Claude and I found a dwarf planet candidate"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -148,33 +492,12 @@
       "needs_research": false
     },
     {
-      "id": "survivor-series-wargames-2026",
-      "name": "Survivor Series: WarGames (2026)",
-      "aliases": [
-        "Survivor Series: WarGames (2026)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "iran-news",
       "name": "iran news",
       "aliases": [
         "iran news"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -194,7 +517,7 @@
       "aliases": [
         "Post-quantum encryption adoption"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -209,33 +532,12 @@
       "needs_research": false
     },
     {
-      "id": "ramayana-part-1",
-      "name": "Ramayana: Part 1",
-      "aliases": [
-        "Ramayana: Part 1"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-30",
-      "days_seen": 16,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
-      "summary": "Ramayana: Part 1 is a Hindi-language epic film directed by Nitesh Tiwari, the first of two parts adapting Valmiki's Ramayana. It was released worldwide on November 5, 2026.",
-      "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
-      "researched_at": "2026-11-24T14:39:52.304Z",
-      "needs_research": false
-    },
-    {
       "id": "slalom-killington",
       "name": "slalom killington",
       "aliases": [
         "slalom killington"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -255,7 +557,7 @@
       "aliases": [
         "tv9 marathi live"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -264,106 +566,6 @@
       ],
       "signal": 0.16,
       "url": "https://marathi.abplive.com/news/politics/delimitation-bill-ncp-supriya-sule-meeting-with-ncp-mps-in-delhi-sharad-pawar-rohit-pawar-marathi-news-1446679",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-30",
-      "days_seen": 10,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-beach-boys",
-      "name": "The Beach Boys",
-      "aliases": [
-        "The Beach Boys"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "archaic-smile",
-      "name": "Archaic smile",
-      "aliases": [
-        "Archaic smile"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "elizabeth-holmes",
-      "name": "Elizabeth Holmes",
-      "aliases": [
-        "Elizabeth Holmes"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "al-jardine",
-      "name": "Al Jardine",
-      "aliases": [
-        "Al Jardine"
-      ],
-      "phase": "new",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Al_Jardine",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -884,7 +1086,7 @@
       "aliases": [
         "AI made self-hosting fun again"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -904,7 +1106,7 @@
       "aliases": [
         "Andy Taylor (guitarist)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-27",
       "days_seen": 2,
@@ -924,7 +1126,7 @@
       "aliases": [
         "kuwait attack today"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -944,7 +1146,7 @@
       "aliases": [
         "martin lewis"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -964,7 +1166,7 @@
       "aliases": [
         "The need for a formally verifiable mainstream programming language"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -985,7 +1187,7 @@
         "Magneto vs Doctor Doom | Avengers Doomsday New Teaser ",
         "Avengers Doomsday | Magneto vs Doom | Get Your Tickets at TGV Now"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-27",
       "days_seen": 2,
@@ -1006,7 +1208,7 @@
       "aliases": [
         "Hard Drive pricing has gotten bad"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -1026,7 +1228,7 @@
       "aliases": [
         "sap layoffs"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -1046,7 +1248,7 @@
       "aliases": [
         "Mike McCarthy"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-27",
       "days_seen": 2,
@@ -1066,7 +1268,7 @@
       "aliases": [
         "Duran Duran"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -1086,7 +1288,7 @@
       "aliases": [
         "Wu-Tang Clan"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "days_seen": 1,
@@ -1112,7 +1314,7 @@
         "GTA 6 #2",
         "gta 6 pc port"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-27",
       "days_seen": 8,
@@ -1134,7 +1336,7 @@
       "aliases": [
         "Ezra Frech"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-27",
       "days_seen": 2,
@@ -2409,208 +2611,11 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "gimp-now-has-ui-tests",
-      "name": "GIMP now has UI tests",
-      "aliases": [
-        "GIMP now has UI tests"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50569985",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "maps",
-      "name": "maps",
-      "aliases": [
-        "maps"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.bbc.co.uk/weather/articles/c6y97j2xq531o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "openssl-buffer-overflow-in-evp-encodeblock-cve-2026-121481-c",
-      "name": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-      "aliases": [
-        "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50569226",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lainey-wilson-just-a-woman-live-from-the-60th-annual-cma-awa",
-      "name": "Lainey Wilson - Just A Woman (Live from \"The 60th Annual CMA Awards\")",
-      "aliases": [
-        "Lainey Wilson - Just A Woman (Live from \"The 60th Annual CMA Awards\")"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.293,
-      "url": "https://en.wikipedia.org/wiki/Lainey_Wilson",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "postgres-19-repack-faster-built-in-table-bloat-cleanup",
-      "name": "Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup",
-      "aliases": [
-        "Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50569516",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "stephen-wilson-jr",
-      "name": "Stephen Wilson Jr.",
-      "aliases": [
-        "Stephen Wilson Jr."
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Stephen_Wilson_Jr.",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "wetter",
-      "name": "wetter",
-      "aliases": [
-        "wetter"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.zeit.de/wissenschaft/umwelt/2026-11/polarluft-wetterumschwung-temperaturen-glaette-gxe",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ella-langley",
-      "name": "Ella Langley",
-      "aliases": [
-        "Ella Langley"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Ella_Langley",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "florida-flash-flooding",
-      "name": "florida flash flooding",
-      "aliases": [
-        "florida flash flooding"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.nytimes.com/2026/11/19/weather/florida-floods-rain-closures-evacuations.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dario-amodei",
-      "name": "Dario Amodei",
-      "aliases": [
-        "Dario Amodei"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "immigration-news",
+    "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+    "survivor-series-wargames-2026"
+  ]
 }

@@ -1,0 +1,35 @@
+{
+  "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+  "name": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "aliases": [
+    "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://news.ycombinator.com/item?id=50707834",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

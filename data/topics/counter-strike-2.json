@@ -5,8 +5,8 @@
     "Counter-Strike 2"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
-  "days_seen": 3,
+  "last_seen": "2026-12-01",
+  "days_seen": 4,
   "phase": "holding",
   "sources_seen": [
     "polymarket",
@@ -116,6 +116,30 @@
           "title": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
           "url": "https://polymarket.com/event/cs2-ast10-mglz-2026-11-30",
           "rank": 11,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "signal": 1.1333333333333333,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Counter-Strike 2",
+          "url": "https://store.steampowered.com/app/730",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore Stage 2",
+          "url": "https://polymarket.com/event/cs2-nemi1-mibr-2026-12-01",
+          "rank": 3,
           "movement": "new"
         }
       ]
