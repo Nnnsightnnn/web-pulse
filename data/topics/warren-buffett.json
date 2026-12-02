@@ -1,0 +1,44 @@
+{
+  "id": "warren-buffett",
+  "name": "Warren Buffett",
+  "aliases": [
+    "Warren Buffett"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.5125,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Warren Buffett",
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+          "rank": 4,
+          "movement": "new"
+        },
+        {
+          "source": "hackernews",
+          "title": "Warren Buffett has died",
+          "url": "https://news.ycombinator.com/item?id=50722317",
+          "rank": 16,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

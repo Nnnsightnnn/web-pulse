@@ -6,9 +6,9 @@
     "Inkling 2 Mini"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-22",
-  "days_seen": 2,
-  "phase": "closed",
+  "last_seen": "2026-12-02",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "hackernews",
     "huggingface"
@@ -89,6 +89,44 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 1.3045893719806763,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+          "url": "https://news.ycombinator.com/item?id=50721160",
+          "rank": 15,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "rank": 9,
+          "movement": "falling"
+        },
+        {
+          "source": "huggingface",
+          "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+          "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+          "rank": 12,
+          "movement": "climbing"
+        }
+      ]
     }
   ],
   "explainer": {
@@ -125,5 +163,5 @@
     "engine": "ai"
   },
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

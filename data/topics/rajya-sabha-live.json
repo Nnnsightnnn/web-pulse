@@ -1,0 +1,35 @@
+{
+  "id": "rajya-sabha-live",
+  "name": "rajya sabha live",
+  "aliases": [
+    "rajya sabha live"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "rajya sabha live",
+          "url": "https://www.bbc.com/hindi/articles/cmp3vxq9x571o",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

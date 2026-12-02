@@ -1,0 +1,35 @@
+{
+  "id": "josh-green",
+  "name": "josh green",
+  "aliases": [
+    "josh green"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "josh green",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-green-will-not-return-against-the-warriors",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

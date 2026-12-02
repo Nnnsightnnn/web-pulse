@@ -1,0 +1,44 @@
+{
+  "id": "trail-blazers-vs-timberwolves",
+  "name": "trail blazers vs timberwolves",
+  "aliases": [
+    "trail blazers vs timberwolves"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.24166666666666667,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "trail blazers vs timberwolves",
+          "url": "https://dunkingwithwolves.com/trail-blazers-provide-a-clear-challenge-for-ayo-dosunmu-with-lamelo-ball-out",
+          "rank": 24,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Timberwolves vs. Trail Blazers",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tom-clancy-s-rainbow-six-siege",
+  "name": "Tom Clancy's Rainbow Six Siege",
+  "aliases": [
+    "Tom Clancy's Rainbow Six Siege"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "steam",
+    "youtube"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "steam",
+        "youtube"
+      ],
+      "signal": 0.16666666666666666,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Tom Clancy's Rainbow Six Siege",
+          "url": "https://store.steampowered.com/app/359550",
+          "rank": 12,
+          "movement": "climbing"
+        },
+        {
+          "source": "youtube",
+          "title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
+          "url": "https://www.youtube.com/watch?v=EDX3lihPePU",
+          "rank": 12,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,8 +5,8 @@
     "Ramayana: Part 1"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-01",
-  "days_seen": 17,
+  "last_seen": "2026-12-02",
+  "days_seen": 18,
   "phase": "holding",
   "sources_seen": [
     "wikipedia",
@@ -298,6 +298,22 @@
           "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
           "rank": 4,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Ramayana: Part 1",
+          "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
+          "rank": 10,
+          "movement": "falling"
         }
       ]
     }

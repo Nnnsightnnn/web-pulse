@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T06:16:41.400Z",
-  "lede": "Counter-Strike 2 was the day's clearest cross-feed story. It held first on Steam with 1,090,035 concurrent players, while a Stage 2 match of the PGL Major Singapore, Nemiga against MIBR, drew about $590,000 of 24-hour volume on Polymarket, with Nemiga favored at 62.5 percent. Hacker News spent the day on cryptography, where an assessment of Anthropic's findings on lattice cryptography topped the board at 488 points and a paper on quantum algorithms for lattices sat close behind. On Wikipedia, the most-read article was Mike Love, at 428,230 views.",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:16:45.534Z",
+  "lede": "Michael Caine ran away with Wikipedia today, 2,148,566 views and 4.3 times the page behind him, with his filmography and his wife Shakira Baksh trailing him up the chart toward a single event no other feed has yet named. The clearest cross-feed story is quieter: Amazon's open-weights model Ergo topped Hacker News at 1,261 points and trended on Hugging Face the same day, builders and readers landing on one release at once. Elsewhere the Star Wars: Starfighter teaser passed 18.4 million YouTube views, and a new Rainbow Six Siege season pushed the game up Steam.",
   "throughlines": [
     {
-      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "gist": "Kandinsky-ImageSR-2.0, an image super-resolution model from Kandinsky Lab, held a fifth day on Hugging Face's trending list.",
+      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+      "gist": "The teaser reached 18,490,142 views on YouTube and pulled viewers to its Wikipedia page the same day, the watch-then-look-it-up pattern that marks a launch landing.",
       "sources": [
-        "huggingface",
-        "product-hunt"
+        "wikipedia",
+        "youtube"
       ],
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter",
       "kind": "cluster",
-      "topic_id": "kandinskylab-kandinsky-imagesr-2-0",
+      "topic_id": "star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#kandinskylab-kandinsky-imagesr-2-0"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027"
     },
     {
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "gist": "Advent of Puzzles, a Hacker News project offering 25 daily logic puzzles for December, surfaced as advent calendar searches climbed Google Trends.",
+      "title": "Warren Buffett",
+      "gist": "Buffett drew 339,423 Wikipedia views and surfaced on Hacker News on the same day, a name crossing from general curiosity into the tech feed with no single trigger showing in the data.",
       "sources": [
-        "google-trends",
-        "hackernews"
+        "hackernews",
+        "wikipedia"
       ],
-      "url": "https://news.ycombinator.com/item?id=50708657",
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
       "kind": "cluster",
-      "topic_id": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles",
+      "topic_id": "warren-buffett",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#warren-buffett"
     },
     {
-      "title": "Counter-Strike 2",
-      "gist": "Counter-Strike 2 held first on Steam at 1,090,035 players while its PGL Major Singapore run drew live betting on Polymarket, the Nemiga versus MIBR match running near $590,000 in 24-hour volume.",
+      "title": "Tom Clancy's Rainbow Six Siege",
+      "gist": "A new season climbed the game up Steam's player charts and spun off a 12-hour YouTube marathon the same day, player count and watch-time moving together.",
       "sources": [
-        "polymarket",
-        "steam"
+        "steam",
+        "youtube"
       ],
-      "url": "https://store.steampowered.com/app/730",
+      "url": "https://store.steampowered.com/app/359550",
       "kind": "cluster",
-      "topic_id": "counter-strike-2",
-      "phase": "holding",
-      "days_seen": 4,
-      "first_seen": "2026-11-28",
-      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
+      "topic_id": "tom-clancy-s-rainbow-six-siege",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-02",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#tom-clancy-s-rainbow-six-siege"
     }
   ],
-  "strength": 54,
+  "strength": 78,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

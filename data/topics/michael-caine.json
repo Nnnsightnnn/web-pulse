@@ -1,0 +1,43 @@
+{
+  "id": "michael-caine",
+  "name": "Michael Caine",
+  "aliases": [
+    "Michael Caine",
+    "Michael Caine filmography"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 1.2000000000000002,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Michael Caine",
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "wikipedia",
+          "title": "Michael Caine filmography",
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

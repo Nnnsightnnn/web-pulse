@@ -1,0 +1,35 @@
+{
+  "id": "only-murders-in-the-building",
+  "name": "only murders in the building",
+  "aliases": [
+    "only murders in the building"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "only murders in the building",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
+  "name": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "aliases": [
+    "Amazon Ergo: A fast, cost-effective open-weights model"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://news.ycombinator.com/item?id=50718402",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

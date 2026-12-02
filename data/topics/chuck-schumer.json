@@ -1,0 +1,44 @@
+{
+  "id": "chuck-schumer",
+  "name": "Chuck Schumer",
+  "aliases": [
+    "Chuck Schumer"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "polymarket",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.10062111801242235,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Chuck Schumer",
+          "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
+          "rank": 23,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Chuck Schumer be the next Senate Majority Leader?",
+          "url": "https://polymarket.com/event/next-senate-majority-leader-485",
+          "rank": 7,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

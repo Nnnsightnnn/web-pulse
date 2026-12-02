@@ -1,0 +1,44 @@
+{
+  "id": "golden-knights",
+  "name": "golden knights",
+  "aliases": [
+    "golden knights"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.16666666666666669,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "golden knights",
+          "url": "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/",
+          "rank": 10,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Golden Knights vs. Kings",
+          "url": "https://polymarket.com/event/nhl-las-lak-2026-12-01",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

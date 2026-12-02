@@ -1,0 +1,35 @@
+{
+  "id": "repository-is-maintained-by-the-new-official-heretic-communi",
+  "name": "Repository Is Maintained by the New Official Heretic Community",
+  "aliases": [
+    "Repository Is Maintained by the New Official Heretic Community"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Repository Is Maintained by the New Official Heretic Community",
+          "url": "https://news.ycombinator.com/item?id=50724245",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
