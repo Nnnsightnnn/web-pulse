@@ -19,10 +19,10 @@
       ],
       "signal": 1.305,
       "url": "https://news.ycombinator.com/item?id=50721160",
-      "summary": "Inkling 2 Mini is an open-weights model Thinking Machines Lab released on November 20 under the Apache 2.0 license: a 26.4B-parameter mixture-of-experts model with 3.4B active, built to run on local hardware such as Macs with 32 GB or more.",
-      "why_now": "A Hacker News post titled \"Inkling-2-Mini in 5.4 GB Memory\" drew 582 points. That 5.4 GB figure belongs to an independent compressed build, not the official release, whose checkpoint is about 20 GB.",
-      "researched_at": "2026-11-23T02:22:47.244Z",
-      "needs_research": true
+      "summary": "Inkling 2 Mini is an open-weight, text-and-image model from Thinking Machines Lab, released under Apache 2.0, with 26.4B total parameters and 3.4B active per token.",
+      "why_now": "The model page sat at the top of Hugging Face's trending list again today, alongside a quantized GGUF build and community fine-tunes, and a fine-tune called Caveling-2-Mini appeared on Hacker News.",
+      "researched_at": "2026-12-02T07:41:13.612Z",
+      "needs_research": false
     },
     {
       "id": "michael-caine",
@@ -43,27 +43,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "only-murders-in-the-building",
-      "name": "only murders in the building",
-      "aliases": [
-        "only murders in the building"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
@@ -80,10 +60,30 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50718402",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Amazon Ergo is an open-weights model from Amazon Frontier Model Research, published December 1, 2026 and aimed at software engineering and agentic workflows.",
+      "why_now": "Amazon announced it on December 1 and it reached the top of Hacker News, where the main debate is whether its license is open enough to deserve the open-weights label.",
+      "researched_at": "2026-12-02T07:41:13.654Z",
+      "needs_research": false
+    },
+    {
+      "id": "only-murders-in-the-building",
+      "name": "only murders in the building",
+      "aliases": [
+        "only murders in the building"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
+      "summary": "Only Murders in the Building is the comedy mystery series starring Steve Martin, Martin Short and Selena Gomez, whose sixth season, titled Only Murders in London, premieres on December 8, 2026.",
+      "why_now": "Interest is rising ahead of the season six premiere, and coverage of the new British guest cast, including Martin Freeman, is appearing this week.",
+      "researched_at": "2026-12-02T07:41:13.685Z",
+      "needs_research": false
     },
     {
       "id": "star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027",
@@ -292,26 +292,6 @@
       "needs_research": false
     },
     {
-      "id": "shakira-baksh",
-      "name": "Shakira Baksh",
-      "aliases": [
-        "Shakira Baksh"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Shakira_Baksh",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "josh-green",
       "name": "josh green",
       "aliases": [
@@ -326,6 +306,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-green-will-not-return-against-the-warriors",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "shakira-baksh",
+      "name": "Shakira Baksh",
+      "aliases": [
+        "Shakira Baksh"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Shakira_Baksh",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2758,10 +2758,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "thinkingmachines-inkling-2-mini",
-    "michael-caine",
-    "only-murders-in-the-building",
-    "amazon-ergo-a-fast-cost-effective-open-weights-model"
-  ]
+  "research_queue": []
 }

@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Amazon Ergo is an open-weights model from Amazon Frontier Model Research, published December 1, 2026 and aimed at software engineering and agentic workflows.",
+    "why_now": "Amazon announced it on December 1 and it reached the top of Hacker News, where the main debate is whether its license is open enough to deserve the open-weights label.",
+    "background": [
+      "The Hugging Face page lists a mixture-of-experts transformer with 1.1T total parameters and 55B active per token, a 1M-token context window and 128K maximum output. It is released under the Amazon Ergo Open-Weights License, which allows running, fine-tuning, modifying and redistributing the model, including commercially, subject to an acceptable use policy.",
+      "Amazon's announcement page reports its own benchmark results, including 74.2% pass@1 on DeepSWE, where it ranks second behind Kimi K3.1 Pro. Amazon says it is first among U.S. open-weights models on the coding benchmarks it reports. One table on that page is internally inconsistent, and the results are Amazon's own runs unless marked otherwise.",
+      "Hacker News commenters questioned the license, citing a clause against intentionally circumventing safety measures, and noted that an altered version had already appeared on Hugging Face. Others welcomed a capable, self-hostable model."
+    ],
+    "sources": [
+      {
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "title": "Amazon Ergo (aboutamazon.com)",
+        "fetched_at": "2026-12-02T07:41:13Z"
+      },
+      {
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "title": "Amazon-FMR/Ergo (Hugging Face)",
+        "fetched_at": "2026-12-02T07:41:13Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50718402",
+        "title": "Hacker News discussion of Amazon Ergo",
+        "fetched_at": "2026-12-02T07:41:13Z"
+      }
+    ],
+    "researched_at": "2026-12-02T07:41:13.654Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
