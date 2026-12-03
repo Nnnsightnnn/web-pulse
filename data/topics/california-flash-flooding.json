@@ -1,0 +1,35 @@
+{
+  "id": "california-flash-flooding",
+  "name": "california flash flooding",
+  "aliases": [
+    "california flash flooding"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "california flash flooding",
+          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

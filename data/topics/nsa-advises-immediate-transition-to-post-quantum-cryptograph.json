@@ -1,0 +1,35 @@
+{
+  "id": "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
+  "name": "NSA advises immediate transition to post-quantum cryptography",
+  "aliases": [
+    "NSA advises immediate transition to post-quantum cryptography"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://news.ycombinator.com/item?id=50730738",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

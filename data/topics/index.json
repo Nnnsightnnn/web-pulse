@@ -1,7 +1,371 @@
 {
-  "generated_at": "2026-12-02T06:16:45.534Z",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T06:16:29.134Z",
+  "date": "2026-12-03",
   "topics": [
+    {
+      "id": "bitcoin",
+      "name": "bitcoin",
+      "aliases": [
+        "bitcoin"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
+      "name": "NSA advises immediate transition to post-quantum cryptography",
+      "aliases": [
+        "NSA advises immediate transition to post-quantum cryptography"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "warren-buffett",
+      "name": "Warren Buffett",
+      "aliases": [
+        "Warren Buffett"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "michael-caine",
+      "name": "Michael Caine",
+      "aliases": [
+        "Michael Caine",
+        "Michael Caine filmography"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.6,
+      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "a-fazenda-18-enquetes",
+      "name": "a fazenda 18 enquetes",
+      "aliases": [
+        "a fazenda 18 enquetes"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-ariela-carasso-daniel-erthal-e-maira-charken-estao-na-roca-vote-na-enquete.shtml",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-a",
+      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "aliases": [
+        "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50736464",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "agent-harnesses-need-their-ebpf",
+      "name": "Agent harnesses need their eBPF",
+      "aliases": [
+        "Agent harnesses need their eBPF"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50740535",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "california-flash-flooding",
+      "name": "california flash flooding",
+      "aliases": [
+        "california flash flooding"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "shakira-caine",
+      "name": "Shakira Caine",
+      "aliases": [
+        "Shakira Caine"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "kandinskylab-kandinsky-imagesr-2-0",
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "aliases": [
+        "kandinskylab/Kandinsky-ImageSR-2.0"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
+      "days_seen": 3,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.259,
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "carolin-kebekus",
+      "name": "carolin kebekus",
+      "aliases": [
+        "carolin kebekus"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.bild.de/news/inland/letzte-folge-im-januar-2027-wdr-beendet-show-von-carolin-kebekus-6b10630e71f28591f6e484da",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "jamie-carragher-mauricio-pochettino-man-utd",
+      "name": "jamie carragher mauricio pochettino man utd",
+      "aliases": [
+        "jamie carragher mauricio pochettino man utd"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.skysports.com/football/news/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-03",
+      "days_seen": 13,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tom-clancy-s-rainbow-six-siege",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "aliases": [
+        "Tom Clancy's Rainbow Six Siege"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "steam",
+        "youtube"
+      ],
+      "signal": 0.153,
+      "url": "https://store.steampowered.com/app/359550",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "susan-buffett",
+      "name": "Susan Buffett",
+      "aliases": [
+        "Susan Buffett"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "patricia-haines",
+      "name": "Patricia Haines",
+      "aliases": [
+        "Patricia Haines"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "howard-graham-buffett",
+      "name": "Howard Graham Buffett",
+      "aliases": [
+        "Howard Graham Buffett"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "berkshire-hathaway",
+      "name": "Berkshire Hathaway",
+      "aliases": [
+        "Berkshire Hathaway"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "thinkingmachines-inkling-2-mini",
       "name": "thinkingmachines/Inkling-2-Mini",
@@ -9,7 +373,7 @@
         "thinkingmachines/Inkling-2-Mini",
         "Inkling 2 Mini"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-02",
       "days_seen": 3,
@@ -25,33 +389,12 @@
       "needs_research": false
     },
     {
-      "id": "michael-caine",
-      "name": "Michael Caine",
-      "aliases": [
-        "Michael Caine",
-        "Michael Caine filmography"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 1.2,
-      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
       "name": "Amazon Ergo: A fast, cost-effective open-weights model",
       "aliases": [
         "Amazon Ergo: A fast, cost-effective open-weights model"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -71,7 +414,7 @@
       "aliases": [
         "only murders in the building"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -91,7 +434,7 @@
       "aliases": [
         "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -107,33 +450,12 @@
       "needs_research": false
     },
     {
-      "id": "warren-buffett",
-      "name": "Warren Buffett",
-      "aliases": [
-        "Warren Buffett"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "wikipedia"
-      ],
-      "signal": 0.512,
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "repository-is-maintained-by-the-new-official-heretic-communi",
       "name": "Repository Is Maintained by the New Official Heretic Community",
       "aliases": [
         "Repository Is Maintained by the New Official Heretic Community"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -153,7 +475,7 @@
       "aliases": [
         "Haloti Ngata"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -173,7 +495,7 @@
       "aliases": [
         "rajya sabha live"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -193,7 +515,7 @@
       "aliases": [
         "TinyGo 0.45.0 Released"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -213,7 +535,7 @@
       "aliases": [
         "trail blazers vs timberwolves"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -229,33 +551,12 @@
       "needs_research": false
     },
     {
-      "id": "kandinskylab-kandinsky-imagesr-2-0",
-      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "aliases": [
-        "kandinskylab/Kandinsky-ImageSR-2.0"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "days_seen": 2,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.219,
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "golden-knights",
       "name": "golden knights",
       "aliases": [
         "golden knights"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -271,33 +572,12 @@
       "needs_research": false
     },
     {
-      "id": "tom-clancy-s-rainbow-six-siege",
-      "name": "Tom Clancy's Rainbow Six Siege",
-      "aliases": [
-        "Tom Clancy's Rainbow Six Siege"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "steam",
-        "youtube"
-      ],
-      "signal": 0.167,
-      "url": "https://store.steampowered.com/app/359550",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "josh-green",
       "name": "josh green",
       "aliases": [
         "josh green"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -317,7 +597,7 @@
       "aliases": [
         "Shakira Baksh"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -332,52 +612,12 @@
       "needs_research": false
     },
     {
-      "id": "shakira-caine",
-      "name": "Shakira Caine",
-      "aliases": [
-        "Shakira Caine"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "patricia-haines",
-      "name": "Patricia Haines",
-      "aliases": [
-        "Patricia Haines"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "chuck-schumer",
       "name": "Chuck Schumer",
       "aliases": [
         "Chuck Schumer"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -393,32 +633,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-02",
-      "days_seen": 12,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "ramayana-part-1",
       "name": "Ramayana: Part 1",
       "aliases": [
         "Ramayana: Part 1"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-02",
       "days_seen": 18,
@@ -946,7 +1166,7 @@
       "aliases": [
         "5 km SW of Manhattan Beach, CA"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -967,7 +1187,7 @@
       "aliases": [
         "Attention Kmart shoppers – music played over the store PA"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -987,7 +1207,7 @@
       "aliases": [
         "Bronson Reed"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1007,7 +1227,7 @@
       "aliases": [
         "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1027,7 +1247,7 @@
       "aliases": [
         "cat exam instructions"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1047,7 +1267,7 @@
       "aliases": [
         "1. fc magdeburg"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1067,7 +1287,7 @@
       "aliases": [
         "Optimizing Rustc's next trait solver"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1087,7 +1307,7 @@
       "aliases": [
         "raf lakenheath"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1107,7 +1327,7 @@
       "aliases": [
         "P. J. Gallagher (comedian)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1127,7 +1347,7 @@
       "aliases": [
         "winter storm warning"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1147,7 +1367,7 @@
       "aliases": [
         "Jess Wilson"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "days_seen": 1,
@@ -1794,26 +2014,6 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50644817",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "a-fazenda-18-enquetes",
-      "name": "a fazenda 18 enquetes",
-      "aliases": [
-        "a fazenda 18 enquetes"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://record.r7.com/a-fazenda/a-fazenda-18/novidades/prova-do-fazendeiro-desta-quarta-25-desafia-peoes-com-pontaria-e-equilibrio-25112026/",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2594,169 +2794,11 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "keanu-reeves",
-      "name": "keanu reeves",
-      "aliases": [
-        "keanu reeves"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.vogue.com/article/kim-kardashian-is-dressing-for-team-lewis-hamilton-2026-11-21",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "toyota-nissan-and-honda-to-standardize-parts-to-lower-costs",
-      "name": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-      "aliases": [
-        "Toyota, Nissan, and Honda to standardize parts to lower costs"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50596133",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "chris-pratt",
-      "name": "chris pratt",
-      "aliases": [
-        "chris pratt"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.independent.co.uk/arts-entertainment/films/news/jennifer-lawrence-kiss-films-ranking-b3088673.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "pill-to-treat-pancreatic-cancer-hailed-as-biggest-breakthrou",
-      "name": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "aliases": [
-        "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50582069",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lewis-hamilton",
-      "name": "lewis hamilton",
-      "aliases": [
-        "lewis hamilton"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.espn.co.uk/f1/story/_/id/50472109/lewis-hamilton-charles-leclerc-ferrari-las-vegas-grand-prix-formula-1",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "heisman-race",
-      "name": "heisman race",
-      "aliases": [
-        "heisman race"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://sports.yahoo.com/college-football/breaking-news/article/jeremiah-smith-becomes-an-even-bigger-heisman-favorite-with-2-td-performance-against-nebraska-203827233.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "o-m-operation-mole",
-      "name": "O.M: Operation Mole",
-      "aliases": [
-        "O.M: Operation Mole"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/O.M%3A_Operation_Mole",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "robert-pattinson",
-      "name": "Robert Pattinson",
-      "aliases": [
-        "Robert Pattinson",
-        "Robert Pattinson filmography"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-22",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Robert_Pattinson",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "bitcoin",
+    "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
+    "warren-buffett"
+  ]
 }

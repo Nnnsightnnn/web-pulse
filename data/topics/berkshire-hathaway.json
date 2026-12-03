@@ -1,0 +1,35 @@
+{
+  "id": "berkshire-hathaway",
+  "name": "Berkshire Hathaway",
+  "aliases": [
+    "Berkshire Hathaway"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Berkshire Hathaway",
+          "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+          "rank": 9,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

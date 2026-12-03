@@ -5,9 +5,9 @@
     "Tom Clancy's Rainbow Six Siege"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-03",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "steam",
     "youtube"
@@ -33,6 +33,30 @@
           "title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
           "url": "https://www.youtube.com/watch?v=EDX3lihPePU",
           "rank": 12,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "steam",
+        "youtube"
+      ],
+      "signal": 0.15277777777777776,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Tom Clancy's Rainbow Six Siege",
+          "url": "https://store.steampowered.com/app/359550",
+          "rank": 9,
+          "movement": "climbing"
+        },
+        {
+          "source": "youtube",
+          "title": "NEW PACKS IN RAINBOW SIX SIEGE (200 PACK OPENING)",
+          "url": "https://www.youtube.com/watch?v=1UncH4iGbu8",
+          "rank": 24,
           "movement": "new"
         }
       ]

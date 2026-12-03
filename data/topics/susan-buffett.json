@@ -1,0 +1,35 @@
+{
+  "id": "susan-buffett",
+  "name": "Susan Buffett",
+  "aliases": [
+    "Susan Buffett"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Susan Buffett",
+          "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

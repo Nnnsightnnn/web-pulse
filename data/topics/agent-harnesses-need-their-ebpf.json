@@ -1,0 +1,35 @@
+{
+  "id": "agent-harnesses-need-their-ebpf",
+  "name": "Agent harnesses need their eBPF",
+  "aliases": [
+    "Agent harnesses need their eBPF"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Agent harnesses need their eBPF",
+          "url": "https://news.ycombinator.com/item?id=50740535",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

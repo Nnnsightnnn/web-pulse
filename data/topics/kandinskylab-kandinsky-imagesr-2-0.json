@@ -5,8 +5,8 @@
     "kandinskylab/Kandinsky-ImageSR-2.0"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-02",
-  "days_seen": 2,
+  "last_seen": "2026-12-03",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "huggingface",
@@ -57,6 +57,30 @@
           "title": "kandinskylab/Kandinsky-ImageSR-2.0",
           "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
           "rank": 6,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "sources": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.25882352941176473,
+      "items": [
+        {
+          "source": "product-hunt",
+          "title": "Dageno AI 2.0",
+          "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 17,
+          "movement": "climbing"
+        },
+        {
+          "source": "huggingface",
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "rank": 5,
           "movement": "holding"
         }
       ]

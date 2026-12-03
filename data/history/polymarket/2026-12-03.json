@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-03T06:15:44.952Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+      "volume_24h": 1940949.3180000002,
+      "volume_total": 18435253.292564,
+      "liquidity": 1296160.02291,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-09T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 2,
+      "title": "Timberwolves vs. Clippers",
+      "url": "https://polymarket.com/event/nba-min-lac-2026-12-02",
+      "volume_24h": 1757209.9947149993,
+      "volume_total": 2621554.8258800004,
+      "liquidity": 2927498.1336,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Timberwolves",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-03T03:30:00Z",
+      "outcomes": [
+        "Timberwolves",
+        "Clippers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Counter-Strike: MOUZ vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-mouz-100t-2026-12-02",
+      "volume_24h": 1295380.1060820003,
+      "volume_total": 1160594.351859,
+      "liquidity": 251317.5845,
+      "yes_price": 0.795,
+      "leader": {
+        "name": "MOUZ",
+        "price": 0.795
+      },
+      "end_date": "2026-12-03T10:00:00Z",
+      "outcomes": [
+        "MOUZ",
+        "100 Thieves"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-ts7-nemi1-2026-12-03",
+      "volume_24h": 1239103.6080590012,
+      "volume_total": 1215715.8723750003,
+      "liquidity": 1375915.5506,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Spirit",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-03T10:00:00Z",
+      "outcomes": [
+        "Spirit",
+        "Nemiga"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "volume_24h": 508255.422396,
+      "volume_total": 38058164.586042,
+      "liquidity": 201629.2657,
+      "yes_price": 0.172,
+      "leader": {
+        "name": "No",
+        "price": 0.828
+      },
+      "end_date": "2026-10-28T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 8,
+      "movement": "climbing"
+    },
+    {
+      "rank": 6,
+      "title": "Counter-Strike: FUT Esports vs G2 (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-fut-g2-2026-12-03",
+      "volume_24h": 320732.384511,
+      "volume_total": 320256.282076,
+      "liquidity": 1337637.7694,
+      "yes_price": 0.595,
+      "leader": {
+        "name": "FUT Esports",
+        "price": 0.595
+      },
+      "end_date": "2026-12-03T12:30:00Z",
+      "outcomes": [
+        "FUT Esports",
+        "G2"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Israel x Iran ceasefire continues through December 31?",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume_24h": 305338.5846579999,
+      "volume_total": 4429274.92543,
+      "liquidity": 106865.3489,
+      "yes_price": 0.785,
+      "leader": {
+        "name": "Yes",
+        "price": 0.785
+      },
+      "end_date": "2026-12-31T20:29:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 8,
+      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "volume_24h": 249106.17520300002,
+      "volume_total": 1474003.077519,
+      "liquidity": 147865.35389,
+      "yes_price": 0.045,
+      "leader": {
+        "name": "No",
+        "price": 0.955
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 22,
+      "movement": "climbing"
+    },
+    {
+      "rank": 9,
+      "title": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-bb3-lgc-2026-12-03",
+      "volume_24h": 184416.24890500001,
+      "volume_total": 184236.24890500001,
+      "liquidity": 1624654.8966,
+      "yes_price": 0.615,
+      "leader": {
+        "name": "BetBoom Team",
+        "price": 0.615
+      },
+      "end_date": "2026-12-03T13:15:00Z",
+      "outcomes": [
+        "BetBoom Team",
+        "Legacy"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "US x Iran Effective Ceasefire by November 22?",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "volume_24h": 174469.72737799998,
+      "volume_total": 1222884.5613509999,
+      "liquidity": 29398.83051,
+      "yes_price": 0.1075,
+      "leader": {
+        "name": "No",
+        "price": 0.8925
+      },
+      "end_date": "2026-11-22T20:29:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 11,
+      "title": "Will Omonia finish first in UEL league phase?",
+      "url": "https://polymarket.com/event/uefa-europa-league-league-phase-winner",
+      "volume_24h": 165603.87666700003,
+      "volume_total": 169654.506667,
+      "liquidity": 1757.60757,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-02-28T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Another Fed rate hike in 2026?",
+      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+      "volume_24h": 153158.077284,
+      "volume_total": 2905570.8466709997,
+      "liquidity": 251669.0094,
+      "yes_price": 0.9885,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9885
+      },
+      "end_date": "2026-12-10T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 153044.577257,
+      "volume_total": 1740198.772683,
+      "liquidity": 209322.5064,
+      "yes_price": 0.615,
+      "leader": {
+        "name": "Yes",
+        "price": 0.615
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 18,
+      "movement": "climbing"
+    },
+    {
+      "rank": 14,
+      "title": "UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)",
+      "url": "https://polymarket.com/event/ufc-isr-sha28-2026-12-05",
+      "volume_24h": 148781.474044,
+      "volume_total": 158877.604669,
+      "liquidity": 122909.8474,
+      "yes_price": 0.505,
+      "leader": {
+        "name": "Israel Adesanya",
+        "price": 0.505
+      },
+      "end_date": "2026-12-06T04:59:59.999Z",
+      "outcomes": [
+        "Israel Adesanya",
+        "Shara Magomedov"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Washington Huskies vs. USC Trojans",
+      "url": "https://polymarket.com/event/cbb-wash-usc-2026-12-02",
+      "volume_24h": 138613.31197,
+      "volume_total": 138625.409595,
+      "liquidity": 99496.7549,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "USC Trojans",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-03T03:30:00Z",
+      "outcomes": [
+        "Washington Huskies",
+        "USC Trojans"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Will Marine Le Pen win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 135393.944895,
+      "volume_total": 6938964.332626,
+      "liquidity": 575628.47997,
+      "yes_price": 0.4775,
+      "leader": {
+        "name": "No",
+        "price": 0.5225
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-furia-navi-2026-12-03",
+      "volume_24h": 128395.16257799999,
+      "volume_total": 128395.16257799999,
+      "liquidity": 405999.4994,
+      "yes_price": 0.555,
+      "leader": {
+        "name": "FURIA",
+        "price": 0.555
+      },
+      "end_date": "2026-12-03T17:30:00Z",
+      "outcomes": [
+        "FURIA",
+        "Natus Vincere"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 118700.328662,
+      "volume_total": 6409059.771051998,
+      "liquidity": 34086.71045,
+      "yes_price": 0.0375,
+      "leader": {
+        "name": "No",
+        "price": 0.9625
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Will the U.S. invade Iran before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_24h": 116155.941175,
+      "volume_total": 82310640.25193402,
+      "liquidity": 275999.65022,
+      "yes_price": 0.0335,
+      "leader": {
+        "name": "No",
+        "price": 0.9665
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 24,
+      "movement": "climbing"
+    },
+    {
+      "rank": 20,
+      "title": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 115460.561336,
+      "volume_total": 10417196.343737999,
+      "liquidity": 84799.667,
+      "yes_price": 0.815,
+      "leader": {
+        "name": "Yes",
+        "price": 0.815
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 10,
+      "movement": "falling"
+    },
+    {
+      "rank": 21,
+      "title": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026",
+      "volume_24h": 114296.59055,
+      "volume_total": 274313.09517,
+      "liquidity": 33465.7688,
+      "yes_price": 0.275,
+      "leader": {
+        "name": "No",
+        "price": 0.725
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 23,
+      "movement": "climbing"
+    },
+    {
+      "rank": 22,
+      "title": "California Golden Bears vs. Utah Utes",
+      "url": "https://polymarket.com/event/cbb-cah-utah-2026-12-02",
+      "volume_24h": 113408.880101,
+      "volume_total": 113375.20010099998,
+      "liquidity": 56429.65257,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "California Golden Bears",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-03T02:00:00Z",
+      "outcomes": [
+        "California Golden Bears",
+        "Utah Utes"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
+      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
+      "volume_24h": 103291.66101899998,
+      "volume_total": 250603.867264,
+      "liquidity": 33762.01473,
+      "yes_price": 0.03,
+      "leader": {
+        "name": "No",
+        "price": 0.97
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "Will the price of Bitcoin be above $50,000 on December 3?",
+      "url": "https://polymarket.com/event/bitcoin-above-on-december-3-2026",
+      "volume_24h": 103239.0768,
+      "volume_total": 122321.347089,
+      "liquidity": 85722.92824,
+      "yes_price": 0.987,
+      "leader": {
+        "name": "Yes",
+        "price": 0.987
+      },
+      "end_date": "2026-12-03T17:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
+      "volume_24h": 99594.30215,
+      "volume_total": 3546560.525727,
+      "liquidity": 42586.8295,
+      "yes_price": 0.175,
+      "leader": {
+        "name": "No",
+        "price": 0.825
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

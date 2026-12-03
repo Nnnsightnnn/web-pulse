@@ -1,43 +1,27 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:16:45.534Z",
-  "lede": "Michael Caine ran away with Wikipedia today, 2,148,566 views and 4.3 times the page behind him, with his filmography and his wife Shakira Baksh trailing him up the chart toward a single event no other feed has yet named. The clearest cross-feed story is quieter: Amazon's open-weights model Ergo topped Hacker News at 1,261 points and trended on Hugging Face the same day, builders and readers landing on one release at once. Elsewhere the Star Wars: Starfighter teaser passed 18.4 million YouTube views, and a new Rainbow Six Siege season pushed the game up Steam.",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:16:29.134Z",
+  "lede": "The NSA told everyone to move to post-quantum cryptography now rather than later, and the advisory ran straight to the top of Hacker News at 1,924 points and 925 comments, trailing a cluster of follow-on posts arguing over what it actually means. The social feeds were stranger: Lemmy's top thread and a Mastodon post both carried the report that Iran had threatened to attack US datacenters, and that US residents had replied with a list of addresses. The quiet number of the day belonged to Warren Buffett, whose Wikipedia page drew 1,903,088 reads to finish as the single most-read article.",
   "throughlines": [
     {
-      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
-      "gist": "The teaser reached 18,490,142 views on YouTube and pulled viewers to its Wikipedia page the same day, the watch-then-look-it-up pattern that marks a launch landing.",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "gist": "Kandinsky's open image super-resolution model, steady in Hugging Face's top five for a week now.",
       "sources": [
-        "wikipedia",
-        "youtube"
+        "huggingface",
+        "product-hunt"
       ],
-      "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter",
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
-      "topic_id": "star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-02",
+      "topic_id": "kandinskylab-kandinsky-imagesr-2-0",
+      "phase": "holding",
+      "days_seen": 3,
+      "first_seen": "2026-12-01",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027"
-    },
-    {
-      "title": "Warren Buffett",
-      "gist": "Buffett drew 339,423 Wikipedia views and surfaced on Hacker News on the same day, a name crossing from general curiosity into the tech feed with no single trigger showing in the data.",
-      "sources": [
-        "hackernews",
-        "wikipedia"
-      ],
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "kind": "cluster",
-      "topic_id": "warren-buffett",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-02",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#warren-buffett"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#kandinskylab-kandinsky-imagesr-2-0"
     },
     {
       "title": "Tom Clancy's Rainbow Six Siege",
-      "gist": "A new season climbed the game up Steam's player charts and spun off a 12-hour YouTube marathon the same day, player count and watch-time moving together.",
+      "gist": "Ubisoft's tactical shooter is climbing Steam's top ten, and a pack-opening video for it turned up fresh on YouTube.",
       "sources": [
         "steam",
         "youtube"
@@ -45,14 +29,29 @@
       "url": "https://store.steampowered.com/app/359550",
       "kind": "cluster",
       "topic_id": "tom-clancy-s-rainbow-six-siege",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "holding",
+      "days_seen": 2,
       "first_seen": "2026-12-02",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#tom-clancy-s-rainbow-six-siege"
+    },
+    {
+      "title": "Warren Buffett",
+      "gist": "The day's most-read Wikipedia article at 1,903,088 views, up from fourth the day before.",
+      "sources": [
+        "wikipedia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "kind": "single",
+      "topic_id": "warren-buffett",
+      "phase": "climbing",
+      "days_seen": 2,
+      "first_seen": "2026-12-02",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#warren-buffett"
     }
   ],
-  "strength": 78,
+  "strength": 30,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
