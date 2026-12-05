@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:16:29.134Z",
-  "lede": "The NSA told everyone to move to post-quantum cryptography now rather than later, and the advisory ran straight to the top of Hacker News at 1,924 points and 925 comments, trailing a cluster of follow-on posts arguing over what it actually means. The social feeds were stranger: Lemmy's top thread and a Mastodon post both carried the report that Iran had threatened to attack US datacenters, and that US residents had replied with a list of addresses. The quiet number of the day belonged to Warren Buffett, whose Wikipedia page drew 1,903,088 reads to finish as the single most-read article.",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:16:14.441Z",
+  "lede": "Jensen Huang surfaced in three feeds at once today: third on Wikipedia with 175,820 views, on the AI news wire as the White House played down the security risk of his affair while the Nvidia chief headed to Capitol Hill, and in a Mastodon thread picking apart Nvidia's inability to file its Form 10-Q with the SEC. At the top of Wikipedia, Warren Buffett edged Michael Caine by just 960 views, 208,979 to 208,019, a lead you could count by hand.",
   "throughlines": [
     {
       "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "gist": "Kandinsky's open image super-resolution model, steady in Hugging Face's top five for a week now.",
+      "gist": "An image super-resolution model holding a spot on both Hugging Face and Product Hunt, now in its fourth day climbing the feeds.",
       "sources": [
         "huggingface",
         "product-hunt"
@@ -13,45 +13,39 @@
       "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
       "topic_id": "kandinskylab-kandinsky-imagesr-2-0",
-      "phase": "holding",
-      "days_seen": 3,
+      "phase": "climbing",
+      "days_seen": 4,
       "first_seen": "2026-12-01",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#kandinskylab-kandinsky-imagesr-2-0"
     },
     {
-      "title": "Tom Clancy's Rainbow Six Siege",
-      "gist": "Ubisoft's tactical shooter is climbing Steam's top ten, and a pack-opening video for it turned up fresh on YouTube.",
+      "title": "Avengers: Doomsday",
+      "gist": "The Marvel film's promo cycle is running on two feeds at once, pulling 79,604 Wikipedia views alongside a wave of trailers and clips on YouTube.",
       "sources": [
-        "steam",
+        "wikipedia",
         "youtube"
       ],
-      "url": "https://store.steampowered.com/app/359550",
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "tom-clancy-s-rainbow-six-siege",
-      "phase": "holding",
-      "days_seen": 2,
-      "first_seen": "2026-12-02",
+      "topic_id": "avengers-doomsday",
+      "phase": "climbing",
+      "days_seen": 4,
+      "first_seen": "2026-11-24",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#tom-clancy-s-rainbow-six-siege"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
     },
     {
-      "title": "Warren Buffett",
-      "gist": "The day's most-read Wikipedia article at 1,903,088 views, up from fourth the day before.",
+      "title": "mattpocock/skills",
+      "gist": "A collection of agent skills that landed new at the top of GitHub trending with 694 stars today.",
       "sources": [
-        "wikipedia"
+        "github"
       ],
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "kind": "single",
-      "topic_id": "warren-buffett",
-      "phase": "climbing",
-      "days_seen": 2,
-      "first_seen": "2026-12-02",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#warren-buffett"
+      "url": "https://github.com/mattpocock/skills",
+      "kind": "single"
     }
   ],
-  "strength": 30,
+  "strength": 54,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

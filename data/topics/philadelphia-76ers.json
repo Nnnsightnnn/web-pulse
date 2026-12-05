@@ -1,0 +1,35 @@
+{
+  "id": "philadelphia-76ers",
+  "name": "philadelphia 76ers",
+  "aliases": [
+    "philadelphia 76ers"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "philadelphia 76ers",
+          "url": "https://www.espn.in/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

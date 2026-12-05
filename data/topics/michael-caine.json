@@ -6,9 +6,9 @@
     "Michael Caine filmography"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
-  "days_seen": 2,
-  "phase": "holding",
+  "last_seen": "2026-12-05",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -58,11 +58,27 @@
           "movement": "falling"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Michael Caine",
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+          "rank": 2,
+          "movement": "returning"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false,
+  "needs_research": true,
   "research_skipped": {
     "at": "2026-12-02T07:41:13.716Z",
     "reason": "Only a heavily edited Wikipedia page reports a death; no independent source found, so no explainer until confirmed"

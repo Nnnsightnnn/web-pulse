@@ -1,47 +1,7 @@
 {
-  "generated_at": "2026-12-03T06:16:29.134Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-05T06:16:14.441Z",
+  "date": "2026-12-05",
   "topics": [
-    {
-      "id": "bitcoin",
-      "name": "bitcoin",
-      "aliases": [
-        "bitcoin"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
-      "name": "NSA advises immediate transition to post-quantum cryptography",
-      "aliases": [
-        "NSA advises immediate transition to post-quantum cryptography"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50730738",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
     {
       "id": "warren-buffett",
       "name": "Warren Buffett",
@@ -50,8 +10,8 @@
       ],
       "phase": "climbing",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
-      "days_seen": 2,
+      "last_seen": "2026-12-05",
+      "days_seen": 3,
       "sources_seen": [
         "hackernews",
         "wikipedia"
@@ -64,21 +24,370 @@
       "needs_research": true
     },
     {
+      "id": "my-openai-dot-made-a-discovery-without-me-asking",
+      "name": "My OpenAI Dot made a discovery without me asking",
+      "aliases": [
+        "My OpenAI Dot made a discovery without me asking"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50768834",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
       "id": "michael-caine",
       "name": "Michael Caine",
       "aliases": [
         "Michael Caine",
         "Michael Caine filmography"
       ],
-      "phase": "holding",
+      "phase": "climbing",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
-      "days_seen": 2,
+      "last_seen": "2026-12-05",
+      "days_seen": 3,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.6,
+      "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "conference-championship-games",
+      "name": "conference championship games",
+      "aliases": [
+        "conference championship games"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "what-broke-when-i-enabled-pqc-for-git-and-ssh",
+      "name": "What broke when I enabled PQC for Git and SSH",
+      "aliases": [
+        "What broke when I enabled PQC for Git and SSH"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50770294",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "aliases": [
+        "Jensen Huang",
+        "Nvidia Reinstates Jensen Huang as CEO",
+        "BREAKING: jensen huang to steelers"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
+      "days_seen": 9,
+      "sources_seen": [
+        "bluesky",
+        "gdelt-ai",
+        "hackernews",
+        "lemmy",
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+      "summary": "Jensen Huang is the co-founder of Nvidia. The company's board reinstated him as president, CEO and director on November 23, 2026, eleven days after announcing his resignation.",
+      "why_now": "The reversal came after a sharp drop in Nvidia's stock and after the board said it had received input from senior US government officials. Huang is also scheduled to face congressional questioning in early December.",
+      "researched_at": "2026-11-24T14:39:52.252Z",
+      "needs_research": false
+    },
+    {
+      "id": "department-for-work-and-pensions",
+      "name": "department for work and pensions",
+      "aliases": [
+        "department for work and pensions"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.bbc.com/news/articles/c64gnrgdxex7o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "openai-smooth-four-dimensional-poincare-conjecture-disproved",
+      "name": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "aliases": [
+        "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50769342",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "kandinskylab-kandinsky-imagesr-2-0",
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "aliases": [
+        "kandinskylab/Kandinsky-ImageSR-2.0"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-05",
+      "days_seen": 4,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.254,
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "name": "Maatrubhumi: May War Rest in Peace",
+      "aliases": [
+        "Maatrubhumi: May War Rest in Peace"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "philadelphia-76ers",
+      "name": "philadelphia 76ers",
+      "aliases": [
+        "philadelphia 76ers"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.espn.in/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "crypto-exchange-binance",
+      "name": "crypto exchange binance",
+      "aliases": [
+        "crypto exchange binance"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.tradingview.com/news/binance_news:390fb2d72094b:0-russia-s-central-bank-residents-hold-740-million-in-crypto-on-centralized-exchanges-bitcoin-accounts-for-65/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-2026-film",
+      "name": "Ramayana (2026 film)",
+      "aliases": [
+        "Ramayana (2026 film)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "john-kennedy-louisiana-politician",
+      "name": "John Kennedy (Louisiana politician)",
+      "aliases": [
+        "John Kennedy (Louisiana politician)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-05",
+      "days_seen": 4,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.113,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
+      "days_seen": 14,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "chi-mcbride",
+      "name": "Chi McBride",
+      "aliases": [
+        "Chi McBride"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bitcoin",
+      "name": "bitcoin",
+      "aliases": [
+        "bitcoin"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
+      "name": "NSA advises immediate transition to post-quantum cryptography",
+      "aliases": [
+        "NSA advises immediate transition to post-quantum cryptography"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50730738",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -90,7 +399,7 @@
       "aliases": [
         "a fazenda 18 enquetes"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-03",
       "days_seen": 2,
@@ -110,7 +419,7 @@
       "aliases": [
         "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -130,7 +439,7 @@
       "aliases": [
         "Agent harnesses need their eBPF"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -150,7 +459,7 @@
       "aliases": [
         "california flash flooding"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -170,7 +479,7 @@
       "aliases": [
         "Shakira Caine"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-03",
       "days_seen": 2,
@@ -185,33 +494,12 @@
       "needs_research": false
     },
     {
-      "id": "kandinskylab-kandinsky-imagesr-2-0",
-      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "aliases": [
-        "kandinskylab/Kandinsky-ImageSR-2.0"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
-      "days_seen": 3,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.259,
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "carolin-kebekus",
       "name": "carolin kebekus",
       "aliases": [
         "carolin kebekus"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -231,7 +519,7 @@
       "aliases": [
         "jamie carragher mauricio pochettino man utd"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -246,32 +534,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-03",
-      "days_seen": 13,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "tom-clancy-s-rainbow-six-siege",
       "name": "Tom Clancy's Rainbow Six Siege",
       "aliases": [
         "Tom Clancy's Rainbow Six Siege"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-03",
       "days_seen": 2,
@@ -292,7 +560,7 @@
       "aliases": [
         "Susan Buffett"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -312,7 +580,7 @@
       "aliases": [
         "Patricia Haines"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-03",
       "days_seen": 2,
@@ -332,7 +600,7 @@
       "aliases": [
         "Howard Graham Buffett"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -352,7 +620,7 @@
       "aliases": [
         "Berkshire Hathaway"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "days_seen": 1,
@@ -659,7 +927,7 @@
       "aliases": [
         "Counter-Strike 2"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
       "days_seen": 4,
@@ -680,7 +948,7 @@
       "aliases": [
         "immigration news"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -700,7 +968,7 @@
       "aliases": [
         "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -721,7 +989,7 @@
         "mike love",
         "Mike Love"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-01",
       "days_seen": 3,
@@ -743,7 +1011,7 @@
       "aliases": [
         "Best Buy will officially sell physical media in stores again"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -763,7 +1031,7 @@
       "aliases": [
         "nme"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -783,7 +1051,7 @@
       "aliases": [
         "Survivor Series: WarGames (2026)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-01",
       "days_seen": 3,
@@ -804,7 +1072,7 @@
       "aliases": [
         "2026 Spanish general election"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-01",
       "days_seen": 2,
@@ -825,7 +1093,7 @@
       "aliases": [
         "amber weather warnings"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -845,7 +1113,7 @@
       "aliases": [
         "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -865,7 +1133,7 @@
       "aliases": [
         "poundland"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -885,7 +1153,7 @@
       "aliases": [
         "Advent of Puzzles – An advent calendar with 25 logic puzzles"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -906,7 +1174,7 @@
       "aliases": [
         "india gold price drop"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "days_seen": 1,
@@ -926,7 +1194,7 @@
       "aliases": [
         "The Beach Boys"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-01",
       "days_seen": 2,
@@ -946,7 +1214,7 @@
       "aliases": [
         "Archaic smile"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-01",
       "days_seen": 3,
@@ -966,7 +1234,7 @@
       "aliases": [
         "Elizabeth Holmes"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
       "days_seen": 4,
@@ -986,7 +1254,7 @@
       "aliases": [
         "Al Jardine"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-01",
       "days_seen": 2,
@@ -1006,7 +1274,7 @@
       "aliases": [
         "shane steichen"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1026,7 +1294,7 @@
       "aliases": [
         "Sudoku's Hidden Rule"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1046,7 +1314,7 @@
       "aliases": [
         "aftershock"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1066,7 +1334,7 @@
       "aliases": [
         "Claude and I found a dwarf planet candidate"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1086,7 +1354,7 @@
       "aliases": [
         "iran news"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1106,7 +1374,7 @@
       "aliases": [
         "Post-quantum encryption adoption"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1126,7 +1394,7 @@
       "aliases": [
         "slalom killington"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1146,7 +1414,7 @@
       "aliases": [
         "tv9 marathi live"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "days_seen": 1,
@@ -1597,27 +1865,6 @@
       ],
       "signal": 0.1,
       "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.093,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2080,33 +2327,6 @@
       "needs_research": false
     },
     {
-      "id": "jensen-huang",
-      "name": "Jensen Huang",
-      "aliases": [
-        "Jensen Huang",
-        "Nvidia Reinstates Jensen Huang as CEO",
-        "BREAKING: jensen huang to steelers"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-26",
-      "days_seen": 8,
-      "sources_seen": [
-        "bluesky",
-        "gdelt-ai",
-        "hackernews",
-        "lemmy",
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.129,
-      "url": "https://bsky.app/profile/jcsalterego.bsky.social/post/3n363w34g222o",
-      "summary": "Jensen Huang is the co-founder of Nvidia. The company's board reinstated him as president, CEO and director on November 23, 2026, eleven days after announcing his resignation.",
-      "why_now": "The reversal came after a sharp drop in Nvidia's stock and after the board said it had received input from senior US government officials. Huang is also scheduled to face congressional questioning in early December.",
-      "researched_at": "2026-11-24T14:39:52.252Z",
-      "needs_research": false
-    },
-    {
       "id": "bangladesh-vs-south-africa",
       "name": "bangladesh vs south africa",
       "aliases": [
@@ -2410,395 +2630,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "uae-vs-india-a",
-      "name": "uae vs india a",
-      "aliases": [
-        "uae vs india a"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-a-vs-uae-live-score-acc-men-asia-cup-rising-stars-2026-group-b-tilak-varma-vaibhav-sooryavanshi-scorecard-live-streaming/liveblog/136118069.cms",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "full-moon-beaver-moon",
-      "name": "full moon beaver moon",
-      "aliases": [
-        "full moon beaver moon"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.bbc.co.uk/news/videos/cw7v27n5d38go",
-      "summary": "The Beaver Moon is the traditional name for November's full moon. In 2026 it reached peak fullness at 14:53 UTC on November 24 and counts as a supermoon.",
-      "why_now": "The full moon peaked today, November 24, and Space.com describes it as a supermoon.",
-      "researched_at": "2026-11-24T14:39:57.367Z",
-      "needs_research": false
-    },
-    {
-      "id": "stalwart-is-now-a-drop-in-replacement-for-microsoft-exchange",
-      "name": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-      "aliases": [
-        "Stalwart is now a drop-in replacement for Microsoft Exchange"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50620349",
-      "summary": "Stalwart, an open source mail server, says version 1.2.0 released November 23, 2026 can stand in for Microsoft Exchange by speaking Exchange's client protocols. Commenters dispute the phrase drop-in.",
-      "why_now": "The project's announcement post, titled with the drop-in claim, reached the top of Hacker News on release day.",
-      "researched_at": "2026-11-24T14:39:52.381Z",
-      "needs_research": false
-    },
-    {
-      "id": "ladybird-is-now-in-alpha",
-      "name": "Ladybird is now in alpha",
-      "aliases": [
-        "Ladybird is now in alpha"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50614249",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lakers-vs-jazz",
-      "name": "lakers vs jazz",
-      "aliases": [
-        "lakers vs jazz",
-        "lakers x jazz"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-24",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/19/jazz-surpreende-lakers-encerra-serie-de-nove-vitorias-e-frustra-noite-de-doncic.ghtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "bolsa-familia-dezembro",
-      "name": "bolsa familia dezembro",
-      "aliases": [
-        "bolsa familia dezembro"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://istoedinheiro.com.br/bolsa-familia-dezembro-2026-calendario-antecipado-nis",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "qwen-qwen3-8-27b",
-      "name": "Qwen/Qwen3.8-27B",
-      "aliases": [
-        "Qwen/Qwen3.8-27B"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "huggingface"
-      ],
-      "signal": 0.139,
-      "url": "https://news.ycombinator.com/item?id=50611402",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "charlotte-fc-vs-chicago-fire-fc-standings",
-      "name": "charlotte fc vs chicago fire fc standings",
-      "aliases": [
-        "charlotte fc vs chicago fire fc standings"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.cbsnews.com/chicago/news/charlotte-edges-fire-2-1-in-first-round-opener/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "free-alternative-tv-network-built-from-the-internet-archive",
-      "name": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "aliases": [
-        "Free alternative TV network built from the Internet Archive's forgotten videos"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50606192",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "king-tides-flooding",
-      "name": "king tides flooding",
-      "aliases": [
-        "king tides flooding"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.yahoo.com/news/weather-news/articles/bay-area-airports-coast-under-171057449.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xnu-linux-full-os-x-gui-userspace-on-linux",
-      "name": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "aliases": [
-        "XNU Linux: Full OS X GUI Userspace on Linux"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50607261",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "earthquake-now",
-      "name": "earthquake now",
-      "aliases": [
-        "earthquake now"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.nytimes.com/2026/11/20/us/earthquakes-california-los-angeles-pinnacles.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "tom-jackson-american-football-born-1951",
-      "name": "Tom Jackson (American football, born 1951)",
-      "aliases": [
-        "Tom Jackson (American football, born 1951)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Tom_Jackson_(American_football%2C_born_1951)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-birds-of-gta-6-a-field-guide-to-vice-city-and-leonida-s",
-      "name": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "aliases": [
-        "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "youtube"
-      ],
-      "signal": 0.229,
-      "url": "https://news.ycombinator.com/item?id=50602843",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "grand-theft-auto-v-enhanced",
-      "name": "Grand Theft Auto V Enhanced",
-      "aliases": [
-        "Grand Theft Auto V Enhanced"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-23",
-      "days_seen": 2,
-      "sources_seen": [
-        "steam",
-        "wikipedia"
-      ],
-      "signal": 0.227,
-      "url": "https://store.steampowered.com/app/3240220",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dow-jones-stock-markets",
-      "name": "dow jones stock markets",
-      "aliases": [
-        "dow jones stock markets"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cyberleek",
-      "name": "cyberleek",
-      "aliases": [
-        "cyberleek"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://hothardware.com/news/can-my-pc-run-gta-6-min-rec-specs",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "miley-cyrus",
-      "name": "Miley Cyrus",
-      "aliases": [
-        "Miley Cyrus"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Miley_Cyrus",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-body-tv-series",
-      "name": "The Body (TV series)",
-      "aliases": [
-        "The Body (TV series)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-23",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
   "research_queue": [
-    "bitcoin",
-    "nsa-advises-immediate-transition-to-post-quantum-cryptograph",
-    "warren-buffett"
+    "warren-buffett",
+    "my-openai-dot-made-a-discovery-without-me-asking",
+    "michael-caine",
+    "conference-championship-games"
   ]
 }

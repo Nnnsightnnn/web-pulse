@@ -1,0 +1,35 @@
+{
+  "id": "department-for-work-and-pensions",
+  "name": "department for work and pensions",
+  "aliases": [
+    "department for work and pensions"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "department for work and pensions",
+          "url": "https://www.bbc.com/news/articles/c64gnrgdxex7o",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

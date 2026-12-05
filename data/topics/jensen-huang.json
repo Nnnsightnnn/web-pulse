@@ -7,9 +7,9 @@
     "BREAKING: jensen huang to steelers"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-26",
-  "days_seen": 8,
-  "phase": "closed",
+  "last_seen": "2026-12-05",
+  "days_seen": 9,
+  "phase": "climbing",
   "sources_seen": [
     "bluesky",
     "gdelt-ai",
@@ -246,6 +246,22 @@
           "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
           "rank": 16,
           "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Jensen Huang",
+          "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+          "rank": 3,
+          "movement": "returning"
         }
       ]
     }

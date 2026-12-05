@@ -5,9 +5,9 @@
     "Avengers: Doomsday"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
-  "days_seen": 3,
-  "phase": "closed",
+  "last_seen": "2026-12-05",
+  "days_seen": 4,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia",
     "youtube"
@@ -81,6 +81,30 @@
           "title": "Avengers: Doomsday All Trailers & TV Spots | IN ORDER THEY APPEAR",
           "url": "https://www.youtube.com/watch?v=JFStr4Tvur0",
           "rank": 22,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.1125,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 16,
+          "movement": "returning"
+        },
+        {
+          "source": "youtube",
+          "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+          "url": "https://www.youtube.com/watch?v=tK8Cbe7xozw",
+          "rank": 20,
           "movement": "new"
         }
       ]

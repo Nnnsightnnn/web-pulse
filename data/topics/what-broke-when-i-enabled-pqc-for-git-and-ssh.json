@@ -1,0 +1,35 @@
+{
+  "id": "what-broke-when-i-enabled-pqc-for-git-and-ssh",
+  "name": "What broke when I enabled PQC for Git and SSH",
+  "aliases": [
+    "What broke when I enabled PQC for Git and SSH"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "url": "https://news.ycombinator.com/item?id=50770294",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

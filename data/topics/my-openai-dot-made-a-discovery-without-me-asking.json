@@ -1,0 +1,35 @@
+{
+  "id": "my-openai-dot-made-a-discovery-without-me-asking",
+  "name": "My OpenAI Dot made a discovery without me asking",
+  "aliases": [
+    "My OpenAI Dot made a discovery without me asking"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crypto-exchange-binance",
+  "name": "crypto exchange binance",
+  "aliases": [
+    "crypto exchange binance"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "crypto exchange binance",
+          "url": "https://www.tradingview.com/news/binance_news:390fb2d72094b:0-russia-s-central-bank-residents-hold-740-million-in-crypto-on-centralized-exchanges-bitcoin-accounts-for-65/",
+          "rank": 5,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
