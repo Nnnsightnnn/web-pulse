@@ -76,11 +76,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Sir Michael Caine, the British actor and two-time Oscar winner, died at his home in London on December 1, 2026, at age 93, his family said.",
+    "why_now": "His family announced his death on December 1, and tributes and retrospectives of his career are circulating.",
+    "background": [
+      "Born Maurice Joseph Micklewhite in London on March 14, 1933, he served as an infantryman in the Korean War before rising to fame in the 1960s with Zulu, The Ipcress File and Alfie.",
+      "He won Academy Awards for supporting roles in Hannah and Her Sisters and The Cider House Rules, played Alfred Pennyworth in Christopher Nolan's Batman trilogy, and was knighted in 2000.",
+      "He announced his retirement from acting in 2023, after The Great Escaper. The family statement said he died peacefully, surrounded by his family."
+    ],
+    "sources": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93",
+        "title": "British actor Michael Caine dies at age 93 (Al Jazeera)",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+        "title": "Michael Caine - Wikipedia",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      }
+    ],
+    "researched_at": "2026-12-05T07:40:32.546Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true,
-  "research_skipped": {
-    "at": "2026-12-02T07:41:13.716Z",
-    "reason": "Only a heavily edited Wikipedia page reports a death; no independent source found, so no explainer until confirmed"
-  }
+  "needs_research": false
 }

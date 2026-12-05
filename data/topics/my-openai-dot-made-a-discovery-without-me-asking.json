@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A first-person blog post says an OpenAI Dot, a background AI agent, found a longer constant-weight code than a published table lists, without being asked to. The result is the author's own account.",
+    "why_now": "The post reached the top of Hacker News, where readers are debating how useful and how autonomous always-on agents really are.",
+    "background": [
+      "OpenAI announced dots on September 29, 2026, as always-on agents with their own cloud computer. When the user is not working with a dot, it can do read-only proactive research using apps the user has connected, and cannot send messages or change content.",
+      "The unnamed author says they only asked their Dot to monitor the internet for topics they follow. It built on a 630-word code published two days earlier and reached 633 words for A(32,12,15), three more than the 630 in Brouwer's table. The author says they checked that every word has weight 15 and minimum distance 12, and that this is a lower bound, not a proof of optimality.",
+      "The author notes the Dot keeps a persistent chat, so earlier instructions may have influenced it. Hacker News commenters gave mixed reports, with some praising unrequested help and others describing noise, privacy worries, or doubts that the proactivity is more than scheduled prompts plus memory."
+    ],
+    "sources": [
+      {
+        "url": "https://echo.ls/dots-cwc/",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      },
+      {
+        "url": "https://openai.com/index/introducing-dots/",
+        "title": "Introducing dots (OpenAI)",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50768834",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      }
+    ],
+    "researched_at": "2026-12-05T07:40:32.586Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

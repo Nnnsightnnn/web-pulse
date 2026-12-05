@@ -3,6 +3,26 @@
   "date": "2026-12-05",
   "topics": [
     {
+      "id": "my-openai-dot-made-a-discovery-without-me-asking",
+      "name": "My OpenAI Dot made a discovery without me asking",
+      "aliases": [
+        "My OpenAI Dot made a discovery without me asking"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50768834",
+      "summary": "A first-person blog post says an OpenAI Dot, a background AI agent, found a longer constant-weight code than a published table lists, without being asked to. The result is the author's own account.",
+      "why_now": "The post reached the top of Hacker News, where readers are debating how useful and how autonomous always-on agents really are.",
+      "researched_at": "2026-12-05T07:40:32.586Z",
+      "needs_research": false
+    },
+    {
       "id": "warren-buffett",
       "name": "Warren Buffett",
       "aliases": [
@@ -18,30 +38,30 @@
       ],
       "signal": 0.8,
       "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Warren Buffett, the American investor who built Berkshire Hathaway from a failing New England textile firm, died on December 1, 2026, at age 96, according to Berkshire's announcement as reported by the AP.",
+      "why_now": "His death was announced on December 1, and readers are looking up his life, his legacy at Berkshire and what happens to his fortune.",
+      "researched_at": "2026-12-05T07:40:32.491Z",
+      "needs_research": false
     },
     {
-      "id": "my-openai-dot-made-a-discovery-without-me-asking",
-      "name": "My OpenAI Dot made a discovery without me asking",
+      "id": "conference-championship-games",
+      "name": "conference championship games",
       "aliases": [
-        "My OpenAI Dot made a discovery without me asking"
+        "conference championship games"
       ],
       "phase": "new",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
       "sources_seen": [
-        "hackernews"
+        "google-trends"
       ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50768834",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "signal": 0.4,
+      "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+      "summary": "Conference championship weekend in college football decides league titles and College Football Playoff seeding, led by the final SEC championship game between No. 1 Georgia and No. 5 Texas in Atlanta.",
+      "why_now": "The championship games are being played this weekend, and the outcomes affect seeding in the 12-team playoff bracket.",
+      "researched_at": "2026-12-05T07:40:32.626Z",
+      "needs_research": false
     },
     {
       "id": "michael-caine",
@@ -59,30 +79,10 @@
       ],
       "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "conference-championship-games",
-      "name": "conference championship games",
-      "aliases": [
-        "conference championship games"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Sir Michael Caine, the British actor and two-time Oscar winner, died at his home in London on December 1, 2026, at age 93, his family said.",
+      "why_now": "His family announced his death on December 1, and tributes and retrospectives of his career are circulating.",
+      "researched_at": "2026-12-05T07:40:32.546Z",
+      "needs_research": false
     },
     {
       "id": "what-broke-when-i-enabled-pqc-for-git-and-ssh",
@@ -99,6 +99,26 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50770294",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "department-for-work-and-pensions",
+      "name": "department for work and pensions",
+      "aliases": [
+        "department for work and pensions"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.bbc.com/news/articles/c64gnrgdxex7o",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -129,26 +149,6 @@
       "summary": "Jensen Huang is the co-founder of Nvidia. The company's board reinstated him as president, CEO and director on November 23, 2026, eleven days after announcing his resignation.",
       "why_now": "The reversal came after a sharp drop in Nvidia's stock and after the board said it had received input from senior US government officials. Huang is also scheduled to face congressional questioning in early December.",
       "researched_at": "2026-11-24T14:39:52.252Z",
-      "needs_research": false
-    },
-    {
-      "id": "department-for-work-and-pensions",
-      "name": "department for work and pensions",
-      "aliases": [
-        "department for work and pensions"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.bbc.com/news/articles/c64gnrgdxex7o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
       "needs_research": false
     },
     {
@@ -2632,10 +2632,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "warren-buffett",
-    "my-openai-dot-made-a-discovery-without-me-asking",
-    "michael-caine",
-    "conference-championship-games"
-  ]
+  "research_queue": []
 }

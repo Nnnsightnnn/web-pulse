@@ -29,7 +29,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Conference championship weekend in college football decides league titles and College Football Playoff seeding, led by the final SEC championship game between No. 1 Georgia and No. 5 Texas in Atlanta.",
+    "why_now": "The championship games are being played this weekend, and the outcomes affect seeding in the 12-team playoff bracket.",
+    "background": [
+      "Georgia is 11-1 with the nation's highest point differential and is a near 10-point favorite. Texas is 10-2 and reached the game by beating Texas A&M 16-6 on Friday, edging Tennessee and Alabama in a three-way race. It is the 35th and final SEC title game.",
+      "The report says both teams are likely to make the playoff win or lose, so the stakes are seeding and home-site placement. Elsewhere, Utah beat Texas Tech 34-33 on a late touchdown in the Big 12, and Boise State beat San Diego State 28-17 in what the report calls a likely playoff clincher."
+    ],
+    "sources": [
+      {
+        "url": "https://www.ksl.com/article/51648754/georgia-texas-meet-in-final-sec-championship-with-playoff-stakes-and-history-on-the-line",
+        "title": "Georgia, Texas meet in final SEC championship (AP via KSL)",
+        "fetched_at": "2026-12-05T07:40:32Z"
+      }
+    ],
+    "researched_at": "2026-12-05T07:40:32.626Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
