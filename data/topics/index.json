@@ -3,26 +3,6 @@
   "date": "2026-12-06",
   "topics": [
     {
-      "id": "nidal-hasan",
-      "name": "Nidal Hasan",
-      "aliases": [
-        "Nidal Hasan"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "mai-transcribe-2-5-the-new-frontier-of-speech-recognition",
       "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "aliases": [
@@ -37,30 +17,30 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50780836",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "MAI Transcribe 2.5 is a speech recognition model from Microsoft AI, published December 3, 2026, that supports 65 languages and is priced at $0.10 per hour of audio.",
+      "why_now": "Microsoft claims it tops several accuracy benchmarks and transcribes an hour of audio in under 6 seconds, and the announcement reached the top of Hacker News.",
+      "researched_at": "2026-12-06T07:40:31.211Z",
+      "needs_research": false
     },
     {
-      "id": "maatrubhumi-may-war-rest-in-peace",
-      "name": "Maatrubhumi: May War Rest in Peace",
+      "id": "nidal-hasan",
+      "name": "Nidal Hasan",
       "aliases": [
-        "Maatrubhumi: May War Rest in Peace"
+        "Nidal Hasan"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-12-05",
+      "phase": "new",
+      "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "days_seen": 2,
+      "days_seen": 1,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+      "summary": "Nidal Hasan, a former Army psychiatrist convicted of the 2009 Fort Hood shooting that killed 13 people, was executed by firing squad at Fort Hood on December 5, 2026.",
+      "why_now": "The execution is the first by the US military since 1961 and the first by Army firing squad since 1945, so it is drawing wide coverage.",
+      "researched_at": "2026-12-06T07:40:31.159Z",
+      "needs_research": false
     },
     {
       "id": "jeff-traylor",
@@ -77,10 +57,10 @@
       ],
       "signal": 0.4,
       "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Jeff Traylor, who coached UTSA football from 2019, left on November 29, 2026 to become head coach at Baylor, and then flipped seven UTSA recruits to Baylor before signing day.",
+      "why_now": "The recruiting flips came in the days before National Signing Day, and UTSA is searching for a replacement.",
+      "researched_at": "2026-12-06T07:40:34.049Z",
+      "needs_research": false
     },
     {
       "id": "joint-statement-from-anthropic-and-openai-on-recent-advances",
@@ -100,6 +80,26 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "name": "Maatrubhumi: May War Rest in Peace",
+      "aliases": [
+        "Maatrubhumi: May War Rest in Peace"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+      "summary": "Maatrubhumi: May War Rest in Peace is a Hindi war film starring Salman Khan, loosely based on the 2020 India-China clash in the Galwan Valley, released in theatres on December 4, 2026.",
+      "why_now": "It opened this week to mixed reviews and a modest first day, after a long history of title changes, reshoots and delays.",
+      "researched_at": "2026-12-06T07:40:31.255Z",
       "needs_research": false
     },
     {
@@ -184,21 +184,20 @@
       "needs_research": false
     },
     {
-      "id": "michael-caine",
-      "name": "Michael Caine",
+      "id": "cruz-azul-x-toluca",
+      "name": "cruz azul x toluca",
       "aliases": [
-        "Michael Caine",
-        "Michael Caine filmography"
+        "cruz azul x toluca"
       ],
-      "phase": "holding",
-      "first_seen": "2026-12-02",
+      "phase": "new",
+      "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "days_seen": 4,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "google-trends"
       ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+      "signal": 0.16,
+      "url": "https://www.metropoles.com/esportes/rival-do-palmeiras-no-intercontinental-toluca-encara-semifinal-no-mexico",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -225,26 +224,6 @@
       "needs_research": false
     },
     {
-      "id": "cruz-azul-x-toluca",
-      "name": "cruz azul x toluca",
-      "aliases": [
-        "cruz azul x toluca"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.metropoles.com/esportes/rival-do-palmeiras-no-intercontinental-toluca-encara-semifinal-no-mexico",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "warren-buffett",
       "name": "Warren Buffett",
       "aliases": [
@@ -260,9 +239,9 @@
       ],
       "signal": 0.114,
       "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Warren Buffett, the American investor who built Berkshire Hathaway from a failing New England textile firm, died on December 1, 2026, at age 96, according to Berkshire's announcement as reported by the AP.",
+      "why_now": "His death was announced on December 1, and readers are looking up his life, his legacy at Berkshire and what happens to his fortune.",
+      "researched_at": "2026-12-05T07:40:32.491Z",
       "needs_research": false
     },
     {
@@ -340,9 +319,9 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50768834",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "A first-person blog post says an OpenAI Dot, a background AI agent, found a longer constant-weight code than a published table lists, without being asked to. The result is the author's own account.",
+      "why_now": "The post reached the top of Hacker News, where readers are debating how useful and how autonomous always-on agents really are.",
+      "researched_at": "2026-12-05T07:40:32.586Z",
       "needs_research": false
     },
     {
@@ -360,9 +339,30 @@
       ],
       "signal": 0.4,
       "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Conference championship weekend in college football decides league titles and College Football Playoff seeding, led by the final SEC championship game between No. 1 Georgia and No. 5 Texas in Atlanta.",
+      "why_now": "The championship games are being played this weekend, and the outcomes affect seeding in the 12-team playoff bracket.",
+      "researched_at": "2026-12-05T07:40:32.626Z",
+      "needs_research": false
+    },
+    {
+      "id": "michael-caine",
+      "name": "Michael Caine",
+      "aliases": [
+        "Michael Caine",
+        "Michael Caine filmography"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+      "summary": "Sir Michael Caine, the British actor and two-time Oscar winner, died at his home in London on December 1, 2026, at age 93, his family said.",
+      "why_now": "His family announced his death on December 1, and tributes and retrospectives of his career are circulating.",
+      "researched_at": "2026-12-05T07:40:32.546Z",
       "needs_research": false
     },
     {
@@ -2547,10 +2547,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "nidal-hasan",
-    "mai-transcribe-2-5-the-new-frontier-of-speech-recognition",
-    "maatrubhumi-may-war-rest-in-peace",
-    "jeff-traylor"
-  ]
+  "research_queue": []
 }

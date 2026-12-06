@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Nidal Hasan, a former Army psychiatrist convicted of the 2009 Fort Hood shooting that killed 13 people, was executed by firing squad at Fort Hood on December 5, 2026.",
+    "why_now": "The execution is the first by the US military since 1961 and the first by Army firing squad since 1945, so it is drawing wide coverage.",
+    "background": [
+      "Hasan opened fire at the Soldier Readiness Center at Fort Hood on November 5, 2009, killing 13 people and wounding more than 30. A military panel convicted him in August 2013 and recommended death. Appeals were exhausted, and the Supreme Court declined to intervene in the final days.",
+      "He was pronounced dead at 1:17 p.m. local time, according to the Army as reported by Euronews. The firing squad was made up of volunteer soldiers. An earlier plan to livestream the execution drew bipartisan criticism and was dropped, though survivors and victims' families could attend in person."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+        "title": "Nidal Hasan (Wikipedia)",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+        "title": "US military carries out execution of Fort Hood attacker by firing squad (Euronews)",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      }
+    ],
+    "researched_at": "2026-12-06T07:40:31.159Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

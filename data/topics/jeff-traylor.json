@@ -29,7 +29,53 @@
       ]
     }
   ],
-  "explainer": null,
-  "explainer_history": [],
-  "needs_research": true
+  "explainer": {
+    "summary": "Jeff Traylor, who coached UTSA football from 2019, left on November 29, 2026 to become head coach at Baylor, and then flipped seven UTSA recruits to Baylor before signing day.",
+    "why_now": "The recruiting flips came in the days before National Signing Day, and UTSA is searching for a replacement.",
+    "background": [
+      "UTSA credited Traylor with multiple conference championships, six bowl games and 63 wins. The team finished 10-2 this season. UTSA has hired a search firm, and a local report names Florida Atlantic coach Zack Kittley as its top choice, which UTSA has not confirmed.",
+      "WOAI reported seven UTSA commits, including three quarterbacks, moved to Baylor, and UTSA did not announce a recruiting class."
+    ],
+    "sources": [
+      {
+        "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
+        "title": "Traylor flips seven UTSA recruits to Baylor (News 4 San Antonio)",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      },
+      {
+        "url": "https://news4sanantonio.com/sports/sports-newsletter/utsa-athletics-officially-announces-departure-of-head-football-coach-jeff-traylor",
+        "title": "UTSA announces departure of Jeff Traylor (News 4 San Antonio)",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      }
+    ],
+    "researched_at": "2026-12-06T07:40:34.049Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
+  "explainer_history": [
+    {
+      "summary": "Jeff Traylor, who coached UTSA football from 2019, left on November 29, 2026 to become head coach at Baylor, and then flipped seven UTSA recruits to Baylor before signing day.",
+      "why_now": "The recruiting flips came in the days before National Signing Day, and UTSA is searching for a replacement.",
+      "background": [
+        "UTSA credited Traylor with multiple conference championships, six bowl games and 63 wins. The team finished 10-2 this season. UTSA has hired a search firm, and a local report names Florida Atlantic coach Zach Kittley as its top choice, which UTSA has not confirmed.",
+        "WOAI reported seven UTSA commits, including three quarterbacks, moved to Baylor, and UTSA did not announce a recruiting class."
+      ],
+      "sources": [
+        {
+          "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
+          "title": "Traylor flips seven UTSA recruits to Baylor (News 4 San Antonio)",
+          "fetched_at": "2026-12-06T07:40:11Z"
+        },
+        {
+          "url": "https://news4sanantonio.com/sports/sports-newsletter/utsa-athletics-officially-announces-departure-of-head-football-coach-jeff-traylor",
+          "title": "UTSA announces departure of Jeff Traylor (News 4 San Antonio)",
+          "fetched_at": "2026-12-06T07:40:11Z"
+        }
+      ],
+      "researched_at": "2026-12-06T07:40:31.292Z",
+      "phase_at_research": "new",
+      "engine": "ai"
+    }
+  ],
+  "needs_research": false
 }
