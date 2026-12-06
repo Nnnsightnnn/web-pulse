@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-06T06:15:53.028Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 10437123.409616003,
+      "volume_total": 18018369.117075,
+      "liquidity": 208467.48951,
+      "yes_price": 0.0525,
+      "leader": {
+        "name": "No",
+        "price": 0.9475
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 7,
+      "movement": "climbing"
+    },
+    {
+      "rank": 2,
+      "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-nip-lgc-2026-12-06",
+      "volume_24h": 925007.8945039999,
+      "volume_total": 925007.8945039999,
+      "liquidity": 264708.4742,
+      "yes_price": 0.555,
+      "leader": {
+        "name": "NIP",
+        "price": 0.555
+      },
+      "end_date": "2026-12-06T12:00:00Z",
+      "outcomes": [
+        "NIP",
+        "Legacy"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+      "volume_24h": 919045.9819999998,
+      "volume_total": 15380166.141410004,
+      "liquidity": 306098.39237,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-09T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 754161.105232,
+      "volume_total": 5642810.087685,
+      "liquidity": 110417.79665,
+      "yes_price": 0.6195,
+      "leader": {
+        "name": "Yes",
+        "price": 0.6195
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Will the US confirm that aliens exist before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
+      "volume_24h": 635392.9963420001,
+      "volume_total": 49036272.14516399,
+      "liquidity": 1440508.62075,
+      "yes_price": 0.0085,
+      "leader": {
+        "name": "No",
+        "price": 0.9915
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-mouz-ts7-2026-12-06",
+      "volume_24h": 446532.037135,
+      "volume_total": 446532.037135,
+      "liquidity": 1159816.1985,
+      "yes_price": 0.495,
+      "leader": {
+        "name": "Spirit",
+        "price": 0.505
+      },
+      "end_date": "2026-12-06T17:00:00Z",
+      "outcomes": [
+        "MOUZ",
+        "Spirit"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3",
+      "url": "https://polymarket.com/event/cs2-navi-aur1-2026-12-06",
+      "volume_24h": 368571.00315000006,
+      "volume_total": 368571.00315000006,
+      "liquidity": 1548227.2403,
+      "yes_price": 0.645,
+      "leader": {
+        "name": "Natus Vincere",
+        "price": 0.645
+      },
+      "end_date": "2026-12-06T14:30:00Z",
+      "outcomes": [
+        "Natus Vincere",
+        "Aurora Gaming"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "US x Iran Effective Ceasefire by November 22?",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "volume_24h": 344686.62499999994,
+      "volume_total": 1975345.755716,
+      "liquidity": 1577691.68522,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-11-22T20:29:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 11,
+      "movement": "climbing"
+    },
+    {
+      "rank": 9,
+      "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026",
+      "volume_24h": 278970.5535140001,
+      "volume_total": 430452.136752,
+      "liquidity": 42782.83686,
+      "yes_price": 0.1745,
+      "leader": {
+        "name": "No",
+        "price": 0.8255
+      },
+      "end_date": "2026-12-07T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 21,
+      "movement": "climbing"
+    },
+    {
+      "rank": 10,
+      "title": "Spread: Bears (-2.5)",
+      "url": "https://polymarket.com/event/nfl-jax-chi-2026-12-06",
+      "volume_24h": 223023.983537,
+      "volume_total": 230469.225791,
+      "liquidity": 387345.6808,
+      "yes_price": 0.565,
+      "leader": {
+        "name": "Bears",
+        "price": 0.565
+      },
+      "end_date": "2026-12-06T18:00:00Z",
+      "outcomes": [
+        "Bears",
+        "Jaguars"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "volume_24h": 222872.98928100005,
+      "volume_total": 38812080.23322699,
+      "liquidity": 219485.81021,
+      "yes_price": 0.0775,
+      "leader": {
+        "name": "No",
+        "price": 0.9225
+      },
+      "end_date": "2026-10-28T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 22,
+      "movement": "climbing"
+    },
+    {
+      "rank": 12,
+      "title": "Spread: Buccaneers (-5.5)",
+      "url": "https://polymarket.com/event/nfl-lac-tb-2026-12-06",
+      "volume_24h": 193176.13210400005,
+      "volume_total": 196581.78921500006,
+      "liquidity": 324459.1734,
+      "yes_price": 0.515,
+      "leader": {
+        "name": "Buccaneers",
+        "price": 0.515
+      },
+      "end_date": "2026-12-06T18:00:00Z",
+      "outcomes": [
+        "Buccaneers",
+        "Chargers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Russia military action against an EU country by December 31, 2026?",
+      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+      "volume_24h": 187492.642627,
+      "volume_total": 1036153.6008010001,
+      "liquidity": 51437.20413,
+      "yes_price": 0.443,
+      "leader": {
+        "name": "No",
+        "price": 0.557
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 15,
+      "movement": "climbing"
+    },
+    {
+      "rank": 14,
+      "title": "Will Christine Lagarde win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 182398.795364,
+      "volume_total": 4552131.369785,
+      "liquidity": 280202.30539,
+      "yes_price": 0.0055,
+      "leader": {
+        "name": "No",
+        "price": 0.9945
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Will Viktoria Plzen finish first in UEL league phase?",
+      "url": "https://polymarket.com/event/uefa-europa-league-league-phase-winner",
+      "volume_24h": 180290.47999999998,
+      "volume_total": 184032.8,
+      "liquidity": 2557.12672,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-02-28T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Nonthaburi 3: Corban Crowther vs Grigoriy Lomakin",
+      "url": "https://polymarket.com/event/atp-crowthe-lomakin-2026-12-05",
+      "volume_24h": 156239.00949799997,
+      "volume_total": 156239.00949799997,
+      "liquidity": 59700.14483,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Corban Crowther",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-13T04:10:00Z",
+      "outcomes": [
+        "Corban Crowther",
+        "Grigoriy Lomakin"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Will NK Slaven Belupo vs. HNK Hajduk Split end in a draw?",
+      "url": "https://polymarket.com/event/hr1-sla-haj-2026-12-05",
+      "volume_24h": 146156.94758200005,
+      "volume_total": 146156.947582,
+      "liquidity": 26317.60723,
+      "yes_price": 0.9775,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9775
+      },
+      "end_date": "2026-12-05T17:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "volume_24h": 135479.304068,
+      "volume_total": 2331970.121535,
+      "liquidity": 268316.20903,
+      "yes_price": 0.16,
+      "leader": {
+        "name": "No",
+        "price": 0.84
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 8,
+      "movement": "falling"
+    },
+    {
+      "rank": 19,
+      "title": "Nonthaburi 3: Veerawit Kamput vs Nitin Kumar Sinha",
+      "url": "https://polymarket.com/event/atp-kamput-sinha-2026-12-05",
+      "volume_24h": 124675.78161000002,
+      "volume_total": 124675.78161000002,
+      "liquidity": 90867.40577,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Veerawit Kamput",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-13T04:10:00Z",
+      "outcomes": [
+        "Veerawit Kamput",
+        "Nitin Kumar Sinha"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Gonzaga Bulldogs vs. UCLA Bruins",
+      "url": "https://polymarket.com/event/cbb-gnzg-ucla-2026-12-05",
+      "volume_24h": 124130.92995200002,
+      "volume_total": 122187.705333,
+      "liquidity": 59987.8015,
+      "yes_price": 0.385,
+      "leader": {
+        "name": "UCLA Bruins",
+        "price": 0.615
+      },
+      "end_date": "2026-12-06T04:30:00Z",
+      "outcomes": [
+        "Gonzaga Bulldogs",
+        "UCLA Bruins"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Will Anthropic announce bankruptcy by December 31, 2027?",
+      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+      "volume_24h": 123672.926882,
+      "volume_total": 3095730.5084379995,
+      "liquidity": 109894.7788,
+      "yes_price": 0.095,
+      "leader": {
+        "name": "No",
+        "price": 0.905
+      },
+      "end_date": "2028-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 22,
+      "title": "Will Take-Two report between 12 million and 15 million GTA VI units sold before 2027?",
+      "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027",
+      "volume_24h": 122352,
+      "volume_total": 120434.00436999998,
+      "liquidity": 5224.71129,
+      "yes_price": 0.018,
+      "leader": {
+        "name": "No",
+        "price": 0.982
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will Milwaukee Bucks win the 2027 NBA Finals?",
+      "url": "https://polymarket.com/event/nba-2027-champion",
+      "volume_24h": 101100,
+      "volume_total": 1106527.0415210002,
+      "liquidity": 563173.87906,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2027-07-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 14,
+      "movement": "falling"
+    },
+    {
+      "rank": 24,
+      "title": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027",
+      "volume_24h": 99523.508576,
+      "volume_total": 433921.218637,
+      "liquidity": 33794.0062,
+      "yes_price": 0.475,
+      "leader": {
+        "name": "No",
+        "price": 0.525
+      },
+      "end_date": "2027-02-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Another Fed rate hike in 2026?",
+      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+      "volume_24h": 95985.83583099999,
+      "volume_total": 3585492.406378,
+      "liquidity": 418301.57939,
+      "yes_price": 0.9845,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9845
+      },
+      "end_date": "2026-12-10T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 6,
+      "movement": "falling"
+    }
+  ]
+}

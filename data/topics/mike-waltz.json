@@ -1,0 +1,35 @@
+{
+  "id": "mike-waltz",
+  "name": "Mike Waltz",
+  "aliases": [
+    "Mike Waltz"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Mike Waltz",
+          "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

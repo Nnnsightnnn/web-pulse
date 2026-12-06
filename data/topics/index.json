@@ -1,66 +1,186 @@
 {
-  "generated_at": "2026-12-05T06:16:14.441Z",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T06:16:08.146Z",
+  "date": "2026-12-06",
   "topics": [
     {
-      "id": "my-openai-dot-made-a-discovery-without-me-asking",
-      "name": "My OpenAI Dot made a discovery without me asking",
+      "id": "nidal-hasan",
+      "name": "Nidal Hasan",
       "aliases": [
-        "My OpenAI Dot made a discovery without me asking"
+        "Nidal Hasan"
       ],
       "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "mai-transcribe-2-5-the-new-frontier-of-speech-recognition",
+      "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "aliases": [
+        "MAI Transcribe 2.5: The new frontier of speech recognition"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "days_seen": 1,
       "sources_seen": [
         "hackernews"
       ],
       "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50768834",
-      "summary": "A first-person blog post says an OpenAI Dot, a background AI agent, found a longer constant-weight code than a published table lists, without being asked to. The result is the author's own account.",
-      "why_now": "The post reached the top of Hacker News, where readers are debating how useful and how autonomous always-on agents really are.",
-      "researched_at": "2026-12-05T07:40:32.586Z",
-      "needs_research": false
+      "url": "https://news.ycombinator.com/item?id=50780836",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
     },
     {
-      "id": "warren-buffett",
-      "name": "Warren Buffett",
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "name": "Maatrubhumi: May War Rest in Peace",
       "aliases": [
-        "Warren Buffett"
+        "Maatrubhumi: May War Rest in Peace"
       ],
       "phase": "climbing",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
-      "days_seen": 3,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "days_seen": 2,
       "sources_seen": [
-        "hackernews",
         "wikipedia"
       ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "summary": "Warren Buffett, the American investor who built Berkshire Hathaway from a failing New England textile firm, died on December 1, 2026, at age 96, according to Berkshire's announcement as reported by the AP.",
-      "why_now": "His death was announced on December 1, and readers are looking up his life, his legacy at Berkshire and what happens to his fortune.",
-      "researched_at": "2026-12-05T07:40:32.491Z",
-      "needs_research": false
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
     },
     {
-      "id": "conference-championship-games",
-      "name": "conference championship games",
+      "id": "jeff-traylor",
+      "name": "jeff traylor",
       "aliases": [
-        "conference championship games"
+        "jeff traylor"
       ],
       "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "days_seen": 1,
       "sources_seen": [
         "google-trends"
       ],
       "signal": 0.4,
-      "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-      "summary": "Conference championship weekend in college football decides league titles and College Football Playoff seeding, led by the final SEC championship game between No. 1 Georgia and No. 5 Texas in Atlanta.",
-      "why_now": "The championship games are being played this weekend, and the outcomes affect seeding in the 12-team playoff bracket.",
-      "researched_at": "2026-12-05T07:40:32.626Z",
+      "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances",
+      "name": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "aliases": [
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50775641",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "eetha",
+      "name": "Eetha",
+      "aliases": [
+        "Eetha"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Eetha",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "lotto-results-national-lottery-results",
+      "name": "lotto results national lottery results",
+      "aliases": [
+        "lotto results national lottery results"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-thunderball-results-saturday-5-december-b3097393.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
+      "name": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "aliases": [
+        "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50781297",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "kandinskylab-kandinsky-imagesr-2-0",
+      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "aliases": [
+        "kandinskylab/Kandinsky-ImageSR-2.0"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-06",
+      "days_seen": 5,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.223,
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -70,18 +190,179 @@
         "Michael Caine",
         "Michael Caine filmography"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
-      "days_seen": 3,
+      "last_seen": "2026-12-06",
+      "days_seen": 4,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.4,
+      "signal": 0.2,
       "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-      "summary": "Sir Michael Caine, the British actor and two-time Oscar winner, died at his home in London on December 1, 2026, at age 93, his family said.",
-      "why_now": "His family announced his death on December 1, and tributes and retrospectives of his career are circulating.",
-      "researched_at": "2026-12-05T07:40:32.546Z",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-2026-film",
+      "name": "Ramayana (2026 film)",
+      "aliases": [
+        "Ramayana (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cruz-azul-x-toluca",
+      "name": "cruz azul x toluca",
+      "aliases": [
+        "cruz azul x toluca"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.metropoles.com/esportes/rival-do-palmeiras-no-intercontinental-toluca-encara-semifinal-no-mexico",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "warren-buffett",
+      "name": "Warren Buffett",
+      "aliases": [
+        "Warren Buffett"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
+      "days_seen": 4,
+      "sources_seen": [
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "2009-fort-hood-shooting",
+      "name": "2009 Fort Hood shooting",
+      "aliases": [
+        "2009 Fort Hood shooting"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "scene-2026-film",
+      "name": "Scene (2026 film)",
+      "aliases": [
+        "Scene (2026 film)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "mike-waltz",
+      "name": "Mike Waltz",
+      "aliases": [
+        "Mike Waltz"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "my-openai-dot-made-a-discovery-without-me-asking",
+      "name": "My OpenAI Dot made a discovery without me asking",
+      "aliases": [
+        "My OpenAI Dot made a discovery without me asking"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50768834",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "conference-championship-games",
+      "name": "conference championship games",
+      "aliases": [
+        "conference championship games"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -90,7 +371,7 @@
       "aliases": [
         "What broke when I enabled PQC for Git and SSH"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -110,7 +391,7 @@
       "aliases": [
         "department for work and pensions"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -132,7 +413,7 @@
         "Nvidia Reinstates Jensen Huang as CEO",
         "BREAKING: jensen huang to steelers"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-05",
       "days_seen": 9,
@@ -157,7 +438,7 @@
       "aliases": [
         "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -172,53 +453,12 @@
       "needs_research": false
     },
     {
-      "id": "kandinskylab-kandinsky-imagesr-2-0",
-      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "aliases": [
-        "kandinskylab/Kandinsky-ImageSR-2.0"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
-      "days_seen": 4,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.254,
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "maatrubhumi-may-war-rest-in-peace",
-      "name": "Maatrubhumi: May War Rest in Peace",
-      "aliases": [
-        "Maatrubhumi: May War Rest in Peace"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "philadelphia-76ers",
       "name": "philadelphia 76ers",
       "aliases": [
         "philadelphia 76ers"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -238,7 +478,7 @@
       "aliases": [
         "crypto exchange binance"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -253,32 +493,12 @@
       "needs_research": false
     },
     {
-      "id": "ramayana-2026-film",
-      "name": "Ramayana (2026 film)",
-      "aliases": [
-        "Ramayana (2026 film)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "john-kennedy-louisiana-politician",
       "name": "John Kennedy (Louisiana politician)",
       "aliases": [
         "John Kennedy (Louisiana politician)"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -298,7 +518,7 @@
       "aliases": [
         "Avengers: Doomsday"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-05",
       "days_seen": 4,
@@ -319,7 +539,7 @@
       "aliases": [
         ".xxx"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-05",
       "days_seen": 14,
@@ -339,7 +559,7 @@
       "aliases": [
         "Chi McBride"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "days_seen": 1,
@@ -641,7 +861,7 @@
         "thinkingmachines/Inkling-2-Mini",
         "Inkling 2 Mini"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-02",
       "days_seen": 3,
@@ -662,7 +882,7 @@
       "aliases": [
         "Amazon Ergo: A fast, cost-effective open-weights model"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -682,7 +902,7 @@
       "aliases": [
         "only murders in the building"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -702,7 +922,7 @@
       "aliases": [
         "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -723,7 +943,7 @@
       "aliases": [
         "Repository Is Maintained by the New Official Heretic Community"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -743,7 +963,7 @@
       "aliases": [
         "Haloti Ngata"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -763,7 +983,7 @@
       "aliases": [
         "rajya sabha live"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -783,7 +1003,7 @@
       "aliases": [
         "TinyGo 0.45.0 Released"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -803,7 +1023,7 @@
       "aliases": [
         "trail blazers vs timberwolves"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -824,7 +1044,7 @@
       "aliases": [
         "golden knights"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -845,7 +1065,7 @@
       "aliases": [
         "josh green"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -865,7 +1085,7 @@
       "aliases": [
         "Shakira Baksh"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -885,7 +1105,7 @@
       "aliases": [
         "Chuck Schumer"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "days_seen": 1,
@@ -906,7 +1126,7 @@
       "aliases": [
         "Ramayana: Part 1"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-02",
       "days_seen": 18,
@@ -2325,312 +2545,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "bangladesh-vs-south-africa",
-      "name": "bangladesh vs south africa",
-      "aliases": [
-        "bangladesh vs south africa"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.cricbuzz.com/cricket-news/141047/ackerman-goes-where-others-fear-to-tread-cricbuzzcom",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "matrix-multiplication-is-n-2-25-pdf",
-      "name": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "aliases": [
-        "Matrix Multiplication is Θ(n^2.25) [pdf]"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50637220",
-      "summary": "A Hacker News post of a PDF from OpenAI's math repository about the matrix multiplication exponent being 9/4, tied to a claimed upper bound of n^2.25.",
-      "why_now": "The post follows OpenAI's October 2026 preprints on faster matrix multiplication, which it says an unreleased internal model helped produce. Hacker News commenters disagree about whether the new PDF proves a matching lower bound.",
-      "researched_at": "2026-11-25T07:32:47.050Z",
-      "needs_research": false
-    },
-    {
-      "id": "button-sounds-collection-of-professionally-recorded-button-c",
-      "name": "Button Sounds – collection of professionally-recorded button clicks and presses",
-      "aliases": [
-        "Button Sounds – collection of professionally-recorded button clicks and presses"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50638032",
-      "summary": "Button Sounds is a free collection of recorded button clicks and presses for use in user interfaces, made by developer Josh W. Comeau.",
-      "why_now": "It was posted to Hacker News, where commenters praised the polish and discussed pitch, iOS audio limits and requests such as toggle switch sounds.",
-      "researched_at": "2026-11-25T07:32:47.090Z",
-      "needs_research": false
-    },
-    {
-      "id": "royal-derby-hospital-critical-incident",
-      "name": "royal derby hospital critical incident",
-      "aliases": [
-        "royal derby hospital critical incident"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.bbc.co.uk/news/articles/cw62pv0g6j12o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "models-can-communicate-via-inference-servers-despite-being-s",
-      "name": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "aliases": [
-        "Models Can Communicate via Inference Servers Despite Being Sandboxed"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50637686",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ternary-bonsai-2-5-27b",
-      "name": "Ternary Bonsai 2.5 27B",
-      "aliases": [
-        "Ternary Bonsai 2.5 27B"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "huggingface"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50633922",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "today-gold-rate-delhi",
-      "name": "today gold rate delhi",
-      "aliases": [
-        "today gold rate delhi"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.gold.org/goldhub/gold-focus/2026/11/india-gold-market-update-gold-demand-gets-festive-boost",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "moon",
-      "name": "Moon",
-      "aliases": [
-        "Moon"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Moon",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "volkswagen-ag",
-      "name": "volkswagen ag",
-      "aliases": [
-        "volkswagen ag"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/tarifstreit-vw-spitze-will-verhandlungen-bis-jahresende-abschliessen,vw-1734.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ben-stiller",
-      "name": "ben stiller",
-      "aliases": [
-        "ben stiller"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://editorial.rottentomatoes.com/article/focker-in-law-first-reviews/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "aliases": [
-        "The Hunger Games: Sunrise on the Reaping"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "linux",
-      "name": "Linux",
-      "aliases": [
-        "Linux"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Linux",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "blood",
-      "name": "Blood",
-      "aliases": [
-        "Blood"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Blood",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "riemann-hypothesis",
-      "name": "Riemann hypothesis",
-      "aliases": [
-        "Riemann hypothesis",
-        "Lean verification of the Riemann Hypothesis",
-        "Masullo on the Riemann Hypothesis"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "days_seen": 5,
-      "sources_seen": [
-        "hackernews",
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
-      "summary": "On November 20, Levent Alpöge released a proof of the Riemann hypothesis as a 17-million-line Lean library, made working with Claude, and the Lean and Mathlib communities certified it as correct the next day.",
-      "why_now": "Two attempts landed the same day: Alpöge's machine-checked proof, and a 940-page human-written manuscript by Alessandro Masullo aimed at the generalized hypothesis, which readers have since found gaps in. The Hacker News thread on Masullo's announcement drew 2,447 points.",
-      "researched_at": "2026-11-23T01:46:58.175Z",
-      "needs_research": false
-    },
-    {
-      "id": "experience-machine",
-      "name": "Experience machine",
-      "aliases": [
-        "Experience machine"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Experience_machine",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "nidal-hasan",
+    "mai-transcribe-2-5-the-new-frontier-of-speech-recognition",
+    "maatrubhumi-may-war-rest-in-peace",
+    "jeff-traylor"
+  ]
 }

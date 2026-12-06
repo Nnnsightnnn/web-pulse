@@ -1,0 +1,35 @@
+{
+  "id": "nidal-hasan",
+  "name": "Nidal Hasan",
+  "aliases": [
+    "Nidal Hasan"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Nidal Hasan",
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+          "rank": 1,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

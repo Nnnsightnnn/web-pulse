@@ -5,9 +5,9 @@
     "Maatrubhumi: May War Rest in Peace"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-06",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -27,9 +27,25 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Maatrubhumi: May War Rest in Peace",
+          "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+          "rank": 2,
+          "movement": "climbing"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

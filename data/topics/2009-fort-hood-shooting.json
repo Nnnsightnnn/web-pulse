@@ -1,0 +1,35 @@
+{
+  "id": "2009-fort-hood-shooting",
+  "name": "2009 Fort Hood shooting",
+  "aliases": [
+    "2009 Fort Hood shooting"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "2009 Fort Hood shooting",
+          "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+          "rank": 8,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,9 +5,9 @@
     "Warren Buffett"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-05",
-  "days_seen": 3,
-  "phase": "climbing",
+  "last_seen": "2026-12-06",
+  "days_seen": 4,
+  "phase": "holding",
   "sources_seen": [
     "hackernews",
     "wikipedia"
@@ -66,6 +66,22 @@
           "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
           "rank": 1,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Warren Buffett",
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+          "rank": 7,
+          "movement": "falling"
         }
       ]
     }

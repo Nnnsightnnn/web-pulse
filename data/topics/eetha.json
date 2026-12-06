@@ -1,0 +1,35 @@
+{
+  "id": "eetha",
+  "name": "Eetha",
+  "aliases": [
+    "Eetha"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Eetha",
+          "url": "https://en.wikipedia.org/wiki/Eetha",
+          "rank": 3,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

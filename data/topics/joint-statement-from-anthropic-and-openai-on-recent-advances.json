@@ -1,0 +1,35 @@
+{
+  "id": "joint-statement-from-anthropic-and-openai-on-recent-advances",
+  "name": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "aliases": [
+    "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
