@@ -1,0 +1,35 @@
+{
+  "id": "iger",
+  "name": "iger",
+  "aliases": [
+    "iger"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "iger",
+          "url": null,
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

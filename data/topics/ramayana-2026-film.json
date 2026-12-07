@@ -5,8 +5,8 @@
     "Ramayana (2026 film)"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06",
-  "days_seen": 2,
+  "last_seen": "2026-12-07",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -30,6 +30,22 @@
     },
     {
       "date": "2026-12-06",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Ramayana (2026 film)",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rank": 5,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "sources": [
         "wikipedia"
       ],

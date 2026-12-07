@@ -5,9 +5,9 @@
     "Eetha"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-07",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Eetha",
           "rank": 3,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Eetha",
+          "url": "https://en.wikipedia.org/wiki/Eetha",
+          "rank": 4,
+          "movement": "holding"
         }
       ]
     }

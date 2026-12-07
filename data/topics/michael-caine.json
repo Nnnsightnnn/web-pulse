@@ -6,8 +6,8 @@
     "Michael Caine filmography"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-05",
-  "days_seen": 3,
+  "last_seen": "2026-12-07",
+  "days_seen": 4,
   "phase": "climbing",
   "sources_seen": [
     "wikipedia"
@@ -72,6 +72,22 @@
           "url": "https://en.wikipedia.org/wiki/Michael_Caine",
           "rank": 2,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Michael Caine",
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+          "rank": 9,
+          "movement": "falling"
         }
       ]
     }

@@ -5,9 +5,9 @@
     "Nidal Hasan"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-07",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
           "rank": 1,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Nidal Hasan",
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+          "rank": 1,
+          "movement": "holding"
         }
       ]
     }

@@ -1,0 +1,51 @@
+{
+  "id": "dageno-ai-2-0",
+  "name": "Dageno AI 2.0",
+  "aliases": [
+    "Dageno AI 2.0"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "huggingface",
+    "product-hunt"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "sources": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.16567460317460317,
+      "items": [
+        {
+          "source": "product-hunt",
+          "title": "Dageno AI 2.0",
+          "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 16,
+          "movement": "holding"
+        },
+        {
+          "source": "product-hunt",
+          "title": "Wellows 2.0",
+          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 18,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "rank": 21,
+          "movement": "falling"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
