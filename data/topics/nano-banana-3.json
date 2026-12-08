@@ -1,0 +1,35 @@
+{
+  "id": "nano-banana-3",
+  "name": "Nano Banana 3",
+  "aliases": [
+    "Nano Banana 3"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Nano Banana 3",
+          "url": "https://news.ycombinator.com/item?id=50810966",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

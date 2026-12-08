@@ -1,0 +1,44 @@
+{
+  "id": "rip-frank-miller-gone-too-soon",
+  "name": "RIP Frank Miller, gone too soon. ",
+  "aliases": [
+    "RIP Frank Miller, gone too soon. "
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "bluesky",
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "bluesky",
+        "hackernews"
+      ],
+      "signal": 0.2095238095238095,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Frank Miller has died",
+          "url": "https://news.ycombinator.com/item?id=50811152",
+          "rank": 15,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "RIP Frank Miller, gone too soon. ",
+          "url": "https://bsky.app/profile/karenpberger.bsky.social/post/3n46qiiv5jk2c",
+          "rank": 7,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

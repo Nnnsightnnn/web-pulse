@@ -1,0 +1,44 @@
+{
+  "id": "world-chess-championship-gukesh-sindarov",
+  "name": "world chess championship gukesh sindarov",
+  "aliases": [
+    "world chess championship gukesh sindarov"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "youtube"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "google-trends",
+        "youtube"
+      ],
+      "signal": 0.17045454545454547,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "world chess championship gukesh sindarov",
+          "url": "https://www.espn.in/chess/story/_/id/50720887/gukesh-sindarov-live-fide-world-chess-championship-2026-game-12-latest-updates",
+          "rank": 8,
+          "movement": "new"
+        },
+        {
+          "source": "youtube",
+          "title": "Chess: GUKESH v. SINDAROV Game 12! ft. Hikaru & Levy! Salesforce FIDE World Chess Championship 2026",
+          "url": "https://www.youtube.com/watch?v=h-e6plrKyeQ",
+          "rank": 22,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

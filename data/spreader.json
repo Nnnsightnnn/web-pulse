@@ -1,17 +1,16 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T06:16:16.704Z",
-  "lede": "One release reached three feeds at once today: Cohere's Transcribe 2.0, an open speech-to-text model, surfaced on Hacker News, Hugging Face and Product Hunt together, the only item to cross that many. The day's largest raw numbers sat elsewhere: the Spider-Man: Beyond the Spider-Verse trailer drew 8,019,064 views on YouTube, and an unofficial GGUF build of Qwen4 logged 14,430,809 downloads on Hugging Face. On Wikipedia the two most-read articles finished just 4,459 views apart.",
+  "generated_at": "2026-12-08T22:41:18.472Z",
+  "lede": "The death of Frank Miller led the cross-feed stories today: a Hacker News post linking The Hollywood Reporter climbed to 187 points, and Karen Berger's tribute was the seventh-ranked post on Bluesky. Game 12 of the Gukesh v. Sindarov world chess championship is new on both Google Trends and YouTube. On Hugging Face, the Qwen4 story has held for four days with a twist: unsloth's quantized GGUF copy shows 17,046,819 downloads against 155,467 for the original.",
   "throughlines": [
     {
       "title": "CohereLabs/cohere-transcribe-2.0",
-      "gist": "An open speech-to-text model release that landed on a developer board, a model hub and a launch board the same day, the only item today to cross three feeds.",
+      "gist": "Cohere's Transcribe 2.0 debuted at ninth on Hugging Face with 444 likes, while the Product Hunt side of this match is two other 2.0 launches, Dageno AI and Wellows, so the cross-feed link is loose.",
       "sources": [
-        "hackernews",
         "huggingface",
         "product-hunt"
       ],
-      "url": "https://news.ycombinator.com/item?id=50799662",
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
       "topic_id": "coherelabs-cohere-transcribe-2-0",
       "phase": "new",
@@ -21,39 +20,39 @@
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#coherelabs-cohere-transcribe-2-0"
     },
     {
-      "title": "Red Dead Redemption 2",
-      "gist": "Rockstar's 2018 open-world western resurfacing at once on Google Trends and the Steam charts, years after its release.",
+      "title": "RIP Frank Miller, gone too soon.",
+      "gist": "New today: news of Frank Miller's death reached Hacker News at 187 points and 78 comments, and Karen Berger's tribute on Bluesky drew 147 likes.",
       "sources": [
-        "google-trends",
-        "steam"
+        "bluesky",
+        "hackernews"
       ],
-      "url": "https://www.gamingbible.com/news/platform/pc/red-dead-redemption-2-bounty-hunting-missions-player-record-990532-20261130",
+      "url": "https://news.ycombinator.com/item?id=50811152",
       "kind": "cluster",
-      "topic_id": "red-dead-redemption-2",
+      "topic_id": "rip-frank-miller-gone-too-soon",
       "phase": "new",
       "days_seen": 1,
       "first_seen": "2026-12-08",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#red-dead-redemption-2"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#rip-frank-miller-gone-too-soon"
     },
     {
-      "title": "Avengers: Doomsday | In Theaters December 18",
-      "gist": "The next Avengers film's trailer, climbing together on its Wikipedia page and YouTube for a fifth day as the December 18 release nears.",
+      "title": "world chess championship gukesh sindarov",
+      "gist": "New today: Game 12 of the FIDE World Chess Championship between Gukesh and Sindarov is eighth on Google Trends and has a YouTube broadcast in the trending list.",
       "sources": [
-        "wikipedia",
+        "google-trends",
         "youtube"
       ],
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "url": "https://www.espn.in/chess/story/_/id/50720887/gukesh-sindarov-live-fide-world-chess-championship-2026-game-12-latest-updates",
       "kind": "cluster",
-      "topic_id": "avengers-doomsday",
-      "phase": "climbing",
-      "days_seen": 5,
-      "first_seen": "2026-11-24",
+      "topic_id": "world-chess-championship-gukesh-sindarov",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-08",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#world-chess-championship-gukesh-sindarov"
     }
   ],
-  "strength": 81,
+  "strength": 78,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

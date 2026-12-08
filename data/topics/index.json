@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:16:16.704Z",
+  "generated_at": "2026-12-08T22:41:18.472Z",
   "date": "2026-12-08",
   "topics": [
     {
@@ -63,6 +63,46 @@
       "needs_research": true
     },
     {
+      "id": "como-1907",
+      "name": "como 1907",
+      "aliases": [
+        "como 1907"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617554/cesc-fabregas-elogios-pellegrini-betis-vs-como-champions",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "after-the-lead-detonation-in-iowa",
+      "name": "After the Lead Detonation in Iowa",
+      "aliases": [
+        "After the Lead Detonation in Iowa"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50814491",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "bekir-bozdag",
       "name": "bekir bozdağ",
       "aliases": [
@@ -100,7 +140,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-sin",
@@ -123,44 +163,40 @@
       "needs_research": false
     },
     {
-      "id": "coherelabs-cohere-transcribe-2-0",
-      "name": "CohereLabs/cohere-transcribe-2.0",
+      "id": "erling-haaland",
+      "name": "erling haaland",
       "aliases": [
-        "CohereLabs/cohere-transcribe-2.0"
+        "erling haaland"
       ],
       "phase": "new",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
       "sources_seen": [
-        "hackernews",
-        "huggingface",
-        "product-hunt"
+        "google-trends"
       ],
-      "signal": 0.35,
-      "url": "https://news.ycombinator.com/item?id=50799662",
+      "signal": 0.4,
+      "url": "https://www.tntsports.co.uk/football/transfers/2026-2027/man-city-erling-haaland-barcelona-move-lamine-yamal-rodri-man-united-bargain-striker_sto23362759/story.shtml",
       "summary": null,
       "why_now": null,
       "researched_at": null,
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
       "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
+        "Nano Banana 3"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-11-24",
+      "phase": "new",
+      "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "days_seen": 5,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia",
-        "youtube"
+        "hackernews"
       ],
-      "signal": 0.327,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50810966",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -227,6 +263,88 @@
       "needs_research": false
     },
     {
+      "id": "wi-w-vs-pakw",
+      "name": "wi-w vs pakw",
+      "aliases": [
+        "wi-w vs pakw"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "aliases": [
+        "Vega"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50813095",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "coherelabs-cohere-transcribe-2-0",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "aliases": [
+        "CohereLabs/cohere-transcribe-2.0"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.232,
+      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "rip-frank-miller-gone-too-soon",
+      "name": "RIP Frank Miller, gone too soon. ",
+      "aliases": [
+        "RIP Frank Miller, gone too soon. "
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "bluesky",
+        "hackernews"
+      ],
+      "signal": 0.21,
+      "url": "https://news.ycombinator.com/item?id=50811152",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "jimmy-kimmel",
       "name": "jimmy kimmel",
       "aliases": [
@@ -241,6 +359,69 @@
       ],
       "signal": 0.2,
       "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bea-fiedler-armes-deutschland",
+      "name": "bea fiedler armes deutschland",
+      "aliases": [
+        "bea fiedler armes deutschland"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101567090/bea-fiedler-eis-am-stiel-star-weint-bei-armes-deutschland-im-tv.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-08",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.177,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "world-chess-championship-gukesh-sindarov",
+      "name": "world chess championship gukesh sindarov",
+      "aliases": [
+        "world chess championship gukesh sindarov"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "youtube"
+      ],
+      "signal": 0.17,
+      "url": "https://www.espn.in/chess/story/_/id/50720887/gukesh-sindarov-live-fide-world-chess-championship-2026-game-12-latest-updates",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -281,6 +462,47 @@
       ],
       "signal": 0.16,
       "url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "champions-league-table",
+      "name": "champions league table",
+      "aliases": [
+        "champions league table"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.bbc.com/sport/football/live/cwlym15k0rd7t",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "war-thunder",
+      "name": "War Thunder",
+      "aliases": [
+        "War Thunder"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "steam"
+      ],
+      "signal": 0.146,
+      "url": "https://news.ycombinator.com/item?id=50800730",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2628,6 +2850,6 @@
     "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
     "killing-of-jacky-jie-cai-liang",
     "newjeans",
-    "eetha"
+    "como-1907"
   ]
 }

@@ -1,21 +1,21 @@
 {
   "source": "stackoverflow",
   "label": "Stack Overflow — hot questions",
-  "fetched_at": "2026-12-08T06:15:38.266Z",
+  "fetched_at": "2026-12-08T22:40:40.746Z",
   "items": [
     {
       "rank": 1,
-      "title": "Abstract Class Help C#",
-      "url": "https://stackoverflow.com/questions/80020857/abstract-class-help-c",
+      "title": "Storing classes in SQL tables",
+      "url": "https://stackoverflow.com/questions/80021015/storing-classes-in-sql-tables",
       "score": -3,
-      "answers": 0,
-      "views": 21,
+      "answers": 1,
+      "views": 59,
       "tags": [
         "best-practices",
         "c#",
-        "class",
-        "abstract-class",
-        "tostring"
+        "sql",
+        "sql-server",
+        "entity-framework"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -23,14 +23,13 @@
     },
     {
       "rank": 2,
-      "title": "Why does vsgGetIQScale() return NaN after vsgSetLevel() succeeds on a VSG60A?",
-      "url": "https://stackoverflow.com/questions/80020853/why-does-vsggetiqscale-return-nan-after-vsgsetlevel-succeeds-on-a-vsg60a",
+      "title": "Re-presenting a SwiftUI alert right after a button dismisses it sometimes fails",
+      "url": "https://stackoverflow.com/questions/80021011/re-presenting-a-swiftui-alert-right-after-a-button-dismisses-it-sometimes-fails",
       "score": 0,
-      "answers": 1,
-      "views": 30,
+      "answers": 0,
+      "views": 31,
       "tags": [
-        "software-defined-radio",
-        "signalhound"
+        "swiftui"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -38,15 +37,17 @@
     },
     {
       "rank": 3,
-      "title": "After the user adjusts width of a resize element, how can I make that element return to being dynamically sized?",
-      "url": "https://stackoverflow.com/questions/80020843/after-the-user-adjusts-width-of-a-resize-element-how-can-i-make-that-element-re",
-      "score": 1,
+      "title": "cout vs println, why is println \"safer\"?",
+      "url": "https://stackoverflow.com/questions/80020981/cout-vs-println-why-is-println-safer",
+      "score": -2,
       "answers": 1,
-      "views": 40,
+      "views": 126,
       "tags": [
-        "javascript",
-        "html",
-        "css"
+        "best-practices",
+        "c++",
+        "iostream",
+        "println",
+        "c++26"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -54,13 +55,15 @@
     },
     {
       "rank": 4,
-      "title": "Does the “Code Value” search in the “Insert Special Character” dialog box support the full Unicode?",
-      "url": "https://stackoverflow.com/questions/80020855/does-the-code-value-search-in-the-insert-special-character-dialog-box-suppor",
-      "score": -5,
+      "title": "Need to fix error \"System.Drawing.Common is not supported on this platform\" when migrating from .NET Framework to .NET Core",
+      "url": "https://stackoverflow.com/questions/80021002/need-to-fix-error-system-drawing-common-is-not-supported-on-this-platform-when",
+      "score": 0,
       "answers": 0,
-      "views": 40,
+      "views": 62,
       "tags": [
-        "emeditor"
+        "c#",
+        ".net-core",
+        ".net-8.0"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -68,44 +71,14 @@
     },
     {
       "rank": 5,
-      "title": "Creating a Nesting Dictionary out of a CSV file",
-      "url": "https://stackoverflow.com/questions/80020836/creating-a-nesting-dictionary-out-of-a-csv-file",
-      "score": 1,
-      "answers": 2,
-      "views": 69,
-      "tags": [
-        "python"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 6,
-      "title": "What audio file should I use for this thing I am making? (Pickcode)",
-      "url": "https://stackoverflow.com/questions/80020842/what-audio-file-should-i-use-for-this-thing-i-am-making-pickcode",
+      "title": "CSS file to remove Nova rounded corners in Firefox?",
+      "url": "https://stackoverflow.com/questions/80020997/css-file-to-remove-nova-rounded-corners-in-firefox",
       "score": -2,
       "answers": 0,
-      "views": 41,
+      "views": 105,
       "tags": [
-        "python",
-        "pygame",
-        "pygame-mixer"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 7,
-      "title": "I am working on a financial wellness web application. I am facing an issue with the Debt-to-Net-Worth Ratio calculation",
-      "url": "https://stackoverflow.com/questions/80020847/i-am-working-on-a-financial-wellness-web-application-i-am-facing-an-issue-with",
-      "score": -8,
-      "answers": 0,
-      "views": 48,
-      "tags": [
-        "javascript",
-        "html",
+        "firefox",
+        "user-interface",
         "css"
       ],
       "days_on": 1,
@@ -113,16 +86,51 @@
       "movement": "new"
     },
     {
-      "rank": 8,
-      "title": "How to include minutes with no readings when aggregating temperature data?",
-      "url": "https://stackoverflow.com/questions/80020835/how-to-include-minutes-with-no-readings-when-aggregating-temperature-data",
-      "score": 2,
+      "rank": 6,
+      "title": "Why `lazy from ... import` returns non-lazy names when done after an eager import?",
+      "url": "https://stackoverflow.com/questions/80020978/why-lazy-from-import-returns-non-lazy-names-when-done-after-an-eager-impor",
+      "score": 1,
       "answers": 1,
-      "views": 31,
+      "views": 74,
       "tags": [
-        "sql",
-        "aggregate",
-        "dolphindb"
+        "python",
+        "python-import",
+        "lazy-loading",
+        "python-3.15"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Android Management API (AMAPI): Increasing Device Quota to 500+ and Potential Costs",
+      "url": "https://stackoverflow.com/questions/80020992/android-management-api-amapi-increasing-device-quota-to-500-and-potential-co",
+      "score": -8,
+      "answers": 0,
+      "views": 70,
+      "tags": [
+        "advice",
+        "android",
+        "mdm",
+        "kiosk-mode",
+        "android-management-api"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "How do I deal with data- props in flow 0.340+?",
+      "url": "https://stackoverflow.com/questions/80020987/how-do-i-deal-with-data-props-in-flow-0-340",
+      "score": 1,
+      "answers": 0,
+      "views": 38,
+      "tags": [
+        "javascript",
+        "flowtype",
+        "custom-data-attribute"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -130,13 +138,15 @@
     },
     {
       "rank": 9,
-      "title": "I am not able to understand this code please explain in simple words",
-      "url": "https://stackoverflow.com/questions/80020848/i-am-not-able-to-understand-this-code-please-explain-in-simple-words",
-      "score": -10,
+      "title": "How to fix access violation on exit Delphi 12",
+      "url": "https://stackoverflow.com/questions/80020990/how-to-fix-access-violation-on-exit-delphi-12",
+      "score": -2,
       "answers": 0,
-      "views": 51,
+      "views": 64,
       "tags": [
-        "javascript"
+        "delphi",
+        "access-violation",
+        "delphi-12-athens"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -144,13 +154,14 @@
     },
     {
       "rank": 10,
-      "title": "I am unable to get this code, someone please explain me",
-      "url": "https://stackoverflow.com/questions/80020849/i-am-unable-to-get-this-code-someone-please-explain-me",
-      "score": -9,
+      "title": "Is there a way to use a dynamic file path during a build of a database Project?",
+      "url": "https://stackoverflow.com/questions/80020955/is-there-a-way-to-use-a-dynamic-file-path-during-a-build-of-a-database-project",
+      "score": 3,
       "answers": 1,
-      "views": 78,
+      "views": 125,
       "tags": [
-        "javascript"
+        "sql-server",
+        "sqlcmd"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -158,16 +169,13 @@
     },
     {
       "rank": 11,
-      "title": "p5.js Function with mouseOver() to make an image disappear when cursor moves onto image and reappear when cursor moves off image",
-      "url": "https://stackoverflow.com/questions/80020837/p5-js-function-with-mouseover-to-make-an-image-disappear-when-cursor-moves-ont",
-      "score": -2,
+      "title": "Trying to remove an \"approve all\" permission that is a sweeper nft do believe this is the attacker 0x320c8988e3d1b5198f335802d7bfd2728a8fcac6",
+      "url": "https://stackoverflow.com/questions/80020975/trying-to-remove-an-approve-all-permission-that-is-a-sweeper-nft-do-believe-th",
+      "score": -7,
       "answers": 0,
-      "views": 29,
+      "views": 70,
       "tags": [
-        "html",
-        "p5.js",
-        "mouseover",
-        "onmouseover"
+        "advice"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -175,14 +183,14 @@
     },
     {
       "rank": 12,
-      "title": "Bizarre issue with string Listbox returning indicies?",
-      "url": "https://stackoverflow.com/questions/80020829/bizarre-issue-with-string-listbox-returning-indicies",
-      "score": -5,
-      "answers": 0,
-      "views": 62,
+      "title": "How to display running time of each test file",
+      "url": "https://stackoverflow.com/questions/80020974/how-to-display-running-time-of-each-test-file",
+      "score": 1,
+      "answers": 1,
+      "views": 40,
       "tags": [
-        "c#",
-        "listbox"
+        "sbt",
+        "scalatest"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -190,14 +198,14 @@
     },
     {
       "rank": 13,
-      "title": "add new column in df2 with the number of occurences of each unique string in df1",
-      "url": "https://stackoverflow.com/questions/80020773/add-new-column-in-df2-with-the-number-of-occurences-of-each-unique-string-in-df1",
-      "score": 2,
-      "answers": 3,
-      "views": 117,
+      "title": "HTTP 403 \"API request capacity exceeded\" Autodesk Forma Admin API",
+      "url": "https://stackoverflow.com/questions/80020982/http-403-api-request-capacity-exceeded-autodesk-forma-admin-api",
+      "score": -5,
+      "answers": 0,
+      "views": 62,
       "tags": [
-        "r",
-        "dplyr"
+        "autodesk-forge",
+        "autodesk-construction-cloud"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -205,13 +213,14 @@
     },
     {
       "rank": 14,
-      "title": "Why does my compile-time type-list Filter give nested lists instead of a flat list?",
-      "url": "https://stackoverflow.com/questions/80020808/why-does-my-compile-time-type-list-filter-give-nested-lists-instead-of-a-flat-li",
-      "score": 3,
-      "answers": 2,
-      "views": 105,
+      "title": "clickhouse - Map bucketed Vs JSON string typed",
+      "url": "https://stackoverflow.com/questions/80020983/clickhouse-map-bucketed-vs-json-string-typed",
+      "score": -5,
+      "answers": 0,
+      "views": 46,
       "tags": [
-        "c++"
+        "best-practices",
+        "clickhouse"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -219,15 +228,17 @@
     },
     {
       "rank": 15,
-      "title": "How can I get javascript to show a link instead of the code?",
-      "url": "https://stackoverflow.com/questions/80020819/how-can-i-get-javascript-to-show-a-link-instead-of-the-code",
+      "title": "Why Pyright warns me about frozendict instantiation",
+      "url": "https://stackoverflow.com/questions/80020952/why-pyright-warns-me-about-frozendict-instantiation",
       "score": 0,
-      "answers": 0,
-      "views": 43,
+      "answers": 1,
+      "views": 130,
       "tags": [
-        "javascript",
-        "text",
-        "hyperlink"
+        "python",
+        "python-typing",
+        "pylance",
+        "pyright",
+        "python-3.15"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -235,11 +246,86 @@
     },
     {
       "rank": 16,
+      "title": "How to apply a fade animation line-by-line inside a div?",
+      "url": "https://stackoverflow.com/questions/80020904/how-to-apply-a-fade-animation-line-by-line-inside-a-div",
+      "score": 1,
+      "answers": 1,
+      "views": 258,
+      "tags": [
+        "javascript",
+        "css"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Web server is scaling back my large resolution images",
+      "url": "https://stackoverflow.com/questions/80020949/web-server-is-scaling-back-my-large-resolution-images",
+      "score": -5,
+      "answers": 0,
+      "views": 106,
+      "tags": [
+        "image",
+        "resolution"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "What is the appropriate way to monitor security advisories in Spring Boot?",
+      "url": "https://stackoverflow.com/questions/80020951/what-is-the-appropriate-way-to-monitor-security-advisories-in-spring-boot",
+      "score": -6,
+      "answers": 0,
+      "views": 88,
+      "tags": [
+        "tooling-recommendation",
+        "spring-boot"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Can't include DLL header file in C++ console application by manupilating Project Properties",
+      "url": "https://stackoverflow.com/questions/80020876/cant-include-dll-header-file-in-c-console-application-by-manupilating-project",
+      "score": -2,
+      "answers": 0,
+      "views": 120,
+      "tags": [
+        "c++",
+        "visual-studio"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Why is my mmap() call giving me a \"Bad file descriptor\" error?",
+      "url": "https://stackoverflow.com/questions/80020884/why-is-my-mmap-call-giving-me-a-bad-file-descriptor-error",
+      "score": 4,
+      "answers": 1,
+      "views": 211,
+      "tags": [
+        "c",
+        "linux"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
       "title": "Is there an opposite of the memmove function, treating overlap the other way?",
       "url": "https://stackoverflow.com/questions/80020816/is-there-an-opposite-of-the-memmove-function-treating-overlap-the-other-way",
-      "score": 1,
-      "answers": 0,
-      "views": 82,
+      "score": 3,
+      "answers": 2,
+      "views": 191,
       "tags": [
         "c",
         "overlap",
@@ -251,91 +337,17 @@
       "movement": "new"
     },
     {
-      "rank": 17,
-      "title": "Does calling getAnalytics initialize the analytics system? (What other side effects might it have?)",
-      "url": "https://stackoverflow.com/questions/80020761/does-calling-getanalytics-initialize-the-analytics-system-what-other-side-effe",
-      "score": 1,
-      "answers": 0,
-      "views": 77,
-      "tags": [
-        "javascript",
-        "firebase",
-        "firebase-analytics",
-        "side-effects"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 18,
-      "title": "Blazor Server project fails to build after updating to SDK 11, RZ10012 Found markup element with unexpected name",
-      "url": "https://stackoverflow.com/questions/80020814/blazor-server-project-fails-to-build-after-updating-to-sdk-11-rz10012-found-mar",
-      "score": 2,
-      "answers": 0,
-      "views": 42,
-      "tags": [
-        "asp.net",
-        "razor",
-        "blazor"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 19,
-      "title": "Where to get old versions of the gcc ARM toolchain (arm-none-eabi)?",
-      "url": "https://stackoverflow.com/questions/80020818/where-to-get-old-versions-of-the-gcc-arm-toolchain-arm-none-eabi",
-      "score": -1,
-      "answers": 0,
-      "views": 41,
-      "tags": [
-        "gcc"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 20,
-      "title": "Can't import .glb file in Vue.js project",
-      "url": "https://stackoverflow.com/questions/80020812/cant-import-glb-file-in-vue-js-project",
-      "score": 1,
-      "answers": 0,
-      "views": 45,
-      "tags": [
-        "vue.js",
-        "three.js"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
-      "rank": 21,
-      "title": "power bi hiding columns not selected",
-      "url": "https://stackoverflow.com/questions/80020787/power-bi-hiding-columns-not-selected",
-      "score": -3,
-      "answers": 1,
-      "views": 39,
-      "tags": [
-        "powerbi-desktop"
-      ],
-      "days_on": 1,
-      "prior_rank": null,
-      "movement": "new"
-    },
-    {
       "rank": 22,
-      "title": "How can I initialize a patterned 2-dimensional array more simply?",
-      "url": "https://stackoverflow.com/questions/80020540/how-can-i-initialize-a-patterned-2-dimensional-array-more-simply",
-      "score": 10,
-      "answers": 6,
-      "views": 1040,
+      "title": "Object Oriented Programming Using Python, Directory Folders and SOLID Materials",
+      "url": "https://stackoverflow.com/questions/80020909/object-oriented-programming-using-python-directory-folders-and-solid-materials",
+      "score": -6,
+      "answers": 0,
+      "views": 313,
       "tags": [
-        "c",
-        "multidimensional-array"
+        "advice",
+        "python",
+        "oop",
+        "computer-science"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -343,14 +355,14 @@
     },
     {
       "rank": 23,
-      "title": "Emit line + point in the geometry shader",
-      "url": "https://stackoverflow.com/questions/80020805/emit-line-point-in-the-geometry-shader",
-      "score": 0,
-      "answers": 0,
-      "views": 49,
+      "title": "Add a count column to a dataframe based on occurrences of each id in multiple columns of another dataframe",
+      "url": "https://stackoverflow.com/questions/80020773/add-a-count-column-to-a-dataframe-based-on-occurrences-of-each-id-in-multiple-co",
+      "score": 2,
+      "answers": 5,
+      "views": 169,
       "tags": [
-        "opengl",
-        "glsl"
+        "r",
+        "dplyr"
       ],
       "days_on": 1,
       "prior_rank": null,
@@ -358,32 +370,27 @@
     },
     {
       "rank": 24,
-      "title": "Call a function for every img",
-      "url": "https://stackoverflow.com/questions/80020633/call-a-function-for-every-img",
-      "score": 1,
+      "title": "Creating a nesting dictionary out of a CSV file",
+      "url": "https://stackoverflow.com/questions/80020836/creating-a-nesting-dictionary-out-of-a-csv-file",
+      "score": 4,
       "answers": 4,
-      "views": 234,
+      "views": 174,
       "tags": [
-        "javascript",
-        "html",
-        "css"
+        "python"
       ],
-      "days_on": 2,
-      "prior_rank": 5,
-      "movement": "falling"
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
     },
     {
       "rank": 25,
-      "title": "Google Apps Script - getting a cell value and setting another cell to that value",
-      "url": "https://stackoverflow.com/questions/80020794/google-apps-script-getting-a-cell-value-and-setting-another-cell-to-that-value",
-      "score": -2,
-      "answers": 0,
-      "views": 57,
+      "title": "Why does my compile-time type-list Filter give nested lists instead of a flat list?",
+      "url": "https://stackoverflow.com/questions/80020808/why-does-my-compile-time-type-list-filter-give-nested-lists-instead-of-a-flat-li",
+      "score": 4,
+      "answers": 2,
+      "views": 163,
       "tags": [
-        "javascript",
-        "excel",
-        "google-sheets",
-        "getvalue"
+        "c++"
       ],
       "days_on": 1,
       "prior_rank": null,
