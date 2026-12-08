@@ -1,52 +1,59 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T06:16:36.467Z",
-  "lede": "One film pulled three separate feeds into the same orbit today: Avengers: Doomsday showed up as a climbing Wikipedia article, a new 'Magneto Vs Incursion' trailer on YouTube, and a Polymarket market on whether it tops 2026's box office. Wikipedia's readers were elsewhere, sending Nidal Hasan to 454,166 views, 1.6 times the next most-read page. On Hacker News the day's biggest thread, at 844 points, was quieter work: making open-source models into reliable research assistants for mathematicians.",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:16:16.704Z",
+  "lede": "One release reached three feeds at once today: Cohere's Transcribe 2.0, an open speech-to-text model, surfaced on Hacker News, Hugging Face and Product Hunt together, the only item to cross that many. The day's largest raw numbers sat elsewhere: the Spider-Man: Beyond the Spider-Verse trailer drew 8,019,064 views on YouTube, and an unofficial GGUF build of Qwen4 logged 14,430,809 downloads on Hugging Face. On Wikipedia the two most-read articles finished just 4,459 views apart.",
   "throughlines": [
     {
-      "title": "Dageno AI 2.0",
-      "gist": "Dageno AI 2.0, an agent-powered GEO launch, is holding its Product Hunt ranking three days in.",
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "gist": "An open speech-to-text model release that landed on a developer board, a model hub and a launch board the same day, the only item today to cross three feeds.",
       "sources": [
+        "hackernews",
         "huggingface",
         "product-hunt"
       ],
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "url": "https://news.ycombinator.com/item?id=50799662",
       "kind": "cluster",
-      "topic_id": "dageno-ai-2-0",
+      "topic_id": "coherelabs-cohere-transcribe-2-0",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-07",
+      "first_seen": "2026-12-08",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#dageno-ai-2-0"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#coherelabs-cohere-transcribe-2-0"
     },
     {
-      "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
-      "gist": "The next Avengers film is drawing attention from three directions at once: an encyclopedia entry, a freshly posted trailer, and a prediction market on its 2026 box-office take.",
+      "title": "Red Dead Redemption 2",
+      "gist": "Rockstar's 2018 open-world western resurfacing at once on Google Trends and the Steam charts, years after its release.",
       "sources": [
-        "polymarket",
+        "google-trends",
+        "steam"
+      ],
+      "url": "https://www.gamingbible.com/news/platform/pc/red-dead-redemption-2-bounty-hunting-missions-player-record-990532-20261130",
+      "kind": "cluster",
+      "topic_id": "red-dead-redemption-2",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-08",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#red-dead-redemption-2"
+    },
+    {
+      "title": "Avengers: Doomsday | In Theaters December 18",
+      "gist": "The next Avengers film's trailer, climbing together on its Wikipedia page and YouTube for a fifth day as the December 18 release nears.",
+      "sources": [
         "wikipedia",
         "youtube"
       ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "avengers-doomsday-magneto-vs-incursion-trailer-2026-marvel",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-07",
+      "topic_id": "avengers-doomsday",
+      "phase": "climbing",
+      "days_seen": 5,
+      "first_seen": "2026-11-24",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday-magneto-vs-incursion-trailer-2026-marvel"
-    },
-    {
-      "title": "Niko1221/Strata",
-      "gist": "Strata, a C++ inference engine for running big AI models on consumer hardware, took the top of GitHub's trending list with about 1,170 new stars today.",
-      "sources": [
-        "github"
-      ],
-      "url": "https://github.com/Niko1221/Strata",
-      "kind": "single"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
     }
   ],
-  "strength": 69,
+  "strength": 81,
   "live_sources": 17,
   "total_sources": 17,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

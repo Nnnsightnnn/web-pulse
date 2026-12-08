@@ -1,0 +1,35 @@
+{
+  "id": "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
+  "name": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+  "aliases": [
+    "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "url": "https://news.ycombinator.com/item?id=50803268",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

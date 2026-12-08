@@ -1,0 +1,35 @@
+{
+  "id": "jimmy-kimmel",
+  "name": "jimmy kimmel",
+  "aliases": [
+    "jimmy kimmel"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "jimmy kimmel",
+          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

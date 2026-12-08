@@ -1,0 +1,44 @@
+{
+  "id": "red-dead-redemption-2",
+  "name": "Red Dead Redemption 2",
+  "aliases": [
+    "Red Dead Redemption 2"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "steam"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "google-trends",
+        "steam"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "red dead redemption",
+          "url": "https://www.gamingbible.com/news/platform/pc/red-dead-redemption-2-bounty-hunting-missions-player-record-990532-20261130",
+          "rank": 20,
+          "movement": "new"
+        },
+        {
+          "source": "steam",
+          "title": "Red Dead Redemption 2",
+          "url": "https://store.steampowered.com/app/1174180",
+          "rank": 12,
+          "movement": "holding"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

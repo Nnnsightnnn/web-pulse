@@ -1,0 +1,60 @@
+{
+  "id": "coherelabs-cohere-transcribe-2-0",
+  "name": "CohereLabs/cohere-transcribe-2.0",
+  "aliases": [
+    "CohereLabs/cohere-transcribe-2.0"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "huggingface",
+    "product-hunt"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "hackernews",
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.3499832468872716,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://news.ycombinator.com/item?id=50799662",
+          "rank": 11,
+          "movement": "new"
+        },
+        {
+          "source": "product-hunt",
+          "title": "Dageno AI 2.0",
+          "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 17,
+          "movement": "holding"
+        },
+        {
+          "source": "product-hunt",
+          "title": "Wellows 2.0",
+          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 19,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

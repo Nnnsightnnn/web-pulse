@@ -2,12 +2,13 @@
   "id": "avengers-doomsday",
   "name": "Avengers: Doomsday",
   "aliases": [
-    "Avengers: Doomsday"
+    "Avengers: Doomsday",
+    "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-05",
-  "days_seen": 4,
-  "phase": "fading",
+  "last_seen": "2026-12-08",
+  "days_seen": 5,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia",
     "youtube"
@@ -105,6 +106,30 @@
           "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
           "url": "https://www.youtube.com/watch?v=tK8Cbe7xozw",
           "rank": 20,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.3269230769230769,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 13,
+          "movement": "climbing"
+        },
+        {
+          "source": "youtube",
+          "title": "Avengers: Doomsday | In Theaters December 18",
+          "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo",
+          "rank": 4,
           "movement": "new"
         }
       ]

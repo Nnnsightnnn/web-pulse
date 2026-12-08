@@ -1,0 +1,35 @@
+{
+  "id": "gsw",
+  "name": "gsw",
+  "aliases": [
+    "gsw"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "gsw",
+          "url": "https://www.reutersconnect.com/item/chair-of-the-yarmouth-select-board-tracy-post-reads-an-official-proclamation-commemorating-the-84th-anniversary-of-the-attack-on/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzc3MjA",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

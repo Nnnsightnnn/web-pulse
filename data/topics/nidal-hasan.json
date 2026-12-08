@@ -5,8 +5,8 @@
     "Nidal Hasan"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07",
-  "days_seen": 2,
+  "last_seen": "2026-12-08",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -43,9 +43,25 @@
           "movement": "holding"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Nidal Hasan",
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+          "rank": 6,
+          "movement": "falling"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

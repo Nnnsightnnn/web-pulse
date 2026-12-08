@@ -5,9 +5,9 @@
     "taiwan index"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-08",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -25,6 +25,22 @@
           "url": "https://www.reuters.com/markets/europe/taiwan-stock-exchange-says-it-will-take-stabilisation-measures-if-needed-2026-11-16/",
           "rank": 4,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "taiwan index",
+          "url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
+          "rank": 5,
+          "movement": "climbing"
         }
       ]
     }
