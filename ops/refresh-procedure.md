@@ -5,6 +5,10 @@ description: Daily 1:15 AM ET: fetch fresh Web Pulse data and the topic store (d
 
 You are refreshing the Web Pulse dashboard. The project lives at `~/web-pulse` on Kenny's MacBook and deploys to GitHub Pages on every push to `main`.
 
+## Where this runs
+
+This file is the procedure. The job itself is the cloud scheduled task "Web pulse refresh" (`trig_013f5i6nT19dMFgLtU5ia1d1`, 1:15 AM ET, bound to the MacBook), which keeps its own stored prompt. That prompt should only tell the run to read this file from `~/web-pulse` on the Mac and follow it, so an edit here takes effect once it is on the Mac's `main`. Until 2026-12-08 the task held a full copy from September, so the Dec 1 sync fix below never ran and pushes kept stranding. The copy at `~/Documents/Claude/Scheduled/web-pulse-refresh/SKILL.md` belongs to the old local task, disabled since 2026-09-24; editing it changes nothing.
+
 ## What this task does
 
 1. Runs `npm run fetch` inside `~/web-pulse`, which pulls fresh data from 17 sources (Wikipedia, Hacker News, GitHub Trending, Google Trends, Cloudflare Radar, Lemmy, Stack Overflow, Steam, YouTube, Bluesky, Mastodon, Product Hunt, Hugging Face, Polymarket, USGS, Twitch, GDELT) and writes:
