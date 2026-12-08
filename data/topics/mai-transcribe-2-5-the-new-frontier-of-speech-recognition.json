@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "MAI Transcribe 2.5 is a speech recognition model from Microsoft AI, published December 3, 2026, that supports 65 languages and is priced at $0.10 per hour of audio.",
+    "why_now": "Microsoft claims it tops several accuracy benchmarks and transcribes an hour of audio in under 6 seconds, and the announcement reached the top of Hacker News.",
+    "background": [
+      "Microsoft says word error rate is 23 percent lower than MAI Transcribe 2, and that it averages 4.5 percent on FLEURS across 64 languages. These are Microsoft's own claims, supported in part by third-party leaderboards. It is available through Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel.",
+      "On Hacker News, users reported fast and accurate results, but others noted the weights are closed, asked about comparisons with Deepgram and open models, and questioned a leaderboard in which the model competed with itself."
+    ],
+    "sources": [
+      {
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "title": "MAI Transcribe 2.5 (Microsoft AI)",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50780836",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-06T07:40:11Z"
+      }
+    ],
+    "researched_at": "2026-12-06T07:40:31.211Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
   "needs_research": false
 }

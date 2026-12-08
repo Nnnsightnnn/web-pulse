@@ -3,6 +3,26 @@
   "date": "2026-12-08",
   "topics": [
     {
+      "id": "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
+      "name": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "aliases": [
+        "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50803268",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
       "id": "killing-of-jacky-jie-cai-liang",
       "name": "Killing of Jacky Jie Cai Liang",
       "aliases": [
@@ -43,24 +63,24 @@
       "needs_research": true
     },
     {
-      "id": "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
-      "name": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "id": "bekir-bozdag",
+      "name": "bekir bozdağ",
       "aliases": [
-        "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
+        "bekir bozdağ"
       ],
       "phase": "new",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
       "sources_seen": [
-        "hackernews"
+        "google-trends"
       ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50803268",
+      "signal": 0.4,
+      "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "eetha",
@@ -81,26 +101,6 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": true
-    },
-    {
-      "id": "bekir-bozdag",
-      "name": "bekir bozdağ",
-      "aliases": [
-        "bekir bozdağ"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     },
     {
       "id": "unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-sin",
@@ -167,26 +167,6 @@
       "needs_research": false
     },
     {
-      "id": "ramayana-2026-film",
-      "name": "Ramayana (2026 film)",
-      "aliases": [
-        "Ramayana (2026 film)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "gsw",
       "name": "gsw",
       "aliases": [
@@ -201,6 +181,26 @@
       ],
       "signal": 0.267,
       "url": "https://www.reutersconnect.com/item/chair-of-the-yarmouth-select-board-tracy-post-reads-an-official-proclamation-commemorating-the-84th-anniversary-of-the-attack-on/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzc3MjA",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-2026-film",
+      "name": "Ramayana (2026 film)",
+      "aliases": [
+        "Ramayana (2026 film)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
+      "days_seen": 4,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -261,9 +261,9 @@
       ],
       "signal": 0.16,
       "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Maatrubhumi: May War Rest in Peace is a Hindi war film starring Salman Khan, loosely based on the 2020 India-China clash in the Galwan Valley, released in theatres on December 4, 2026.",
+      "why_now": "It opened this week to mixed reviews and a modest first day, after a long history of title changes, reshoots and delays.",
+      "researched_at": "2026-12-06T07:40:31.255Z",
       "needs_research": false
     },
     {
@@ -301,9 +301,9 @@
       ],
       "signal": 0.133,
       "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Nidal Hasan, a former Army psychiatrist convicted of the 2009 Fort Hood shooting that killed 13 people, was executed by firing squad at Fort Hood on December 5, 2026.",
+      "why_now": "The execution is the first by the US military since 1961 and the first by Army firing squad since 1945, so it is drawing wide coverage.",
+      "researched_at": "2026-12-06T07:40:31.159Z",
       "needs_research": false
     },
     {
@@ -686,9 +686,9 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50780836",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "MAI Transcribe 2.5 is a speech recognition model from Microsoft AI, published December 3, 2026, that supports 65 languages and is priced at $0.10 per hour of audio.",
+      "why_now": "Microsoft claims it tops several accuracy benchmarks and transcribes an hour of audio in under 6 seconds, and the announcement reached the top of Hacker News.",
+      "researched_at": "2026-12-06T07:40:31.211Z",
       "needs_research": false
     },
     {
@@ -706,9 +706,9 @@
       ],
       "signal": 0.4,
       "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "Jeff Traylor, who coached UTSA football from 2019, left on November 29, 2026 to become head coach at Baylor, and then flipped seven UTSA recruits to Baylor before signing day.",
+      "why_now": "The recruiting flips came in the days before National Signing Day, and UTSA is searching for a replacement.",
+      "researched_at": "2026-12-06T07:40:34.049Z",
       "needs_research": false
     },
     {
@@ -2625,9 +2625,9 @@
     }
   ],
   "research_queue": [
+    "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
     "killing-of-jacky-jie-cai-liang",
     "newjeans",
-    "allstate-ceo-widespread-tech-outage-was-necessary-and-done-i",
     "eetha"
   ]
 }
