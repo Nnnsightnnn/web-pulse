@@ -1,0 +1,35 @@
+{
+  "id": "lottery",
+  "name": "lottery",
+  "aliases": [
+    "lottery"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "lottery",
+          "url": "https://www.bbc.com/news/articles/c8g46pqdd1xqo",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,9 +5,9 @@
     "Killing of Jacky Jie Cai Liang"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-09",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -27,9 +27,25 @@
           "movement": "climbing"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Killing of Jacky Jie Cai Liang",
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+          "rank": 3,
+          "movement": "falling"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

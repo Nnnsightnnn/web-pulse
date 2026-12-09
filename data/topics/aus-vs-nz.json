@@ -1,0 +1,35 @@
+{
+  "id": "aus-vs-nz",
+  "name": "aus vs nz",
+  "aliases": [
+    "aus vs nz"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "aus vs nz",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

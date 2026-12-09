@@ -1,0 +1,35 @@
+{
+  "id": "football-results",
+  "name": "football results",
+  "aliases": [
+    "football results"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "football results",
+          "url": "https://www.reviewjournal.com/nevada-preps/nevada-preps-basketball-flag-football-scores-live-final-results-from-tuesday-3924387/?utm_campaign=widget&amp;utm_medium=archive&amp;utm_source=archive&amp;utm_term=Nevada%20Preps%20basketball%2C%20flag%20football%20scores%3A%20Live%20final%20results%20from%20Tuesday",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

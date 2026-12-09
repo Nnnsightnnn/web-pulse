@@ -6,8 +6,8 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-08",
-  "days_seen": 5,
+  "last_seen": "2026-12-09",
+  "days_seen": 6,
   "phase": "climbing",
   "sources_seen": [
     "wikipedia",
@@ -131,6 +131,30 @@
           "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo",
           "rank": 10,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.2569230769230769,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 10,
+          "movement": "climbing"
+        },
+        {
+          "source": "youtube",
+          "title": "Avengers: Doomsday | In Theaters December 18",
+          "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo",
+          "rank": 13,
+          "movement": "falling"
         }
       ]
     }

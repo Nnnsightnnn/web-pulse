@@ -1,0 +1,35 @@
+{
+  "id": "mega-millions",
+  "name": "mega millions",
+  "aliases": [
+    "mega millions"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "mega millions",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

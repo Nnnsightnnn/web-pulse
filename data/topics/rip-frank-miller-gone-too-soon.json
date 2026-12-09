@@ -2,15 +2,17 @@
   "id": "rip-frank-miller-gone-too-soon",
   "name": "RIP Frank Miller, gone too soon. ",
   "aliases": [
-    "RIP Frank Miller, gone too soon. "
+    "RIP Frank Miller, gone too soon. ",
+    "Frank Miller"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-09",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "bluesky",
-    "hackernews"
+    "hackernews",
+    "wikipedia"
   ],
   "timeline": [
     {
@@ -33,6 +35,22 @@
           "title": "RIP Frank Miller, gone too soon. ",
           "url": "https://bsky.app/profile/karenpberger.bsky.social/post/3n46qiiv5jk2c",
           "rank": 7,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Frank Miller",
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+          "rank": 2,
           "movement": "new"
         }
       ]

@@ -1,11 +1,43 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T22:41:18.472Z",
-  "lede": "The death of Frank Miller led the cross-feed stories today: a Hacker News post linking The Hollywood Reporter climbed to 187 points, and Karen Berger's tribute was the seventh-ranked post on Bluesky. Game 12 of the Gukesh v. Sindarov world chess championship is new on both Google Trends and YouTube. On Hugging Face, the Qwen4 story has held for four days with a twist: unsloth's quantized GGUF copy shows 17,046,819 downloads against 155,467 for the original.",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:15:29.716Z",
+  "lede": "Alexandria Ocasio-Cortez is the widest story of the day: new at fourth on Wikipedia with 182,299 views, climbing to fourth on Lemmy with a post saying she will run for Senate in 2028 to replace Schumer, and on Polymarket, where her 2028 presidential nomination market sits near 1%. Primitive accumulation led Wikipedia with 329,428 views, for reasons the feeds do not supply. On YouTube, the Godzilla x Kong: Supernova teaser held second with 9,631,950 views.",
   "throughlines": [
     {
+      "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+      "gist": "New to the feeds today: Warner Bros.' teaser holds second on YouTube with 9,631,950 views, and the film's Wikipedia page arrived at 25th.",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
+      "kind": "cluster",
+      "topic_id": "godzilla-x-kong-supernova-official-teaser-trailer",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-09",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#godzilla-x-kong-supernova-official-teaser-trailer"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "gist": "Day 6 for the Marvel film: its Wikipedia page climbed to tenth with 105,352 views, while the trailer, which names a December 18 release, slipped to 13th on YouTube.",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "kind": "cluster",
+      "topic_id": "avengers-doomsday",
+      "phase": "climbing",
+      "days_seen": 6,
+      "first_seen": "2026-11-24",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+    },
+    {
       "title": "CohereLabs/cohere-transcribe-2.0",
-      "gist": "Cohere's Transcribe 2.0 debuted at ninth on Hugging Face with 444 likes, while the Product Hunt side of this match is two other 2.0 launches, Dageno AI and Wellows, so the cross-feed link is loose.",
+      "gist": "Cohere's speech-recognition model climbed to seventh on Hugging Face on its second day; the Product Hunt link here is an unrelated launch, Dageno AI 2.0, matched on the version number.",
       "sources": [
         "huggingface",
         "product-hunt"
@@ -13,48 +45,16 @@
       "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
       "topic_id": "coherelabs-cohere-transcribe-2-0",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "holding",
+      "days_seen": 2,
       "first_seen": "2026-12-08",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#coherelabs-cohere-transcribe-2-0"
-    },
-    {
-      "title": "RIP Frank Miller, gone too soon.",
-      "gist": "New today: news of Frank Miller's death reached Hacker News at 187 points and 78 comments, and Karen Berger's tribute on Bluesky drew 147 likes.",
-      "sources": [
-        "bluesky",
-        "hackernews"
-      ],
-      "url": "https://news.ycombinator.com/item?id=50811152",
-      "kind": "cluster",
-      "topic_id": "rip-frank-miller-gone-too-soon",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-08",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#rip-frank-miller-gone-too-soon"
-    },
-    {
-      "title": "world chess championship gukesh sindarov",
-      "gist": "New today: Game 12 of the FIDE World Chess Championship between Gukesh and Sindarov is eighth on Google Trends and has a YouTube broadcast in the trending list.",
-      "sources": [
-        "google-trends",
-        "youtube"
-      ],
-      "url": "https://www.espn.in/chess/story/_/id/50720887/gukesh-sindarov-live-fide-world-chess-championship-2026-game-12-latest-updates",
-      "kind": "cluster",
-      "topic_id": "world-chess-championship-gukesh-sindarov",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-08",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#world-chess-championship-gukesh-sindarov"
     }
   ],
-  "strength": 78,
-  "live_sources": 17,
-  "total_sources": 17,
+  "strength": 66,
+  "live_sources": 16,
+  "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
   "engine": "ai"
 }

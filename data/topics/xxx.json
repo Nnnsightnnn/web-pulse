@@ -5,8 +5,8 @@
     ".xxx"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08",
-  "days_seen": 15,
+  "last_seen": "2026-12-09",
+  "days_seen": 16,
   "phase": "climbing",
   "sources_seen": [
     "wikipedia"
@@ -248,6 +248,22 @@
           "title": ".xxx",
           "url": "https://en.wikipedia.org/wiki/.xxx",
           "rank": 7,
+          "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": ".xxx",
+          "url": "https://en.wikipedia.org/wiki/.xxx",
+          "rank": 5,
           "movement": "climbing"
         }
       ]

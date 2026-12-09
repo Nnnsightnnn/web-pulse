@@ -1,0 +1,448 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-09T06:15:28.760Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+      "volume_24h": 4882095.018975,
+      "volume_total": 36917701.805483006,
+      "liquidity": 1233062.15483,
+      "yes_price": 0.0085,
+      "leader": {
+        "name": "No",
+        "price": 0.9915
+      },
+      "end_date": "2026-12-09T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 1,
+      "movement": "holding"
+    },
+    {
+      "rank": 2,
+      "title": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 811578.1712900002,
+      "volume_total": 17273655.678450998,
+      "liquidity": 612396.10511,
+      "yes_price": 0.0125,
+      "leader": {
+        "name": "No",
+        "price": 0.9875
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 2,
+      "movement": "holding"
+    },
+    {
+      "rank": 3,
+      "title": "Will Elissa Slotkin win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 630412.408,
+      "volume_total": 2392090.5936660003,
+      "liquidity": 160262.16834,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 3,
+      "movement": "holding"
+    },
+    {
+      "rank": 4,
+      "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "volume_24h": 368422.37588500004,
+      "volume_total": 40029990.065732,
+      "liquidity": 141150.15459,
+      "yes_price": 0.0355,
+      "leader": {
+        "name": "No",
+        "price": 0.9645
+      },
+      "end_date": "2026-10-28T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 5,
+      "prior_rank": 6,
+      "movement": "climbing"
+    },
+    {
+      "rank": 5,
+      "title": "Nonthaburi 3: Yasutaka Uchiyama vs Florent Bax",
+      "url": "https://polymarket.com/event/atp-uchiyam-bax-2026-12-08",
+      "volume_24h": 269950.70286899986,
+      "volume_total": 269950.70286899986,
+      "liquidity": 96517.00693,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Yasutaka Uchiyama",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-16T03:00:00Z",
+      "outcomes": [
+        "Yasutaka Uchiyama",
+        "Florent Bax"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 266548.1621109999,
+      "volume_total": 21104260.053593,
+      "liquidity": 265243.42688,
+      "yes_price": 0.0305,
+      "leader": {
+        "name": "No",
+        "price": 0.9695
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 5,
+      "prior_rank": 4,
+      "movement": "falling"
+    },
+    {
+      "rank": 7,
+      "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 248916.7851480005,
+      "volume_total": 6359546.410998,
+      "liquidity": 126267.38896,
+      "yes_price": 0.1685,
+      "leader": {
+        "name": "No",
+        "price": 0.8315
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 7,
+      "movement": "holding"
+    },
+    {
+      "rank": 8,
+      "title": "La Paz: Alan Magadan vs Juan Sebastian Gomez",
+      "url": "https://polymarket.com/event/atp-magadan-gome-2026-12-07",
+      "volume_24h": 215194.41316599993,
+      "volume_total": 215579.98614099994,
+      "liquidity": 8962.21,
+      "yes_price": 0.81,
+      "leader": {
+        "name": "Alan Magadan",
+        "price": 0.81
+      },
+      "end_date": "2026-12-14T16:00:00Z",
+      "outcomes": [
+        "Alan Magadan",
+        "Juan Sebastian Gomez"
+      ],
+      "days_on": 2,
+      "prior_rank": 9,
+      "movement": "holding"
+    },
+    {
+      "rank": 9,
+      "title": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+      "url": "https://polymarket.com/event/cs2-voc-lag-2026-12-08",
+      "volume_24h": 207846.15677800003,
+      "volume_total": 208119.64211000004,
+      "liquidity": 47315.74928,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "LAG Gaming",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-09T08:00:00Z",
+      "outcomes": [
+        "Voca",
+        "LAG Gaming"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "Will Ségolène Royal win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 200970,
+      "volume_total": 7267056.052871,
+      "liquidity": 261434.12233,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 10,
+      "movement": "holding"
+    },
+    {
+      "rank": 11,
+      "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
+      "volume_24h": 192101.430134,
+      "volume_total": 26723600.467346996,
+      "liquidity": 266925.44142,
+      "yes_price": 0.009,
+      "leader": {
+        "name": "No",
+        "price": 0.991
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 12,
+      "movement": "holding"
+    },
+    {
+      "rank": 12,
+      "title": "Will Donald Trump be TIME Person of the Year 2026?",
+      "url": "https://polymarket.com/event/time-person-of-the-year-2026",
+      "volume_24h": 185954.27103799998,
+      "volume_total": 1014468.085668,
+      "liquidity": 46451.75235,
+      "yes_price": 0.0625,
+      "leader": {
+        "name": "No",
+        "price": 0.9375
+      },
+      "end_date": "2026-12-31T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 13,
+      "title": "Nonthaburi 3: Seong-Chan Hong vs Maximus Jones",
+      "url": "https://polymarket.com/event/atp-hong-jon-2026-12-08",
+      "volume_24h": 180586.738946,
+      "volume_total": 180586.738946,
+      "liquidity": 180646.2463,
+      "yes_price": 0.145,
+      "leader": {
+        "name": "Maximus Jones",
+        "price": 0.855
+      },
+      "end_date": "2026-12-16T03:00:00Z",
+      "outcomes": [
+        "Seong-Chan Hong",
+        "Maximus Jones"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume_24h": 175815.394786,
+      "volume_total": 2003630.5784689998,
+      "liquidity": 98533.1873,
+      "yes_price": 0.755,
+      "leader": {
+        "name": "Yes",
+        "price": 0.755
+      },
+      "end_date": "2027-01-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 13,
+      "movement": "holding"
+    },
+    {
+      "rank": 15,
+      "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+      "url": "https://polymarket.com/event/cs2-g2-nip-2026-12-10",
+      "volume_24h": 157768.225279,
+      "volume_total": 237568.758985,
+      "liquidity": 283368.1266,
+      "yes_price": 0.575,
+      "leader": {
+        "name": "G2",
+        "price": 0.575
+      },
+      "end_date": "2026-12-10T15:00:00Z",
+      "outcomes": [
+        "G2",
+        "NIP"
+      ],
+      "days_on": 2,
+      "prior_rank": 18,
+      "movement": "climbing"
+    },
+    {
+      "rank": 16,
+      "title": "Will the Iranian regime fall before 2027?",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume_24h": 157577.76371099998,
+      "volume_total": 31820627.408398997,
+      "liquidity": 447275.25709,
+      "yes_price": 0.0145,
+      "leader": {
+        "name": "No",
+        "price": 0.9855
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 16,
+      "movement": "holding"
+    },
+    {
+      "rank": 17,
+      "title": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+      "url": "https://polymarket.com/event/cs2-ot2-mars-2026-12-08",
+      "volume_24h": 131772.33535700003,
+      "volume_total": 131772.33535700003,
+      "liquidity": 54075.39022,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "Marsborne",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-09T08:00:00Z",
+      "outcomes": [
+        "Overtake",
+        "Marsborne"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
+      "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
+      "volume_24h": 129895.48265400002,
+      "volume_total": 422750.5840379999,
+      "liquidity": 108700.02428,
+      "yes_price": 0.11,
+      "leader": {
+        "name": "No",
+        "price": 0.89
+      },
+      "end_date": "2028-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 15,
+      "movement": "falling"
+    },
+    {
+      "rank": 19,
+      "title": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027",
+      "volume_24h": 108238.809623,
+      "volume_total": 432314.729954,
+      "liquidity": 24611.1564,
+      "yes_price": 0.315,
+      "leader": {
+        "name": "No",
+        "price": 0.685
+      },
+      "end_date": "2027-02-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume_24h": 107526.17586999998,
+      "volume_total": 17364141.139877997,
+      "liquidity": 274498.64892,
+      "yes_price": 0.126,
+      "leader": {
+        "name": "No",
+        "price": 0.874
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000",
+      "volume_24h": 100693.323922,
+      "volume_total": 295542.398367,
+      "liquidity": 92596.60885,
+      "yes_price": 0.0145,
+      "leader": {
+        "name": "No",
+        "price": 0.9855
+      },
+      "end_date": "2026-12-15T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

@@ -5,9 +5,9 @@
     "Nano Banana 3"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-09",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "hackernews"
   ],
@@ -25,6 +25,22 @@
           "url": "https://news.ycombinator.com/item?id=50810966",
           "rank": 2,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Nano Banana 3",
+          "url": "https://news.ycombinator.com/item?id=50810966",
+          "rank": 2,
+          "movement": "holding"
         }
       ]
     }

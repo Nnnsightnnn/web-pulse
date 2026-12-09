@@ -5,9 +5,9 @@
     "War Thunder"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-09",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "hackernews",
     "steam"
@@ -27,6 +27,30 @@
           "url": "https://news.ycombinator.com/item?id=50800730",
           "rank": 18,
           "movement": "new"
+        },
+        {
+          "source": "steam",
+          "title": "War Thunder",
+          "url": "https://store.steampowered.com/app/236390",
+          "rank": 11,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        "hackernews",
+        "steam"
+      ],
+      "signal": 0.14646464646464646,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "The War Thunder Forum Closure",
+          "url": "https://news.ycombinator.com/item?id=50800730",
+          "rank": 18,
+          "movement": "holding"
         },
         {
           "source": "steam",
