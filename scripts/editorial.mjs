@@ -60,7 +60,6 @@ export function buildDigest(latest) {
     ["lemmy", "LEMMY", (i) => `${i.title} (${i.score})`],
     ["bluesky", "BLUESKY", (i) => i.title],
     ["mastodon-trending", "MASTODON", (i) => i.title],
-    ["gdelt-ai", "AI NEWS WIRE", (i) => i.title],
     ["google-trends", "GOOGLE TRENDS", (i) => `${i.title} (${(i.geos || []).join("/")})`],
   ];
   for (const [key, label, fmt] of feeds) {

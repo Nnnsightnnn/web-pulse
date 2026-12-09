@@ -11,7 +11,7 @@ This file is the procedure. The job itself is the cloud scheduled task "Web puls
 
 ## What this task does
 
-1. Runs `npm run fetch` inside `~/web-pulse`, which pulls fresh data from 17 sources (Wikipedia, Hacker News, GitHub Trending, Google Trends, Cloudflare Radar, Lemmy, Stack Overflow, Steam, YouTube, Bluesky, Mastodon, Product Hunt, Hugging Face, Polymarket, USGS, Twitch, GDELT) and writes:
+1. Runs `npm run fetch` inside `~/web-pulse`, which pulls fresh data from 16 sources (Wikipedia, Hacker News, GitHub Trending, Google Trends, Cloudflare Radar, Lemmy, Stack Overflow, Steam, YouTube, Bluesky, Mastodon, Product Hunt, Hugging Face, Polymarket, USGS, Twitch) and writes:
    - `data/latest.json` (dashboard reads this; every item now carries `movement`, `days_on`, `prior_rank`)
    - `data/history/<source>/YYYY-MM-DD.json` (daily snapshots, kept 180 days)
    - `data/topics/` (the topic store: one file per story with its timeline and explainer, plus `index.json` with tonight's `research_queue`)
@@ -113,7 +113,7 @@ Return a brief summary:
 - Whether the push succeeded
 - Live site: https://nnnsightnnn.github.io/web-pulse/
 
-Keep the report under 150 words. If all 17 sources worked and the push succeeded, a one-liner is enough.
+Keep the report under 150 words. If all 16 sources worked and the push succeeded, a one-liner is enough.
 
 ## Guardrails
 
@@ -124,6 +124,6 @@ Keep the report under 150 words. If all 17 sources worked and the push succeeded
 
 ## Heartbeat (registry, since 2026-09-02)
 The very last action of every run, whatever happened above, is one Desktop Commander start_process call:
-`python3 /Users/kenny/Projects/scheduler/heartbeat.py web-pulse-refresh ok "one-line note"` on success (e.g. "17/17 sources, AI briefing, pushed abc123"), or
+`python3 /Users/kenny/Projects/scheduler/heartbeat.py web-pulse-refresh ok "one-line note"` on success (e.g. "16/16 sources, AI briefing, pushed abc123"), or
 `python3 /Users/kenny/Projects/scheduler/heartbeat.py web-pulse-refresh fail "what broke, one line"` on failure.
 This colours the autopilot line on Kenny's launch pad (schedule.html). It never replaces the run summary and it never triggers an iMessage on its own.
