@@ -3,24 +3,24 @@
   "date": "2026-12-09",
   "topics": [
     {
-      "id": "primitive-accumulation",
-      "name": "Primitive accumulation",
+      "id": "anneal-formal-verification-for-rust-programs-in-lean-4",
+      "name": "Anneal – Formal verification for Rust programs in Lean 4",
       "aliases": [
-        "Primitive accumulation"
+        "Anneal – Formal verification for Rust programs in Lean 4"
       ],
       "phase": "new",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "hackernews"
       ],
       "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "url": "https://news.ycombinator.com/item?id=50818064",
+      "summary": "Anneal is an alpha-stage formal verifier for Rust from Google's GitHub organization. It checks a program against a specification using proofs written in Lean 4.",
+      "why_now": "It was posted to Hacker News, where commenters compared it with related tools such as Aeneas, Flux and Creusot.",
+      "researched_at": "2026-12-09T07:40:09.442Z",
+      "needs_research": false
     },
     {
       "id": "mega-millions",
@@ -37,30 +37,30 @@
       ],
       "signal": 0.8,
       "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Mega Millions is a US multi-state lottery whose jackpot has grown to an estimated $781 million, with a cash option of $328 million, after repeated drawings with no grand prize winner.",
+      "why_now": "No one matched all six numbers in the Friday December 4 drawing, so the jackpot kept growing. Mega Millions said the $781 million prize would be the 11th largest in the game's history.",
+      "researched_at": "2026-12-09T07:40:09.390Z",
+      "needs_research": false
     },
     {
-      "id": "anneal-formal-verification-for-rust-programs-in-lean-4",
-      "name": "Anneal – Formal verification for Rust programs in Lean 4",
+      "id": "primitive-accumulation",
+      "name": "Primitive accumulation",
       "aliases": [
-        "Anneal – Formal verification for Rust programs in Lean 4"
+        "Primitive accumulation"
       ],
       "phase": "new",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
       "sources_seen": [
-        "hackernews"
+        "wikipedia"
       ],
       "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50818064",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+      "summary": "Primitive accumulation is the Marxist term for the historical process that turned feudal and subsistence economies into capitalism by separating producers from their means of livelihood.",
+      "why_now": "The sources fetched do not say why the Wikipedia article is drawing attention today.",
+      "researched_at": "2026-12-09T07:40:09.333Z",
+      "needs_research": false
     },
     {
       "id": "alexandria-ocasio-cortez",
@@ -81,7 +81,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "godzilla-x-kong-supernova-official-teaser-trailer",
@@ -99,6 +99,26 @@
       ],
       "signal": 0.54,
       "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "lottery",
+      "name": "lottery",
+      "aliases": [
+        "lottery"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.bbc.com/news/articles/c8g46pqdd1xqo",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -148,40 +168,20 @@
       "needs_research": false
     },
     {
-      "id": "lottery",
-      "name": "lottery",
+      "id": "chrome-switched-config-signing-from-p-256-to-hybrid-post-qua",
+      "name": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
       "aliases": [
-        "lottery"
+        "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
       ],
       "phase": "new",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
       "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.bbc.com/news/articles/c8g46pqdd1xqo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jacky-jie-cai-liang",
-      "name": "Killing of Jacky Jie Cai Liang",
-      "aliases": [
-        "Killing of Jacky Jie Cai Liang"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
+        "hackernews"
       ],
       "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "url": "https://news.ycombinator.com/item?id=50771154",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -208,20 +208,20 @@
       "needs_research": false
     },
     {
-      "id": "chrome-switched-config-signing-from-p-256-to-hybrid-post-qua",
-      "name": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "id": "killing-of-jacky-jie-cai-liang",
+      "name": "Killing of Jacky Jie Cai Liang",
       "aliases": [
-        "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+        "Killing of Jacky Jie Cai Liang"
       ],
-      "phase": "new",
-      "first_seen": "2026-12-09",
+      "phase": "holding",
+      "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
-      "days_seen": 1,
+      "days_seen": 2,
       "sources_seen": [
-        "hackernews"
+        "wikipedia"
       ],
       "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50771154",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -291,26 +291,6 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-09",
-      "days_seen": 16,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "christmas-jumper-day-2026",
       "name": "christmas jumper day 2026",
       "aliases": [
@@ -325,6 +305,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.itv.com/thismorning/articles/lisa-snowdons-winter-jumper-fashion-edit",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-09",
+      "days_seen": 16,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2783,10 +2783,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "primitive-accumulation",
-    "mega-millions",
-    "anneal-formal-verification-for-rust-programs-in-lean-4",
-    "alexandria-ocasio-cortez"
-  ]
+  "research_queue": []
 }

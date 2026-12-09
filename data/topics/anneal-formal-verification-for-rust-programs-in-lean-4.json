@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Anneal is an alpha-stage formal verifier for Rust from Google's GitHub organization. It checks a program against a specification using proofs written in Lean 4.",
+    "why_now": "It was posted to Hacker News, where commenters compared it with related tools such as Aeneas, Flux and Creusot.",
+    "background": [
+      "Anneal takes a program, a specification and a proof, and produces a receipt listing what is proven, what is assumed and what is incorrect. Specifications currently live in separate Lean modules, and the README calls it alpha quality software that is not yet a trustworthy oracle for correctness.",
+      "It aims to extend Rust's guarantees to unsafe code and to developer-defined correctness contracts. Soundness-critical code sits in a small trusted base, and the developer says writing precise specifications is the hard, unsolved part.",
+      "Commenters questioned whether the README separates memory safety from general program correctness. The project is dual-licensed under BSD-2-Clause, Apache-2.0 or MIT."
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/google/anneal",
+        "title": "google/anneal - GitHub",
+        "fetched_at": "2026-12-09T07:40:09Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50818064",
+        "title": "Anneal Hacker News thread",
+        "fetched_at": "2026-12-09T07:40:09Z"
+      }
+    ],
+    "researched_at": "2026-12-09T07:40:09.442Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

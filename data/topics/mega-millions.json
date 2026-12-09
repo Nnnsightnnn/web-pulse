@@ -29,7 +29,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Mega Millions is a US multi-state lottery whose jackpot has grown to an estimated $781 million, with a cash option of $328 million, after repeated drawings with no grand prize winner.",
+    "why_now": "No one matched all six numbers in the Friday December 4 drawing, so the jackpot kept growing. Mega Millions said the $781 million prize would be the 11th largest in the game's history.",
+    "background": [
+      "Search coverage reports that the roughly $700 million drawing on December 1 also had no jackpot winner. The December 4 numbers were 10, 17, 23, 33, 49 and Mega Ball 13.",
+      "The next drawing after the December 5 reports was Tuesday night, December 8. The sources fetched do not report its result, so check megamillions.com for the current jackpot."
+    ],
+    "sources": [
+      {
+        "url": "https://www.kptv.com/2026/12/05/mega-millions-jackpot-grows-estimated-781-million/?outputType=amp",
+        "title": "Mega Millions jackpot grows to estimated $781 million - KPTV",
+        "fetched_at": "2026-12-09T07:40:09Z"
+      }
+    ],
+    "researched_at": "2026-12-09T07:40:09.390Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

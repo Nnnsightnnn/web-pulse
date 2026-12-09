@@ -29,7 +29,25 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Primitive accumulation is the Marxist term for the historical process that turned feudal and subsistence economies into capitalism by separating producers from their means of livelihood.",
+    "why_now": "The sources fetched do not say why the Wikipedia article is drawing attention today.",
+    "background": [
+      "Adam Smith described capitalism's origins as the result of thrifty people saving and investing. Marx rejected this as a myth and argued the real process was violent expropriation, developed in Chapter 26 of Das Kapital, Volume 1.",
+      "Standard examples include the enclosure of common land in England, the Scottish Highland Clearances, and laws that criminalized vagrancy and hunting by the landless poor. Marx also pointed to colonial conquest.",
+      "Later writers such as Michael Perelman and Silvia Federici argue the process continues. David Harvey calls the modern version accumulation by dispossession, citing privatization of public assets and commodification of commons."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+        "title": "Primitive accumulation - Wikipedia",
+        "fetched_at": "2026-12-09T07:40:09Z"
+      }
+    ],
+    "researched_at": "2026-12-09T07:40:09.333Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
