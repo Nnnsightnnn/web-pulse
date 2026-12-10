@@ -1,0 +1,35 @@
+{
+  "id": "david-letterman",
+  "name": "david letterman",
+  "aliases": [
+    "david letterman"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "david letterman",
+          "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

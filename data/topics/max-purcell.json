@@ -1,0 +1,44 @@
+{
+  "id": "max-purcell",
+  "name": "max purcell",
+  "aliases": [
+    "max purcell"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.06428571428571428,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "max purcell",
+          "url": "https://decrypt.co/predict/nonthaburi-3-filip-peliwo-vs-pawit-sornlaksup--pwmkv",
+          "rank": 21,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Nonthaburi 3: Yaroslav Demin vs Max Purcell",
+          "url": "https://polymarket.com/event/atp-demin-purcell-2026-12-08",
+          "rank": 24,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

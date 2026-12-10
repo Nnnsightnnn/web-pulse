@@ -1,0 +1,35 @@
+{
+  "id": "the-internet-needs-new-locks-don-t-let-nsa-pick-them",
+  "name": "The internet needs new locks. Don't let NSA pick them",
+  "aliases": [
+    "The internet needs new locks. Don't let NSA pick them"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "url": "https://news.ycombinator.com/item?id=50826306",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

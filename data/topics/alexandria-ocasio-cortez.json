@@ -5,9 +5,9 @@
     "Alexandria Ocasio-Cortez"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-10",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "polymarket",
     "wikipedia"
@@ -33,6 +33,22 @@
           "title": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
           "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
           "rank": 2,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Alexandria Ocasio-Cortez",
+          "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+          "rank": 4,
           "movement": "holding"
         }
       ]

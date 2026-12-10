@@ -2,12 +2,13 @@
   "id": "lotto-results-national-lottery-results",
   "name": "lotto results national lottery results",
   "aliases": [
-    "lotto results national lottery results"
+    "lotto results national lottery results",
+    "national lottery lotto results"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06",
-  "days_seen": 1,
-  "phase": "fading",
+  "last_seen": "2026-12-10",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -24,6 +25,22 @@
           "title": "lotto results national lottery results",
           "url": "https://www.independent.co.uk/bulletin/news/national-lottery-thunderball-results-saturday-5-december-b3097393.html",
           "rank": 3,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "national lottery lotto results",
+          "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-9-december-b3099921.html",
+          "rank": 5,
           "movement": "new"
         }
       ]

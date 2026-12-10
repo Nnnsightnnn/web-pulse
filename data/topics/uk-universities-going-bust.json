@@ -1,0 +1,35 @@
+{
+  "id": "uk-universities-going-bust",
+  "name": "uk universities going bust",
+  "aliases": [
+    "uk universities going bust"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "uk universities going bust",
+          "url": "https://www.bbc.com/news/articles/c9n70pm77246o",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

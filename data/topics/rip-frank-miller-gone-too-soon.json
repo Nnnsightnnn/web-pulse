@@ -6,9 +6,9 @@
     "Frank Miller"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-09",
-  "days_seen": 2,
-  "phase": "climbing",
+  "last_seen": "2026-12-10",
+  "days_seen": 3,
+  "phase": "holding",
   "sources_seen": [
     "bluesky",
     "hackernews",
@@ -54,9 +54,25 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Frank Miller",
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+          "rank": 2,
+          "movement": "holding"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

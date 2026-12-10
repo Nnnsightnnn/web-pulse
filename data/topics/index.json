@@ -1,14 +1,426 @@
 {
-  "generated_at": "2026-12-09T06:15:29.716Z",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T06:15:50.510Z",
+  "date": "2026-12-10",
   "topics": [
+    {
+      "id": "primitive-accumulation",
+      "name": "Primitive accumulation",
+      "aliases": [
+        "Primitive accumulation"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+      "summary": "Primitive accumulation is the Marxist term for the historical process that turned feudal and subsistence economies into capitalism by separating producers from their means of livelihood.",
+      "why_now": "The sources fetched do not say why the Wikipedia article is drawing attention today.",
+      "researched_at": "2026-12-09T07:40:09.333Z",
+      "needs_research": false
+    },
+    {
+      "id": "uk-universities-going-bust",
+      "name": "uk universities going bust",
+      "aliases": [
+        "uk universities going bust"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.com/news/articles/c9n70pm77246o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
+      "name": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "aliases": [
+        "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50832741",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "what-s-actually-illegal-in-gta-6",
+      "name": "What's ACTUALLY Illegal in GTA 6?",
+      "aliases": [
+        "What's ACTUALLY Illegal in GTA 6?"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "youtube"
+      ],
+      "signal": 0.424,
+      "url": "https://www.estadao.com.br/tecmundo/voxel/quando-gta-6-sera-lancado-no-pc-movimentacao-na-steam-sugere-anuncio-no-the-game-awards-2026/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "rip-frank-miller-gone-too-soon",
+      "name": "RIP Frank Miller, gone too soon. ",
+      "aliases": [
+        "RIP Frank Miller, gone too soon. ",
+        "Frank Miller"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "days_seen": 3,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "camilo-santana",
+      "name": "camilo santana",
+      "aliases": [
+        "camilo santana"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "run-ios-27-as-an-app-on-android",
+      "name": "Run iOS 27 as an App on Android",
+      "aliases": [
+        "Run iOS 27 as an App on Android"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50833569",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-10",
+      "days_seen": 7,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.291,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jacky-jie-cai-liang",
+      "name": "Killing of Jacky Jie Cai Liang",
+      "aliases": [
+        "Killing of Jacky Jie Cai Liang"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "david-letterman",
+      "name": "david letterman",
+      "aliases": [
+        "david letterman"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-internet-needs-new-locks-don-t-let-nsa-pick-them",
+      "name": "The internet needs new locks. Don't let NSA pick them",
+      "aliases": [
+        "The internet needs new locks. Don't let NSA pick them"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50826306",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "alexandria-ocasio-cortez",
+      "name": "Alexandria Ocasio-Cortez",
+      "aliases": [
+        "Alexandria Ocasio-Cortez"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "days_seen": 2,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "coherelabs-cohere-transcribe-2-0",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "aliases": [
+        "CohereLabs/cohere-transcribe-2.0"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "days_seen": 3,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.175,
+      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "lotto-results-national-lottery-results",
+      "name": "lotto results national lottery results",
+      "aliases": [
+        "lotto results national lottery results",
+        "national lottery lotto results"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-9-december-b3099921.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-10",
+      "days_seen": 17,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "godzilla-x-kong-supernova-official-teaser-trailer",
+      "name": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+      "aliases": [
+        "Godzilla x Kong: Supernova | Official Teaser Trailer"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.14,
+      "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ramayana-2026-film",
+      "name": "Ramayana (2026 film)",
+      "aliases": [
+        "Ramayana (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "eetha",
+      "name": "Eetha",
+      "aliases": [
+        "Eetha"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Eetha",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "name": "Maatrubhumi: May War Rest in Peace",
+      "aliases": [
+        "Maatrubhumi: May War Rest in Peace"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+      "summary": "Maatrubhumi: May War Rest in Peace is a Hindi war film starring Salman Khan, loosely based on the 2020 India-China clash in the Galwan Valley, released in theatres on December 4, 2026.",
+      "why_now": "It opened this week to mixed reviews and a modest first day, after a long history of title changes, reshoots and delays.",
+      "researched_at": "2026-12-06T07:40:31.255Z",
+      "needs_research": false
+    },
+    {
+      "id": "max-purcell",
+      "name": "max purcell",
+      "aliases": [
+        "max purcell"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.064,
+      "url": "https://decrypt.co/predict/nonthaburi-3-filip-peliwo-vs-pawit-sornlaksup--pwmkv",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "anneal-formal-verification-for-rust-programs-in-lean-4",
       "name": "Anneal – Formal verification for Rust programs in Lean 4",
       "aliases": [
         "Anneal – Formal verification for Rust programs in Lean 4"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -28,7 +440,7 @@
       "aliases": [
         "mega millions"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -43,74 +455,12 @@
       "needs_research": false
     },
     {
-      "id": "primitive-accumulation",
-      "name": "Primitive accumulation",
-      "aliases": [
-        "Primitive accumulation"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
-      "summary": "Primitive accumulation is the Marxist term for the historical process that turned feudal and subsistence economies into capitalism by separating producers from their means of livelihood.",
-      "why_now": "The sources fetched do not say why the Wikipedia article is drawing attention today.",
-      "researched_at": "2026-12-09T07:40:09.333Z",
-      "needs_research": false
-    },
-    {
-      "id": "alexandria-ocasio-cortez",
-      "name": "Alexandria Ocasio-Cortez",
-      "aliases": [
-        "Alexandria Ocasio-Cortez"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "days_seen": 1,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.65,
-      "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "godzilla-x-kong-supernova-official-teaser-trailer",
-      "name": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-      "aliases": [
-        "Godzilla x Kong: Supernova | Official Teaser Trailer"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.54,
-      "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "lottery",
       "name": "lottery",
       "aliases": [
         "lottery"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -130,7 +480,7 @@
       "aliases": [
         "Nano Banana 3"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "days_seen": 2,
@@ -145,35 +495,12 @@
       "needs_research": false
     },
     {
-      "id": "rip-frank-miller-gone-too-soon",
-      "name": "RIP Frank Miller, gone too soon. ",
-      "aliases": [
-        "RIP Frank Miller, gone too soon. ",
-        "Frank Miller"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "days_seen": 2,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "chrome-switched-config-signing-from-p-256-to-hybrid-post-qua",
       "name": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
       "aliases": [
         "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -193,7 +520,7 @@
       "aliases": [
         "football results"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -208,75 +535,12 @@
       "needs_research": false
     },
     {
-      "id": "killing-of-jacky-jie-cai-liang",
-      "name": "Killing of Jacky Jie Cai Liang",
-      "aliases": [
-        "Killing of Jacky Jie Cai Liang"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "coherelabs-cohere-transcribe-2-0",
-      "name": "CohereLabs/cohere-transcribe-2.0",
-      "aliases": [
-        "CohereLabs/cohere-transcribe-2.0"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "days_seen": 2,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.261,
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.257,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "aus-vs-nz",
       "name": "aus vs nz",
       "aliases": [
         "aus vs nz"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -296,7 +560,7 @@
       "aliases": [
         "christmas jumper day 2026"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "days_seen": 1,
@@ -311,32 +575,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-09",
-      "days_seen": 16,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "war-thunder",
       "name": "War Thunder",
       "aliases": [
         "War Thunder"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "days_seen": 2,
@@ -349,66 +593,6 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ramayana-2026-film",
-      "name": "Ramayana (2026 film)",
-      "aliases": [
-        "Ramayana (2026 film)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "eetha",
-      "name": "Eetha",
-      "aliases": [
-        "Eetha"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Eetha",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "maatrubhumi-may-war-rest-in-peace",
-      "name": "Maatrubhumi: May War Rest in Peace",
-      "aliases": [
-        "Maatrubhumi: May War Rest in Peace"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-      "summary": "Maatrubhumi: May War Rest in Peace is a Hindi war film starring Salman Khan, loosely based on the 2020 India-China clash in the Galwan Valley, released in theatres on December 4, 2026.",
-      "why_now": "It opened this week to mixed reviews and a modest first day, after a long history of title changes, reshoots and delays.",
-      "researched_at": "2026-12-06T07:40:31.255Z",
       "needs_research": false
     },
     {
@@ -1103,7 +1287,7 @@
       "aliases": [
         "MAI Transcribe 2.5: The new frontier of speech recognition"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -1123,7 +1307,7 @@
       "aliases": [
         "jeff traylor"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -1143,7 +1327,7 @@
       "aliases": [
         "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -1158,32 +1342,12 @@
       "needs_research": false
     },
     {
-      "id": "lotto-results-national-lottery-results",
-      "name": "lotto results national lottery results",
-      "aliases": [
-        "lotto results national lottery results"
-      ],
-      "phase": "fading",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-thunderball-results-saturday-5-december-b3097393.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
       "name": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "aliases": [
         "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -1203,7 +1367,7 @@
       "aliases": [
         "kandinskylab/Kandinsky-ImageSR-2.0"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-06",
       "days_seen": 5,
@@ -1224,7 +1388,7 @@
       "aliases": [
         "cruz azul x toluca"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -1244,7 +1408,7 @@
       "aliases": [
         "Warren Buffett"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-06",
       "days_seen": 4,
@@ -1265,7 +1429,7 @@
       "aliases": [
         "Mike Waltz"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "days_seen": 1,
@@ -2560,228 +2724,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "5-km-sw-of-manhattan-beach-ca",
-      "name": "5 km SW of Manhattan Beach, CA",
-      "aliases": [
-        "5 km SW of Manhattan Beach, CA"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "usgs"
-      ],
-      "signal": 1.127,
-      "url": "https://news.ycombinator.com/item?id=50680175",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "attention-kmart-shoppers-music-played-over-the-store-pa",
-      "name": "Attention Kmart shoppers – music played over the store PA",
-      "aliases": [
-        "Attention Kmart shoppers – music played over the store PA"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50684400",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "bronson-reed",
-      "name": "Bronson Reed",
-      "aliases": [
-        "Bronson Reed"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "beating-floating-point-at-its-own-game-posit-arithmetic-pdf",
-      "name": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "aliases": [
-        "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50685334",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cat-exam-instructions",
-      "name": "cat exam instructions",
-      "aliases": [
-        "cat exam instructions"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.ndtv.com/education/cat-2026-live-updates-slot-1-2-3-students-reactions-paper-analysis-experts-feedback-difficulty-level-12391068",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "1-fc-magdeburg",
-      "name": "1. fc magdeburg",
-      "aliases": [
-        "1. fc magdeburg"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.mdr.de/sport/sport-im-osten/video-sander-vor-cottbus-100.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "optimizing-rustc-s-next-trait-solver",
-      "name": "Optimizing Rustc's next trait solver",
-      "aliases": [
-        "Optimizing Rustc's next trait solver"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50641990",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "raf-lakenheath",
-      "name": "raf lakenheath",
-      "aliases": [
-        "raf lakenheath"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "p-j-gallagher-comedian",
-      "name": "P. J. Gallagher (comedian)",
-      "aliases": [
-        "P. J. Gallagher (comedian)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "winter-storm-warning",
-      "name": "winter storm warning",
-      "aliases": [
-        "winter storm warning"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "jess-wilson",
-      "name": "Jess Wilson",
-      "aliases": [
-        "Jess Wilson"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "uk-universities-going-bust",
+    "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
+    "what-s-actually-illegal-in-gta-6",
+    "rip-frank-miller-gone-too-soon"
+  ]
 }

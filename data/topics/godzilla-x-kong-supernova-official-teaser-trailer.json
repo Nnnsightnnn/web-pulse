@@ -5,9 +5,9 @@
     "Godzilla x Kong: Supernova | Official Teaser Trailer"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-10",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia",
     "youtube"
@@ -34,6 +34,30 @@
           "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
           "rank": 2,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.14,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Godzilla x Kong: Supernova",
+          "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
+          "rank": 25,
+          "movement": "holding"
+        },
+        {
+          "source": "youtube",
+          "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+          "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+          "rank": 10,
+          "movement": "falling"
         }
       ]
     }

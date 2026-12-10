@@ -5,8 +5,8 @@
     "CohereLabs/cohere-transcribe-2.0"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-09",
-  "days_seen": 2,
+  "last_seen": "2026-12-10",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "huggingface",
@@ -72,6 +72,30 @@
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
           "rank": 7,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.175,
+      "items": [
+        {
+          "source": "product-hunt",
+          "title": "Wellows 2.0",
+          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 20,
+          "movement": "falling"
+        },
+        {
+          "source": "huggingface",
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "rank": 8,
+          "movement": "holding"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "id": "run-ios-27-as-an-app-on-android",
+  "name": "Run iOS 27 as an App on Android",
+  "aliases": [
+    "Run iOS 27 as an App on Android"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://news.ycombinator.com/item?id=50833569",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
