@@ -31,5 +31,9 @@
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false,
+  "research_skipped": {
+    "at": "2026-12-10T07:40:19.806Z",
+    "reason": "Could not open the BBC source; no fetched page explains why it is trending now"
+  }
 }

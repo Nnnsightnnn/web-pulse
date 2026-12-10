@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Meta's FAIR lab released the Universal Brain Model, a single model trained on 113,000 hours of brain recordings from five kinds of devices: EEG, MEG, intracranial EEG, fMRI and fNIRS.",
+    "why_now": "Meta published the model with an open code repository and a project blog, and the Hacker News post drew 187 points and 106 comments, with much of the discussion about privacy and what brain signals can really reveal.",
+    "background": [
+      "According to Meta's project page, the training data came from 526 studies and more than 35,000 people. The model learns by hiding three quarters of each recording and predicting the hidden activity. Meta reports that it ranks first on each of the five devices on NeuralBench, a benchmark of 74 tasks. The page shows decoding of typed sentences and viewed images, sleep staging and seizure detection as example uses, and points readers to the paper for average results.",
+      "The GitHub repository says the code is MIT licensed and the model weights are CC BY-NC 4.0, so the weights are limited to non-commercial use. The released checkpoints (v0.1) were trained on only a subset of the pretraining studies, and a larger 308 million parameter model is listed as coming soon.",
+      "The ranking claims come from Meta's own materials. Commenters in the Hacker News thread were divided, with some raising surveillance worries and others noting that brain activity is not the same as thoughts, and pointing to medical uses such as communication aids and seizure detection."
+    ],
+    "sources": [
+      {
+        "url": "https://aidemos.atmeta.com/universal-brain/blog/",
+        "title": "Universal Brain Model (Meta project blog)",
+        "fetched_at": "2026-12-10T07:40:06Z"
+      },
+      {
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "title": "facebookresearch/universal-brain (GitHub)",
+        "fetched_at": "2026-12-10T07:40:06Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50832741",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-10T07:40:06Z"
+      }
+    ],
+    "researched_at": "2026-12-10T07:40:19.648Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

@@ -72,7 +72,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Frank Miller, the American comics writer and artist known for Sin City, died on December 6, 2026, at a hospital in New York City, aged 69.",
+    "why_now": "His death was reported on December 6 and obituaries ran on December 8, which sent readers to his Wikipedia page.",
+    "background": [
+      "According to his Wikipedia entry, the cause of death was atherosclerotic cardiovascular disease. His family said a private funeral would be held and asked that donations go to the Hero Initiative and the Central Park Conservancy in place of flowers.",
+      "He had attended Singapore Comic Con from December 4 to 6 and was reportedly working on a new Sin City comic. His autobiography, Push the Wall, was published by Simon & Schuster on July 14, 2026, and he was inducted into the Harvey Awards Hall of Fame on October 9, 2026."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+        "title": "Frank Miller (Wikipedia)",
+        "fetched_at": "2026-12-10T07:40:06Z"
+      }
+    ],
+    "researched_at": "2026-12-10T07:40:19.750Z",
+    "phase_at_research": "holding",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

@@ -3,6 +3,26 @@
   "date": "2026-12-10",
   "topics": [
     {
+      "id": "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
+      "name": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "aliases": [
+        "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50832741",
+      "summary": "Meta's FAIR lab released the Universal Brain Model, a single model trained on 113,000 hours of brain recordings from five kinds of devices: EEG, MEG, intracranial EEG, fMRI and fNIRS.",
+      "why_now": "Meta published the model with an open code repository and a project blog, and the Hacker News post drew 187 points and 106 comments, with much of the discussion about privacy and what brain signals can really reveal.",
+      "researched_at": "2026-12-10T07:40:19.648Z",
+      "needs_research": false
+    },
+    {
       "id": "primitive-accumulation",
       "name": "Primitive accumulation",
       "aliases": [
@@ -40,27 +60,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
-      "name": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "aliases": [
-        "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50832741",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "what-s-actually-illegal-in-gta-6",
@@ -81,30 +81,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "rip-frank-miller-gone-too-soon",
-      "name": "RIP Frank Miller, gone too soon. ",
-      "aliases": [
-        "RIP Frank Miller, gone too soon. ",
-        "Frank Miller"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
-      "days_seen": 3,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "camilo-santana",
@@ -124,6 +101,29 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "rip-frank-miller-gone-too-soon",
+      "name": "RIP Frank Miller, gone too soon. ",
+      "aliases": [
+        "RIP Frank Miller, gone too soon. ",
+        "Frank Miller"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "days_seen": 3,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+      "summary": "Frank Miller, the American comics writer and artist known for Sin City, died on December 6, 2026, at a hospital in New York City, aged 69.",
+      "why_now": "His death was reported on December 6 and obituaries ran on December 8, which sent readers to his Wikipedia page.",
+      "researched_at": "2026-12-10T07:40:19.750Z",
       "needs_research": false
     },
     {
@@ -170,26 +170,6 @@
       "needs_research": false
     },
     {
-      "id": "killing-of-jacky-jie-cai-liang",
-      "name": "Killing of Jacky Jie Cai Liang",
-      "aliases": [
-        "Killing of Jacky Jie Cai Liang"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "david-letterman",
       "name": "david letterman",
       "aliases": [
@@ -204,6 +184,26 @@
       ],
       "signal": 0.267,
       "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jacky-jie-cai-liang",
+      "name": "Killing of Jacky Jie Cai Liang",
+      "aliases": [
+        "Killing of Jacky Jie Cai Liang"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2726,10 +2726,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "uk-universities-going-bust",
-    "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
-    "what-s-actually-illegal-in-gta-6",
-    "rip-frank-miller-gone-too-soon"
-  ]
+  "research_queue": []
 }
