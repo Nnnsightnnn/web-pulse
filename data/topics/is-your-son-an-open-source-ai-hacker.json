@@ -1,0 +1,35 @@
+{
+  "id": "is-your-son-an-open-source-ai-hacker",
+  "name": "Is your son an open source AI hacker?",
+  "aliases": [
+    "Is your son an open source AI hacker?"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://news.ycombinator.com/item?id=50848787",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

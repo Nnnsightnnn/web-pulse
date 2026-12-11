@@ -1,0 +1,35 @@
+{
+  "id": "gitlab-pushes-a-prompt-injection-to-every-instance",
+  "name": "GitLab pushes a prompt injection to every instance",
+  "aliases": [
+    "GitLab pushes a prompt injection to every instance"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://news.ycombinator.com/item?id=50843712",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

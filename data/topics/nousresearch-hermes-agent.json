@@ -1,0 +1,44 @@
+{
+  "id": "nousresearch-hermes-agent",
+  "name": "NousResearch/hermes-agent",
+  "aliases": [
+    "NousResearch/hermes-agent"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "github",
+    "stackoverflow"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "sources": [
+        "github",
+        "stackoverflow"
+      ],
+      "signal": 0.24545454545454548,
+      "items": [
+        {
+          "source": "github",
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "rank": 5,
+          "movement": "new"
+        },
+        {
+          "source": "stackoverflow",
+          "title": "How to get Hermes agent looking like in tutorial?",
+          "url": "https://stackoverflow.com/questions/80022391/how-to-get-hermes-agent-looking-like-in-tutorial",
+          "rank": 22,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

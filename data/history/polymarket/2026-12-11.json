@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-11T06:15:34.585Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+      "url": "https://polymarket.com/event/cs2-furia-ts7-2026-12-11",
+      "volume_24h": 1013223.7750750001,
+      "volume_total": 1229416.298226,
+      "liquidity": 2074615.9697,
+      "yes_price": 0.505,
+      "leader": {
+        "name": "FURIA",
+        "price": 0.505
+      },
+      "end_date": "2026-12-11T18:00:00Z",
+      "outcomes": [
+        "FURIA",
+        "Spirit"
+      ],
+      "days_on": 2,
+      "prior_rank": 19,
+      "movement": "climbing"
+    },
+    {
+      "rank": 2,
+      "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+      "url": "https://polymarket.com/event/cs2-one6-vit-2026-12-11",
+      "volume_24h": 883540.2249700001,
+      "volume_total": 994406.665774,
+      "liquidity": 1909029.3106,
+      "yes_price": 0.125,
+      "leader": {
+        "name": "Vitality",
+        "price": 0.875
+      },
+      "end_date": "2026-12-11T15:00:00Z",
+      "outcomes": [
+        "THE ONE",
+        "Vitality"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 831064.38794,
+      "volume_total": 2701151.9626209997,
+      "liquidity": 572995.4729,
+      "yes_price": 0.315,
+      "leader": {
+        "name": "No",
+        "price": 0.685
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Rockets vs. Clippers",
+      "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10",
+      "volume_24h": 757507.130687,
+      "volume_total": 755751.5763739999,
+      "liquidity": 587937.18915,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Rockets",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-11T03:30:00Z",
+      "outcomes": [
+        "Rockets",
+        "Clippers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Will David Lisnard win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 676496.8819780002,
+      "volume_total": 11730675.629301002,
+      "liquidity": 651166.68618,
+      "yes_price": 0.3385,
+      "leader": {
+        "name": "No",
+        "price": 0.6615
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Will Michelle Obama win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 362308.704567,
+      "volume_total": 20205749.018706,
+      "liquidity": 773589.08674,
+      "yes_price": 0.0055,
+      "leader": {
+        "name": "No",
+        "price": 0.9945
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 344525.69253400003,
+      "volume_total": 21587800.084206004,
+      "liquidity": 347269.88128,
+      "yes_price": 0.015,
+      "leader": {
+        "name": "No",
+        "price": 0.985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 7,
+      "prior_rank": 22,
+      "movement": "climbing"
+    },
+    {
+      "rank": 8,
+      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "volume_24h": 329729.505968,
+      "volume_total": 3698768.084579,
+      "liquidity": 343170.33915,
+      "yes_price": 0.0685,
+      "leader": {
+        "name": "No",
+        "price": 0.9315
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 5,
+      "movement": "falling"
+    },
+    {
+      "rank": 9,
+      "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+      "url": "https://polymarket.com/event/zuffa-fury-joshu-2026-12-11",
+      "volume_24h": 265680.463162,
+      "volume_total": 363800.01074899995,
+      "liquidity": 1298136.0912,
+      "yes_price": 0.595,
+      "leader": {
+        "name": "Fury",
+        "price": 0.595
+      },
+      "end_date": "2026-12-12T04:59:00Z",
+      "outcomes": [
+        "Fury",
+        "Joshua"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "Nonthaburi 3: Matthew Dellavedova vs Ognjen Milic",
+      "url": "https://polymarket.com/event/atp-dellave-milic-2026-12-10",
+      "volume_24h": 240796.754685,
+      "volume_total": 243218.48982699995,
+      "liquidity": 503077.47341,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Matthew Dellavedova",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-18T03:00:00Z",
+      "outcomes": [
+        "Matthew Dellavedova",
+        "Ognjen Milic"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume_24h": 224204.062779,
+      "volume_total": 3651357.9983299994,
+      "liquidity": 231329.53374,
+      "yes_price": 0.37,
+      "leader": {
+        "name": "No",
+        "price": 0.63
+      },
+      "end_date": "2027-01-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 9,
+      "movement": "falling"
+    },
+    {
+      "rank": 12,
+      "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 196584.159169,
+      "volume_total": 6771993.392849,
+      "liquidity": 132806.33427,
+      "yes_price": 0.1795,
+      "leader": {
+        "name": "No",
+        "price": 0.8205
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 13,
+      "title": "Will the U.S. invade Iran before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_24h": 187944.47080699998,
+      "volume_total": 83513086.70039299,
+      "liquidity": 275342.69667,
+      "yes_price": 0.029,
+      "leader": {
+        "name": "No",
+        "price": 0.971
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 8,
+      "movement": "falling"
+    },
+    {
+      "rank": 14,
+      "title": "Xi Jinping out before 2027?",
+      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+      "volume_24h": 168899.190761,
+      "volume_total": 18636835.936301004,
+      "liquidity": 510702.53572,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 17,
+      "movement": "climbing"
+    },
+    {
+      "rank": 15,
+      "title": "US x Iran Effective Ceasefire by November 30?",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "volume_24h": 167239.14098199998,
+      "volume_total": 1150135.811782,
+      "liquidity": 28882.68256,
+      "yes_price": 0.8985,
+      "leader": {
+        "name": "Yes",
+        "price": 0.8985
+      },
+      "end_date": "2026-11-30T20:29:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Israel x Iran ceasefire continues through December 15?",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume_24h": 166003.214073,
+      "volume_total": 2473997.5877250005,
+      "liquidity": 101055.96915,
+      "yes_price": 0.9775,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9775
+      },
+      "end_date": "2026-12-16T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026?",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-4-december-11-2026",
+      "volume_24h": 163454.043436,
+      "volume_total": 296388.685847,
+      "liquidity": 60011.05793,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-11T17:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+      "url": "https://polymarket.com/event/cs2-lag-voc-2026-12-10",
+      "volume_24h": 152244.11562600004,
+      "volume_total": 152297.675626,
+      "liquidity": 139169.52219,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "Voca",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-11T08:20:00Z",
+      "outcomes": [
+        "LAG Gaming",
+        "Voca"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Will John Thune win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume_24h": 150000,
+      "volume_total": 39476558.50550199,
+      "liquidity": 998140.85968,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Will the Iranian regime fall before 2027?",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume_24h": 127614.64141400001,
+      "volume_total": 32689738.212605998,
+      "liquidity": 510370.09655,
+      "yes_price": 0.0105,
+      "leader": {
+        "name": "No",
+        "price": 0.9895
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 2,
+      "movement": "falling"
+    },
+    {
+      "rank": 21,
+      "title": "Will Ethereum reach $7,500 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-ethereum-hit-before-2027",
+      "volume_24h": 126904.90799999997,
+      "volume_total": 487612.49240100005,
+      "liquidity": 222405.09696,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "M25 Singapore: Maximilian Marterer vs Pierre Yves Bailly",
+      "url": "https://polymarket.com/event/itf-marter1-bailly1-2026-12-11",
+      "volume_24h": 121232.014758,
+      "volume_total": 121232.014758,
+      "liquidity": 115760.2556,
+      "yes_price": 0.715,
+      "leader": {
+        "name": "Maximilian Marterer",
+        "price": 0.715
+      },
+      "end_date": "2026-12-18T03:00:00Z",
+      "outcomes": [
+        "Maximilian Marterer",
+        "Pierre Yves Bailly"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Nonthaburi 3: Casey Hoole vs Jie Cui",
+      "url": "https://polymarket.com/event/atp-hoole-cui-2026-12-10",
+      "volume_24h": 121018.62871900001,
+      "volume_total": 121018.62871900001,
+      "liquidity": 80819.96624,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Casey Hoole",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-18T03:00:00Z",
+      "outcomes": [
+        "Casey Hoole",
+        "Jie Cui"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "Will FURIA Win the PGL Major Singapore 2026?",
+      "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000",
+      "volume_24h": 119914.913129,
+      "volume_total": 724697.751422,
+      "liquidity": 152275.0851,
+      "yes_price": 0.17,
+      "leader": {
+        "name": "No",
+        "price": 0.83
+      },
+      "end_date": "2026-12-15T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Will Michelle Obama win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 112756.591112,
+      "volume_total": 27099695.75304099,
+      "liquidity": 540354.75915,
+      "yes_price": 0.0075,
+      "leader": {
+        "name": "No",
+        "price": 0.9925
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

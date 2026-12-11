@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T06:15:50.510Z",
-  "lede": "GTA 6 is the new crossing today: Any Austin's \"What's ACTUALLY Illegal in GTA 6?\" sits third on YouTube with 1,279,595 views, while Brazil searched \"gta vi steam\" after an Estadão piece read Steam activity as a hint of a PC announcement at The Game Awards 2026. Avengers: Doomsday, on the feeds for a seventh day, holds tenth on Wikipedia with 105,352 views as Polymarket prices it at 33.75% to be the year's top grossing film. Wikipedia's most-read page for a second day is Primitive accumulation, with 329,428 views and no explanation anywhere in the other feeds.",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:15:35.397Z",
+  "lede": "The Game Awards owned the night. The official ASL feed of the show drew 4919833 YouTube views, IGN's Injustice 3 reveal trailer reached 416539, and the show's own Twitch stream held 35344 viewers. Off that wave, Wikipedia's most-read page, new today, was Eamonn Holmes at 490657 views.",
   "throughlines": [
     {
-      "title": "What's ACTUALLY Illegal in GTA 6?",
-      "gist": "New today: Any Austin's GTA 6 video drew 1,279,595 views on YouTube while Brazil searched \"gta vi steam\" on an Estadão report that reads Steam activity as a sign of a PC announcement at The Game Awards 2026.",
+      "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
+      "gist": "New today: the Injustice 3 reveal crossed three feeds at once, with 416539 views on IGN's YouTube upload, a Google Trends spot in Great Britain, and The Game Awards 2026 entering Wikipedia's top 25.",
       "sources": [
         "google-trends",
+        "wikipedia",
         "youtube"
       ],
-      "url": "https://www.estadao.com.br/tecmundo/voxel/quando-gta-6-sera-lancado-no-pc-movimentacao-na-steam-sugere-anuncio-no-the-game-awards-2026/",
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
       "kind": "cluster",
-      "topic_id": "what-s-actually-illegal-in-gta-6",
+      "topic_id": "injustice-3-official-reveal-trailer-the-game-awards-2026",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#what-s-actually-illegal-in-gta-6"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#injustice-3-official-reveal-trailer-the-game-awards-2026"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "gist": "New today: Nous Research's hermes-agent picked up 384 GitHub stars in a day, and Stack Overflow already has a question about getting it to look like the tutorial.",
+      "sources": [
+        "github",
+        "stackoverflow"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "kind": "cluster",
+      "topic_id": "nousresearch-hermes-agent",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-11",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#nousresearch-hermes-agent"
     },
     {
       "title": "Avengers: Doomsday",
-      "gist": "Day 7 on the feeds: Marvel's trailer lists a December 18 release, Wikipedia logged 105,352 views, and Polymarket gives it a 33.75% chance of being 2026's top grossing movie.",
+      "gist": "Holding, day 8 on the feeds: Avengers: Doomsday stays Wikipedia's 10th most-read page with 112083 views, while Polymarket prices it at 37% to be 2026's top-grossing film.",
       "sources": [
         "polymarket",
-        "wikipedia",
-        "youtube"
+        "wikipedia"
       ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
       "topic_id": "avengers-doomsday",
-      "phase": "climbing",
-      "days_seen": 7,
+      "phase": "holding",
+      "days_seen": 8,
       "first_seen": "2026-11-24",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
-    },
-    {
-      "title": "CohereLabs/cohere-transcribe-2.0",
-      "gist": "Day 3 for Cohere's speech-recognition model, with 705 likes and 10,709 downloads on Hugging Face; its Product Hunt match is Wellows 2.0, an unrelated launch, so this crossing is weak.",
-      "sources": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "kind": "cluster",
-      "topic_id": "coherelabs-cohere-transcribe-2-0",
-      "phase": "holding",
-      "days_seen": 3,
-      "first_seen": "2026-12-08",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#coherelabs-cohere-transcribe-2-0"
     }
   ],
-  "strength": 81,
+  "strength": 69,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

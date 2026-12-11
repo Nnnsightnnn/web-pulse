@@ -1,0 +1,35 @@
+{
+  "id": "don-mclean",
+  "name": "Don McLean",
+  "aliases": [
+    "Don McLean"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Don McLean",
+          "url": "https://en.wikipedia.org/wiki/Don_McLean",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

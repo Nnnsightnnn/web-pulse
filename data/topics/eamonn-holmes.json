@@ -1,0 +1,35 @@
+{
+  "id": "eamonn-holmes",
+  "name": "Eamonn Holmes",
+  "aliases": [
+    "Eamonn Holmes"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Eamonn Holmes",
+          "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}
