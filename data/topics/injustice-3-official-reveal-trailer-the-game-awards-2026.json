@@ -54,7 +54,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Injustice 3 is a new DC Comics fighting game from NetherRealm Studios, the developer of Injustice and Injustice 2. A reveal trailer was shown at The Game Awards on December 10, 2026.",
+    "why_now": "The game was shown during The Game Awards 2026, one day after key art and screenshots leaked online. Wikipedia's page on the show lists it among the new games announced, with Ed Boon presenting the trailer.",
+    "background": [
+      "Key art and three screenshots were posted on X by a user called Intercellular on December 9 and removed after a copyright request. Video Games Chronicle called the images unverified, and said the takedown lends some credibility but does not prove they are authentic.",
+      "Insider Gaming reported a leaked story synopsis describing the game as the cinematic climax of the franchise, with Superman seeking total control after losing Lois Lane and Metropolis, and Batman leading a resistance. That synopsis comes from a leak, not an official statement.",
+      "No release date or platforms were stated on the pages read. Outlets speculated about a 2027 window, which is an inference from NetherRealm's usual release cadence."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+        "title": "The Game Awards 2026 (Wikipedia)",
+        "fetched_at": "2026-12-11T07:40:30Z"
+      },
+      {
+        "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+        "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards (Video Games Chronicle)",
+        "fetched_at": "2026-12-11T07:40:30Z"
+      },
+      {
+        "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+        "title": "Injustice 3 story synopsis reveals first game details (Insider Gaming)",
+        "fetched_at": "2026-12-11T07:40:30Z"
+      }
+    ],
+    "researched_at": "2026-12-11T07:40:30.987Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

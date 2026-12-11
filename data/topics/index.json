@@ -19,10 +19,10 @@
       ],
       "signal": 1.074,
       "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Injustice 3 is a new DC Comics fighting game from NetherRealm Studios, the developer of Injustice and Injustice 2. A reveal trailer was shown at The Game Awards on December 10, 2026.",
+      "why_now": "The game was shown during The Game Awards 2026, one day after key art and screenshots leaked online. Wikipedia's page on the show lists it among the new games announced, with Ed Boon presenting the trailer.",
+      "researched_at": "2026-12-11T07:40:30.987Z",
+      "needs_research": false
     },
     {
       "id": "eamonn-holmes",
@@ -42,27 +42,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "lakers",
-      "name": "lakers",
-      "aliases": [
-        "lakers"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937115",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "is-your-son-an-open-source-ai-hacker",
@@ -82,7 +62,27 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
+    },
+    {
+      "id": "lakers",
+      "name": "lakers",
+      "aliases": [
+        "lakers"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937115",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
     },
     {
       "id": "gadi-eisenkot",
@@ -99,26 +99,6 @@
       ],
       "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "yaxel-lendeborg",
-      "name": "yaxel lendeborg",
-      "aliases": [
-        "yaxel lendeborg"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://sports.yahoo.com/nba/articles/kind-help-yaxel-lendeborg-acknowledges-184509181.html",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -145,20 +125,20 @@
       "needs_research": false
     },
     {
-      "id": "don-mclean",
-      "name": "Don McLean",
+      "id": "yaxel-lendeborg",
+      "name": "yaxel lendeborg",
       "aliases": [
-        "Don McLean"
+        "yaxel lendeborg"
       ],
       "phase": "new",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "google-trends"
       ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Don_McLean",
+      "signal": 0.4,
+      "url": "https://sports.yahoo.com/nba/articles/kind-help-yaxel-lendeborg-acknowledges-184509181.html",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -179,6 +159,26 @@
       ],
       "signal": 0.267,
       "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "don-mclean",
+      "name": "Don McLean",
+      "aliases": [
+        "Don McLean"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Don_McLean",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2869,10 +2869,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "injustice-3-official-reveal-trailer-the-game-awards-2026",
-    "eamonn-holmes",
-    "lakers",
-    "is-your-son-an-open-source-ai-hacker"
-  ]
+  "research_queue": []
 }
