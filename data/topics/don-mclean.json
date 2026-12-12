@@ -45,7 +45,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Don McLean was an American singer-songwriter best known for the 1971 song American Pie and for Vincent, a tribute to Vincent van Gogh.",
+    "why_now": "According to Wikipedia, which cites New York Times and Guardian obituaries, he died on December 10, 2026, aged 81, at a hospital in Rancho Mirage, California.",
+    "background": [
+      "Born on October 2, 1945, McLean was known as the American Troubadour. American Pie is an eight-and-a-half-minute folk rock song, and he also had a hit with his cover of Roy Orbison's Crying.",
+      "The reported cause of death was cardiac arrest due to heart disease. This account rests on the Wikipedia article and its cited obituaries, which were not opened directly."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "title": "Don McLean (Wikipedia)",
+        "fetched_at": "2026-12-12T07:35:15Z"
+      }
+    ],
+    "researched_at": "2026-12-12T07:35:15.193Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

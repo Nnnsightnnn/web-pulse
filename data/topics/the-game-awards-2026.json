@@ -52,7 +52,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The Game Awards is an annual video game awards show. The 2026 edition was held on December 10 at the Peacock Theater in Los Angeles and hosted by Geoff Keighley.",
+    "why_now": "The ceremony took place on December 10, and Grand Theft Auto VI won Game of the Year and 8 of its 9 nominations. About 24 new games were also revealed during the show.",
+    "background": [
+      "Nominees were announced on November 17. Grand Theft Auto VI led with 9 nominations, followed by Resident Evil Requiem with 7 and Control Resonant with 6. Capcom was the most-nominated publisher with 13 nominations but won none.",
+      "Juries from 160 media outlets made up 90 percent of the vote and public voting made up 10 percent. The show streamed on platforms including YouTube, Twitch, TikTok and Steam, and for the first time on Roblox."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+        "title": "The Game Awards 2026 (Wikipedia)",
+        "fetched_at": "2026-12-12T07:35:15Z"
+      }
+    ],
+    "researched_at": "2026-12-12T07:35:15.062Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

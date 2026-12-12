@@ -18,30 +18,10 @@
       ],
       "signal": 2.814,
       "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "temperature",
-      "name": "temperature",
-      "aliases": [
-        "temperature"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "The Game Awards is an annual video game awards show. The 2026 edition was held on December 10 at the Peacock Theater in Los Angeles and hosted by Geoff Keighley.",
+      "why_now": "The ceremony took place on December 10, and Grand Theft Auto VI won Game of the Year and 8 of its 9 nominations. About 24 new games were also revealed during the show.",
+      "researched_at": "2026-12-12T07:35:15.062Z",
+      "needs_research": false
     },
     {
       "id": "gpt-6-3-astra",
@@ -58,46 +38,26 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50857431",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "GPT-6.3 Astra is OpenAI's newest flagship model, rolling out in ChatGPT and Codex and available in the API as gpt-6.3-astra.",
+      "why_now": "OpenAI announced it this week, and the Hacker News thread about it had 1,355 points and 748 comments when captured, with mixed reactions.",
+      "researched_at": "2026-12-12T07:35:15.133Z",
+      "needs_research": false
     },
     {
-      "id": "don-mclean",
-      "name": "Don McLean",
+      "id": "temperature",
+      "name": "temperature",
       "aliases": [
-        "Don McLean"
+        "temperature"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-12-11",
+      "phase": "new",
+      "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Don_McLean",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "wetter",
-      "name": "wetter",
-      "aliases": [
-        "wetter"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-12",
-      "days_seen": 2,
+      "days_seen": 1,
       "sources_seen": [
         "google-trends"
       ],
-      "signal": 0.4,
-      "url": "https://www.wetteronline.de/wetterticker/wetter-deutschland-unbestaendiges-wochenende-mit-schnee--0caf1b17-0b30-460e-aab0-87b90da9fd4d",
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -118,6 +78,46 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50860580",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "don-mclean",
+      "name": "Don McLean",
+      "aliases": [
+        "Don McLean"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Don_McLean",
+      "summary": "Don McLean was an American singer-songwriter best known for the 1971 song American Pie and for Vincent, a tribute to Vincent van Gogh.",
+      "why_now": "According to Wikipedia, which cites New York Times and Guardian obituaries, he died on December 10, 2026, aged 81, at a hospital in Rancho Mirage, California.",
+      "researched_at": "2026-12-12T07:35:15.193Z",
+      "needs_research": false
+    },
+    {
+      "id": "wetter",
+      "name": "wetter",
+      "aliases": [
+        "wetter"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.wetteronline.de/wetterticker/wetter-deutschland-unbestaendiges-wochenende-mit-schnee--0caf1b17-0b30-460e-aab0-87b90da9fd4d",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2723,10 +2723,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "the-game-awards-2026",
-    "temperature",
-    "gpt-6-3-astra",
-    "don-mclean"
-  ]
+  "research_queue": []
 }

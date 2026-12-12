@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "GPT-6.3 Astra is OpenAI's newest flagship model, rolling out in ChatGPT and Codex and available in the API as gpt-6.3-astra.",
+    "why_now": "OpenAI announced it this week, and the Hacker News thread about it had 1,355 points and 748 comments when captured, with mixed reactions.",
+    "background": [
+      "OpenAI says usage limits are 3x higher than GPT-6.2 Astra for Plus, Pro and Business users and API serving speed is up 25 percent, at unchanged prices of 8 dollars per million input tokens and 40 dollars per million output tokens. A persistent mode in Codex and the Responses API lets it work on one problem for up to 24 hours.",
+      "Commenters praised its writing and planning. The most common complaint was overly aggressive cyber-safety refusals on routine debugging work, and some users questioned the usage-limit and benchmark claims. OpenAI's own page notes some alignment evaluations showed regressions in lower-severity behaviors."
+    ],
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Introducing GPT-6.3 Astra (OpenAI)",
+        "fetched_at": "2026-12-12T07:35:15Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50857431",
+        "title": "GPT-6.3 Astra (Hacker News)",
+        "fetched_at": "2026-12-12T07:35:15Z"
+      }
+    ],
+    "researched_at": "2026-12-12T07:35:15.133Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
