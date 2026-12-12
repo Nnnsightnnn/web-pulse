@@ -5,9 +5,9 @@
     "Eamonn Holmes"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-12",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
           "rank": 1,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Eamonn Holmes",
+          "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+          "rank": 7,
+          "movement": "falling"
         }
       ]
     }

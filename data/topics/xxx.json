@@ -5,8 +5,8 @@
     ".xxx"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-11",
-  "days_seen": 18,
+  "last_seen": "2026-12-12",
+  "days_seen": 19,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -297,6 +297,22 @@
           "url": "https://en.wikipedia.org/wiki/.xxx",
           "rank": 6,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": ".xxx",
+          "url": "https://en.wikipedia.org/wiki/.xxx",
+          "rank": 10,
+          "movement": "falling"
         }
       ]
     }

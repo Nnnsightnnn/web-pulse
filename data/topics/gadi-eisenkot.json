@@ -5,9 +5,9 @@
     "Gadi Eisenkot"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-12",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
           "rank": 2,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "rank": 3,
+          "movement": "holding"
         }
       ]
     }

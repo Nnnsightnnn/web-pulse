@@ -5,9 +5,9 @@
     "Don McLean"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-12",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -27,9 +27,25 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Don McLean",
+          "url": "https://en.wikipedia.org/wiki/Don_McLean",
+          "rank": 2,
+          "movement": "holding"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

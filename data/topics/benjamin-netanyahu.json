@@ -5,9 +5,9 @@
     "Benjamin Netanyahu"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-12",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
           "rank": 5,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Benjamin Netanyahu",
+          "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+          "rank": 5,
+          "movement": "holding"
         }
       ]
     }

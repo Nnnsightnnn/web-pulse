@@ -1,0 +1,35 @@
+{
+  "id": "cosmopolitan-v5-0",
+  "name": "Cosmopolitan v5.0",
+  "aliases": [
+    "Cosmopolitan v5.0"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Cosmopolitan v5.0",
+          "url": "https://news.ycombinator.com/item?id=50860580",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

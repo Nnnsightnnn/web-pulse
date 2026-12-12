@@ -1,14 +1,358 @@
 {
-  "generated_at": "2026-12-11T06:15:35.397Z",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-12T06:15:41.292Z",
+  "date": "2026-12-12",
   "topics": [
+    {
+      "id": "the-game-awards-2026",
+      "name": "The Game Awards 2026",
+      "aliases": [
+        "The Game Awards 2026"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 2.814,
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "temperature",
+      "name": "temperature",
+      "aliases": [
+        "temperature"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "aliases": [
+        "GPT-6.3 Astra"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50857431",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "don-mclean",
+      "name": "Don McLean",
+      "aliases": [
+        "Don McLean"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Don_McLean",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "wetter",
+      "name": "wetter",
+      "aliases": [
+        "wetter"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.wetteronline.de/wetterticker/wetter-deutschland-unbestaendiges-wochenende-mit-schnee--0caf1b17-0b30-460e-aab0-87b90da9fd4d",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cosmopolitan-v5-0",
+      "name": "Cosmopolitan v5.0",
+      "aliases": [
+        "Cosmopolitan v5.0"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50860580",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "gadi-eisenkot",
+      "name": "Gadi Eisenkot",
+      "aliases": [
+        "Gadi Eisenkot"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "portable-markdown-a-pdf-alternative",
+      "name": "Portable Markdown – A PDF Alternative",
+      "aliases": [
+        "Portable Markdown – A PDF Alternative"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50859578",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tulsa-king-season-4",
+      "name": "tulsa king season 4",
+      "aliases": [
+        "tulsa king season 4"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.imdb.com/news/ni66150232/?ref_=int_nwr_1",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "name": "Benjamin Netanyahu",
+      "aliases": [
+        "Benjamin Netanyahu"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "timothee chalamet",
+      "aliases": [
+        "timothee chalamet"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "punch-monkey",
+      "name": "Punch (monkey)",
+      "aliases": [
+        "Punch (monkey)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-12",
+      "days_seen": 9,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.121,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "eamonn-holmes",
+      "name": "Eamonn Holmes",
+      "aliases": [
+        "Eamonn Holmes"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "manni-l-perez",
+      "name": "Manni L. Perez",
+      "aliases": [
+        "Manni L. Perez"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-12",
+      "days_seen": 19,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "injustice-3-official-reveal-trailer-the-game-awards-2026",
       "name": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
       "aliases": [
         "Injustice 3 - Official Reveal Trailer | The Game Awards 2026"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -25,32 +369,12 @@
       "needs_research": false
     },
     {
-      "id": "eamonn-holmes",
-      "name": "Eamonn Holmes",
-      "aliases": [
-        "Eamonn Holmes"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "is-your-son-an-open-source-ai-hacker",
       "name": "Is your son an open source AI hacker?",
       "aliases": [
         "Is your son an open source AI hacker?"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -70,7 +394,7 @@
       "aliases": [
         "lakers"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -85,32 +409,12 @@
       "needs_research": false
     },
     {
-      "id": "gadi-eisenkot",
-      "name": "Gadi Eisenkot",
-      "aliases": [
-        "Gadi Eisenkot"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "gitlab-pushes-a-prompt-injection-to-every-instance",
       "name": "GitLab pushes a prompt injection to every instance",
       "aliases": [
         "GitLab pushes a prompt injection to every instance"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -130,7 +434,7 @@
       "aliases": [
         "yaxel lendeborg"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -150,7 +454,7 @@
       "aliases": [
         "ace attorney"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -165,32 +469,12 @@
       "needs_research": false
     },
     {
-      "id": "don-mclean",
-      "name": "Don McLean",
-      "aliases": [
-        "Don McLean"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Don_McLean",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "pretraining-data-can-play-a-large-role-in-misalignment",
       "name": "Pretraining data can play a large role in misalignment",
       "aliases": [
         "Pretraining data can play a large role in misalignment"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -210,7 +494,7 @@
       "aliases": [
         "NousResearch/hermes-agent"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -226,35 +510,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
-      "days_seen": 8,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.216,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "killing-of-jacky-jie-cai-liang",
       "name": "Killing of Jacky Jie Cai Liang",
       "aliases": [
         "Killing of Jacky Jie Cai Liang"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-11",
       "days_seen": 4,
@@ -274,7 +535,7 @@
       "aliases": [
         "virat kohli"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -289,52 +550,12 @@
       "needs_research": false
     },
     {
-      "id": "benjamin-netanyahu",
-      "name": "Benjamin Netanyahu",
-      "aliases": [
-        "Benjamin Netanyahu"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-11",
-      "days_seen": 18,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "jake-dickert",
       "name": "Jake Dickert",
       "aliases": [
         "Jake Dickert"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "days_seen": 1,
@@ -343,26 +564,6 @@
       ],
       "signal": 0.1,
       "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -904,7 +1105,7 @@
       "aliases": [
         "After the Lead Detonation in Iowa"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -924,7 +1125,7 @@
       "aliases": [
         "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -944,7 +1145,7 @@
       "aliases": [
         "como 1907"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -964,7 +1165,7 @@
       "aliases": [
         "newjeans"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -984,7 +1185,7 @@
       "aliases": [
         "bekir bozdağ"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1004,7 +1205,7 @@
       "aliases": [
         "erling haaland"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1024,7 +1225,7 @@
       "aliases": [
         "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1044,7 +1245,7 @@
       "aliases": [
         "gsw"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1064,7 +1265,7 @@
       "aliases": [
         "Thank You HN: Six Years of Mathematics"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1084,7 +1285,7 @@
       "aliases": [
         "Vega"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1104,7 +1305,7 @@
       "aliases": [
         "wi-w vs pakw"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1124,7 +1325,7 @@
       "aliases": [
         "bea fiedler armes deutschland"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1144,7 +1345,7 @@
       "aliases": [
         "jimmy kimmel"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1164,7 +1365,7 @@
       "aliases": [
         "world chess championship gukesh sindarov"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1185,7 +1386,7 @@
       "aliases": [
         "champions league table"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1205,7 +1406,7 @@
       "aliases": [
         "taiwan index"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-08",
       "days_seen": 2,
@@ -1225,7 +1426,7 @@
       "aliases": [
         "Nidal Hasan"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-08",
       "days_seen": 3,
@@ -1245,7 +1446,7 @@
       "aliases": [
         "Red Dead Redemption 2"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1266,7 +1467,7 @@
       "aliases": [
         "Tommy DeVito (American football)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -1286,7 +1487,7 @@
       "aliases": [
         "Kevin Godley"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "days_seen": 1,
@@ -2520,354 +2721,12 @@
       "why_now": "The film is still drawing attention because of its large box office run, with a reported worldwide gross of about 1,655 crore rupees, and because its sequel has reportedly been pushed back a year.",
       "researched_at": "2026-11-24T14:39:52.304Z",
       "needs_research": false
-    },
-    {
-      "id": "counter-strike-2",
-      "name": "Counter-Strike 2",
-      "aliases": [
-        "Counter-Strike 2"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "days_seen": 4,
-      "sources_seen": [
-        "polymarket",
-        "steam"
-      ],
-      "signal": 1.133,
-      "url": "https://store.steampowered.com/app/730",
-      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
-      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
-      "researched_at": "2026-11-29T07:40:19.204Z",
-      "needs_research": false
-    },
-    {
-      "id": "immigration-news",
-      "name": "immigration news",
-      "aliases": [
-        "immigration news"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/news/articles/ck792ly4p1ngo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
-      "name": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "aliases": [
-        "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50707834",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "mike-love",
-      "name": "mike love",
-      "aliases": [
-        "mike love",
-        "Mike Love"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "days_seen": 3,
-      "sources_seen": [
-        "bluesky",
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Mike_Love",
-      "summary": "Mike Love, co-founder and longtime lead singer of the Beach Boys, died on November 28, 2026, at his home in Malibu, California, at age 85.",
-      "why_now": "News of his death spread on November 28 and 29, after months of reported health problems and cancelled Beach Boys concerts.",
-      "researched_at": "2026-11-30T07:41:27.536Z",
-      "needs_research": false
-    },
-    {
-      "id": "best-buy-will-officially-sell-physical-media-in-stores-again",
-      "name": "Best Buy will officially sell physical media in stores again",
-      "aliases": [
-        "Best Buy will officially sell physical media in stores again"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50707866",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "nme",
-      "name": "nme",
-      "aliases": [
-        "nme"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.bbc.com/news/articles/cjn50165p149o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "survivor-series-wargames-2026",
-      "name": "Survivor Series: WarGames (2026)",
-      "aliases": [
-        "Survivor Series: WarGames (2026)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "days_seen": 3,
-      "sources_seen": [
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_(2026)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "2026-spanish-general-election",
-      "name": "2026 Spanish general election",
-      "aliases": [
-        "2026 Spanish general election"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
-      "days_seen": 2,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
-      "summary": "Spain held a general election on November 29, 2026, in which the conservative People's Party finished first and, with the far-right Vox, appears to hold a majority in the 350-seat Congress.",
-      "why_now": "Results were still being finalized on November 29 and 30, and the outcome ends Pedro Sánchez's time as prime minister if a PP-led government forms.",
-      "researched_at": "2026-11-30T07:41:27.703Z",
-      "needs_research": false
-    },
-    {
-      "id": "amber-weather-warnings",
-      "name": "amber weather warnings",
-      "aliases": [
-        "amber weather warnings"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cloudflare-clairic-system-one-extraction-models-are-now-open",
-      "name": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "aliases": [
-        "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50710269",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "poundland",
-      "name": "poundland",
-      "aliases": [
-        "poundland"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles",
-      "name": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "aliases": [
-        "Advent of Puzzles – An advent calendar with 25 logic puzzles"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "hackernews"
-      ],
-      "signal": 0.192,
-      "url": "https://news.ycombinator.com/item?id=50708657",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "india-gold-price-drop",
-      "name": "india gold price drop",
-      "aliases": [
-        "india gold price drop"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-beach-boys",
-      "name": "The Beach Boys",
-      "aliases": [
-        "The Beach Boys"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "archaic-smile",
-      "name": "Archaic smile",
-      "aliases": [
-        "Archaic smile"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "elizabeth-holmes",
-      "name": "Elizabeth Holmes",
-      "aliases": [
-        "Elizabeth Holmes"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "al-jardine",
-      "name": "Al Jardine",
-      "aliases": [
-        "Al Jardine"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Al_Jardine",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "the-game-awards-2026",
+    "temperature",
+    "gpt-6-3-astra",
+    "don-mclean"
+  ]
 }

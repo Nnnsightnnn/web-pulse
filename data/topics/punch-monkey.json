@@ -1,0 +1,35 @@
+{
+  "id": "punch-monkey",
+  "name": "Punch (monkey)",
+  "aliases": [
+    "Punch (monkey)"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Punch (monkey)",
+          "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

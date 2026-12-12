@@ -1,0 +1,35 @@
+{
+  "id": "temperature",
+  "name": "temperature",
+  "aliases": [
+    "temperature"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "temperature",
+          "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

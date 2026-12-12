@@ -5,9 +5,9 @@
     "wetter"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-20",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-12",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -24,6 +24,22 @@
           "title": "wetter",
           "url": "https://www.zeit.de/wissenschaft/umwelt/2026-11/polarluft-wetterumschwung-temperaturen-glaette-gxe",
           "rank": 3,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "wetter",
+          "url": "https://www.wetteronline.de/wetterticker/wetter-deutschland-unbestaendiges-wochenende-mit-schnee--0caf1b17-0b30-460e-aab0-87b90da9fd4d",
+          "rank": 2,
           "movement": "new"
         }
       ]
