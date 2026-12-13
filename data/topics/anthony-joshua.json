@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Anthony Joshua is a British heavyweight boxer who beat Tyson Fury by majority decision in Cardiff, in a fight that ended in the early hours of 12 December 2026.",
+    "why_now": "He won the all-British heavyweight fight against Tyson Fury on Netflix this weekend, which made him a three-time heavyweight world champion according to the pre-fight coverage.",
+    "background": [
+      "The fight took place at Principality Stadium in Cardiff and was streamed worldwide on Netflix. The vacant WBA (Super) heavyweight title was at stake, along with a commemorative Ring Magazine Battle of Britain belt.",
+      "Wikipedia lists the scorecards as 116-112, 116-112 and 114-114 after 12 rounds. The Sky Sports preview, published before the bout, called it a decade-long grudge and said the winner would become a three-time heavyweight champion. The preview carries no result, so the outcome here rests on the Wikipedia page alone."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Anthony_Joshua",
+        "title": "Tyson Fury vs. Anthony Joshua - Wikipedia",
+        "fetched_at": "2026-12-13T07:35:29Z"
+      },
+      {
+        "url": "https://www.skysports.com/news/13622568/anthony-joshua-and-tyson-fury-fight-to-settle-a-decade-long-grudge-and-win-three-time-heavyweight-championship-glory",
+        "title": "Sky Sports fight preview",
+        "fetched_at": "2026-12-13T07:35:29Z"
+      }
+    ],
+    "researched_at": "2026-12-13T07:35:29.887Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

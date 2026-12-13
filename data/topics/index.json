@@ -17,10 +17,10 @@
       ],
       "signal": 0.8,
       "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Anthony Joshua is a British heavyweight boxer who beat Tyson Fury by majority decision in Cardiff, in a fight that ended in the early hours of 12 December 2026.",
+      "why_now": "He won the all-British heavyweight fight against Tyson Fury on Netflix this weekend, which made him a three-time heavyweight world champion according to the pre-fight coverage.",
+      "researched_at": "2026-12-13T07:35:29.887Z",
+      "needs_research": false
     },
     {
       "id": "i-found-re-used-images-in-alzheimer-s-papers",
@@ -37,30 +37,10 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50870018",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "tyson-fury",
-      "name": "Tyson Fury",
-      "aliases": [
-        "Tyson Fury"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Casey Handmer, using an AI-assisted screen of figures from top Alzheimer's research groups, reports finding re-used images in papers from several groups. He makes no claim about intent.",
+      "why_now": "His blog post, dated 10 December 2026, reached the top of Hacker News, where commenters are debating what image problems mean for amyloid research.",
+      "researched_at": "2026-12-13T07:35:29.959Z",
+      "needs_research": false
     },
     {
       "id": "cleveland-cavaliers-x-golden-state-warriors",
@@ -97,29 +77,29 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50870672",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "An independent report says Lean checks accept formal solutions in OpenAI's openai/math repository to challenge statements covering the Riemann Hypothesis and its generalized and extended versions. Whether the statements match the papers is a separate question.",
+      "why_now": "The verification report was generated on 12 December 2026 and reached Hacker News the next day, amid a month of competing AI and human claims about the Riemann Hypothesis.",
+      "researched_at": "2026-12-13T07:35:29.997Z",
+      "needs_research": false
     },
     {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
+      "id": "tyson-fury",
+      "name": "Tyson Fury",
       "aliases": [
-        "Killing of JonBenét Ramsey"
+        "Tyson Fury"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-12-11",
+      "phase": "new",
+      "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "days_seen": 3,
+      "days_seen": 1,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+      "summary": "Tyson Fury is a British heavyweight boxer who lost a majority decision to Anthony Joshua in Cardiff, in a fight that ended in the early hours of 12 December 2026.",
+      "why_now": "He was on the losing side of the long-awaited all-British heavyweight fight against Anthony Joshua, shown on Netflix this weekend.",
+      "researched_at": "2026-12-13T07:35:29.928Z",
       "needs_research": false
     },
     {
@@ -137,6 +117,26 @@
       ],
       "signal": 0.267,
       "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-nuggets",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -184,26 +184,6 @@
       "needs_research": false
     },
     {
-      "id": "martin-bakole",
-      "name": "Martin Bakole",
-      "aliases": [
-        "Martin Bakole"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "bears-game-tomorrow",
       "name": "bears game tomorrow",
       "aliases": [
@@ -218,6 +198,26 @@
       ],
       "signal": 0.2,
       "url": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "martin-bakole",
+      "name": "Martin Bakole",
+      "aliases": [
+        "Martin Bakole"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2697,10 +2697,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "anthony-joshua",
-    "i-found-re-used-images-in-alzheimer-s-papers",
-    "tyson-fury",
-    "openai-s-proof-of-the-extended-riemann-hypothesis-passes-lea"
-  ]
+  "research_queue": []
 }

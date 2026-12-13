@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Casey Handmer, using an AI-assisted screen of figures from top Alzheimer's research groups, reports finding re-used images in papers from several groups. He makes no claim about intent.",
+    "why_now": "His blog post, dated 10 December 2026, reached the top of Hacker News, where commenters are debating what image problems mean for amyloid research.",
+    "background": [
+      "Handmer pulled about 28,000 papers from PubMed Central, of which about 14,700 had open-access figure files, roughly 86,000 images. Software matched image regions across each group's papers, and about 1,600 candidate pairs were checked by eye. He says the run cost under $100 in tokens. The post gives 17 of the top 200 groups with obvious recycling in its introduction and nine in a later section, and does not reconcile the two figures.",
+      "He says he claims neither intent nor that any paper's conclusions are wrong, and that innocent causes such as assembly errors or shared controls are possible. As of 8 December, one researcher said he would ask journals to retract two papers and correct two more, another confirmed a shared control group, another called a match an unintentional assembly error, and one disputed a match. Others had not replied.",
+      "On Hacker News, commenters disagree over whether such problems undermine the amyloid hypothesis, with some saying it rests on a large independent body of evidence."
+    ],
+    "sources": [
+      {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "I found re-used images in Alzheimer's papers",
+        "fetched_at": "2026-12-13T07:35:29Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50870018",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-13T07:35:29Z"
+      }
+    ],
+    "researched_at": "2026-12-13T07:35:29.959Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
