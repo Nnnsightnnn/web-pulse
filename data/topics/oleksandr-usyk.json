@@ -1,0 +1,35 @@
+{
+  "id": "oleksandr-usyk",
+  "name": "Oleksandr Usyk",
+  "aliases": [
+    "Oleksandr Usyk"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Oleksandr Usyk",
+          "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
+          "rank": 7,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

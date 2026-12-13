@@ -1,48 +1,47 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T06:15:41.292Z",
-  "lede": "The Game Awards 2026 owns the morning after: its Wikipedia page climbed from 23rd to 1st with 403,393 views, and the show's official ASL feed sits at 5,416,372 YouTube views, with the Injustice 3 reveal trailer at 2,849,008. Don McLean holds second on Wikipedia at 393,476 views. On Hacker News, GPT-6.3 Astra arrived new at number one with 1,309 points and 730 comments.",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:15:48.612Z",
+  "lede": "Heavyweight boxing owns Wikipedia today: Anthony Joshua leads with 440,358 views, Tyson Fury follows with 384,550, and Martin Bakole and Deontay Wilder arrive new in the top five. The one story crossing feeds is Avengers: Doomsday, whose Wikipedia page has been on the chart for nine days and climbed to 11th as a FilmSpot Trailer video entered YouTube's top ten. On Hacker News, a post about re-used images in Alzheimer's papers leads with 451 points.",
   "throughlines": [
     {
-      "title": "The Game Awards 2026",
-      "gist": "New today on Wikipedia and YouTube at once: the ceremony page leads Wikipedia while three show videos, including the Injustice 3 reveal trailer, hold top-ten YouTube spots.",
+      "title": "AVENGERS 5 DOOMSDAY \"MF Doom Arrives\" Trailer (NEW 2026)",
+      "gist": "Avengers: Doomsday has been on Wikipedia's chart for nine days (115,046 views, up to 11th), and a FilmSpot Trailer upload new today sits 8th on YouTube with 280,833 views.",
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
-      "kind": "cluster",
-      "topic_id": "the-game-awards-2026",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-12",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-game-awards-2026"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "gist": "Day 9 on the feeds and cooling on Wikipedia, down to 13th with 116,995 views, even as the Polymarket question on whether it becomes 2026's top grossing movie climbs to 9th.",
-      "sources": [
-        "polymarket",
-        "wikipedia"
-      ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "avengers-doomsday",
-      "phase": "holding",
-      "days_seen": 9,
-      "first_seen": "2026-11-24",
+      "topic_id": "avengers-5-doomsday-mf-doom-arrives-trailer-new-2026",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-13",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-5-doomsday-mf-doom-arrives-trailer-new-2026"
     },
     {
       "title": "mksglu/context-mode",
-      "gist": "A local plugin that keeps tool output out of a coding agent's context window, top of GitHub trending with 468 stars today on its third day there.",
+      "gist": "On GitHub trending for four days and still at number one, adding 1,274 stars today for 38,089 total.",
       "sources": [
         "github"
       ],
       "url": "https://github.com/mksglu/context-mode",
       "kind": "single"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "gist": "New today and leading Hacker News with 451 points and 207 comments, a post reporting re-used images in published Alzheimer's papers.",
+      "sources": [
+        "hackernews"
+      ],
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "kind": "single",
+      "topic_id": "i-found-re-used-images-in-alzheimer-s-papers",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-13",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#i-found-re-used-images-in-alzheimer-s-papers"
     }
   ],
   "strength": 42,

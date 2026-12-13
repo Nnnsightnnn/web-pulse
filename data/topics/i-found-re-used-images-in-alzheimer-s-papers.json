@@ -1,0 +1,35 @@
+{
+  "id": "i-found-re-used-images-in-alzheimer-s-papers",
+  "name": "I found re-used images in Alzheimer's papers",
+  "aliases": [
+    "I found re-used images in Alzheimer's papers"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://news.ycombinator.com/item?id=50870018",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

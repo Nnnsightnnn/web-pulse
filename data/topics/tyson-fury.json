@@ -1,0 +1,35 @@
+{
+  "id": "tyson-fury",
+  "name": "Tyson Fury",
+  "aliases": [
+    "Tyson Fury"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "rank": 2,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}
