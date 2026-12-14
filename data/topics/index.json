@@ -3,26 +3,6 @@
   "date": "2026-12-14",
   "topics": [
     {
-      "id": "lee-majors",
-      "name": "Lee Majors",
-      "aliases": [
-        "Lee Majors"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "bills-nfl-standings",
       "name": "bills nfl standings",
       "aliases": [
@@ -40,7 +20,27 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
+    },
+    {
+      "id": "lee-majors",
+      "name": "Lee Majors",
+      "aliases": [
+        "Lee Majors"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
     },
     {
       "id": "young-viewers-are-losing-interest-in-ai-made-content",
@@ -60,7 +60,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "is-instagram-down",
@@ -81,7 +81,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli",
@@ -100,26 +100,6 @@
       ],
       "signal": 0.463,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -146,20 +126,20 @@
       "needs_research": false
     },
     {
-      "id": "ufc-335",
-      "name": "UFC 335",
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
       "aliases": [
-        "UFC 335"
+        "Killing of JonBenét Ramsey"
       ],
-      "phase": "new",
-      "first_seen": "2026-12-14",
+      "phase": "climbing",
+      "first_seen": "2026-12-11",
       "last_seen": "2026-12-14",
-      "days_seen": 1,
+      "days_seen": 4,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/UFC_335",
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -186,20 +166,20 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
+      "id": "ufc-335",
+      "name": "UFC 335",
       "aliases": [
-        ".xxx"
+        "UFC 335"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
+      "phase": "new",
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "days_seen": 21,
+      "days_seen": 1,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/UFC_335",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -220,6 +200,26 @@
       ],
       "signal": 0.2,
       "url": "https://letsgobahia.com.br/noticia/mundo/whatsapp-e-instagram-apresentam-instabilidade-na-madrugada-desta-segunda-feira-14",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-14",
+      "days_seen": 21,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2659,10 +2659,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "lee-majors",
-    "bills-nfl-standings",
-    "young-viewers-are-losing-interest-in-ai-made-content",
-    "is-instagram-down"
-  ]
+  "research_queue": []
 }
