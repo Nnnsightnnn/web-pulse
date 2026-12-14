@@ -1,0 +1,60 @@
+{
+  "id": "doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli",
+  "name": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+  "aliases": [
+    "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "polymarket",
+    "wikipedia",
+    "youtube"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "sources": [
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.4630952380952381,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 8,
+          "movement": "climbing"
+        },
+        {
+          "source": "youtube",
+          "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+          "url": "https://www.youtube.com/watch?v=hBdk1_PuC5w",
+          "rank": 5,
+          "movement": "new"
+        },
+        {
+          "source": "youtube",
+          "title": "Avengers: Doomsday | New TV Spot \"Odinforce\"",
+          "url": "https://www.youtube.com/watch?v=Xr1DXNN1YHY",
+          "rank": 14,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+          "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+          "rank": 6,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

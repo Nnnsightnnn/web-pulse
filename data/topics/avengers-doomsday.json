@@ -6,9 +6,9 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-12",
-  "days_seen": 9,
-  "phase": "fading",
+  "last_seen": "2026-12-14",
+  "days_seen": 10,
+  "phase": "climbing",
   "sources_seen": [
     "polymarket",
     "wikipedia",
@@ -235,6 +235,22 @@
           "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
           "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
           "rank": 9,
+          "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 8,
           "movement": "climbing"
         }
       ]

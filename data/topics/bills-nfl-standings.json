@@ -1,0 +1,35 @@
+{
+  "id": "bills-nfl-standings",
+  "name": "bills nfl standings",
+  "aliases": [
+    "bills nfl standings"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "bills nfl standings",
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

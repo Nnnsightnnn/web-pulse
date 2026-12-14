@@ -1,27 +1,28 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T06:15:48.612Z",
-  "lede": "Heavyweight boxing owns Wikipedia today: Anthony Joshua leads with 440,358 views, Tyson Fury follows with 384,550, and Martin Bakole and Deontay Wilder arrive new in the top five. The one story crossing feeds is Avengers: Doomsday, whose Wikipedia page has been on the chart for nine days and climbed to 11th as a FilmSpot Trailer video entered YouTube's top ten. On Hacker News, a post about re-used images in Alzheimer's papers leads with 451 points.",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:15:54.936Z",
+  "lede": "Avengers: Doomsday is the one story crossing feeds today: a new Doom vs Magneto clip pulled 734,380 YouTube views, the film's Wikipedia page climbed to 8th after 10 days on the chart, and Polymarket traders give it 53.4% odds of being 2026's top grossing movie. The single biggest number, though, belongs to Lee Majors, new on Wikipedia with 735,726 views, 2.4 times the runner-up.",
   "throughlines": [
     {
-      "title": "AVENGERS 5 DOOMSDAY \"MF Doom Arrives\" Trailer (NEW 2026)",
-      "gist": "Avengers: Doomsday has been on Wikipedia's chart for nine days (115,046 views, up to 11th), and a FilmSpot Trailer upload new today sits 8th on YouTube with 280,833 views.",
+      "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+      "gist": "New today on YouTube, but riding a film whose Wikipedia page has held the chart for 10 days, with Polymarket pricing it at 53.4% to top 2026's box office.",
       "sources": [
+        "polymarket",
         "wikipedia",
         "youtube"
       ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "avengers-5-doomsday-mf-doom-arrives-trailer-new-2026",
+      "topic_id": "doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-13",
+      "first_seen": "2026-12-14",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-5-doomsday-mf-doom-arrives-trailer-new-2026"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli"
     },
     {
       "title": "mksglu/context-mode",
-      "gist": "On GitHub trending for four days and still at number one, adding 1,274 stars today for 38,089 total.",
+      "gist": "A local plugin that keeps tool output out of coding agents' context windows, holding the top GitHub trending spot for a fifth day with 1,059 new stars.",
       "sources": [
         "github"
       ],
@@ -29,22 +30,22 @@
       "kind": "single"
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "gist": "New today and leading Hacker News with 451 points and 207 comments, a post reporting re-used images in published Alzheimer's papers.",
+      "title": "Young viewers are losing interest in AI-made content",
+      "gist": "New today and leading Hacker News with 316 points and 359 comments, a report that young viewers are cooling on AI-made content.",
       "sources": [
         "hackernews"
       ],
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "kind": "single",
-      "topic_id": "i-found-re-used-images-in-alzheimer-s-papers",
+      "topic_id": "young-viewers-are-losing-interest-in-ai-made-content",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-13",
+      "first_seen": "2026-12-14",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#i-found-re-used-images-in-alzheimer-s-papers"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#young-viewers-are-losing-interest-in-ai-made-content"
     }
   ],
-  "strength": 42,
+  "strength": 57,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

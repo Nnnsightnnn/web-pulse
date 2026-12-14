@@ -1,0 +1,43 @@
+{
+  "id": "is-instagram-down",
+  "name": "is instagram down",
+  "aliases": [
+    "is instagram down",
+    "instagram"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.6666666666666667,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "is instagram down",
+          "url": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "google-trends",
+          "title": "instagram",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}
