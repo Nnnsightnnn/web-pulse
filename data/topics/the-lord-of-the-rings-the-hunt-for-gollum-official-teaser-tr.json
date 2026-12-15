@@ -53,7 +53,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The Hunt for Gollum is an upcoming Lord of the Rings film directed by Andy Serkis, who also plays Gollum, scheduled for a US release on 17 December 2027.",
+    "why_now": "Per Wikipedia, its first trailer was released in December 2026, alongside news that Nitin Sawhney will replace Howard Shore as composer.",
+    "background": [
+      "The film is set between The Hobbit and The Lord of the Rings, during the events of The Fellowship of the Ring, and is told from Gollum's perspective. Gandalf sends Strider to hunt Gollum. Warner Bros. Pictures distributes, with New Line Cinema and WingNut Films among the studios.",
+      "The cast includes Ian McKellen, Elijah Wood, Kate Winslet, Lee Pace, Anya Taylor-Joy and Jamie Dornan as Aragorn. Filming in Wellington ran from July to November 2026 and the film is now in post-production. An earlier, brief teaser in April 2026 showed a music-backed still of Gollum and drew debate over the Aragorn recast."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
+        "title": "The Lord of the Rings: The Hunt for Gollum - Wikipedia",
+        "fetched_at": "2026-12-15T07:35:30Z"
+      },
+      {
+        "url": "https://www.notebookcheck.net/The-Hunt-for-Gollum-teaser-reveals-cast-but-fans-reject-one-major-recast.1276414.0.html",
+        "title": "The Hunt for Gollum teaser reveals cast but fans reject one major recast - Notebookcheck",
+        "fetched_at": "2026-12-15T07:35:30Z"
+      }
+    ],
+    "researched_at": "2026-12-15T07:35:30.415Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

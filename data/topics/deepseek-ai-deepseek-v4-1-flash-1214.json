@@ -39,7 +39,24 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "DeepSeek-V4.1-Flash-1214 is a new open-weights model from DeepSeek, released under the MIT license, with about 763B parameters and a recommended 1M-token context window.",
+    "why_now": "It was posted to Hugging Face and reached the Hacker News front page, with self-reported agentic benchmark gains over the earlier 1017 release.",
+    "background": [
+      "The model page says it builds on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017. DeepSeek says its overall performance is on par with open-source models several times its size, though it still trails leading proprietary models.",
+      "On Terminal-Bench 4.1 it reports 61.1, up from 39.2 for the 1017 version, and the page lists 66.4 for Claude Opus 5.5 and 68.2 for Kimi K3.1 Pro. DeepSeek also says parallel tool calling reduces round trips. These scores are the developer's own and have not been independently checked here."
+    ],
+    "sources": [
+      {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 model card",
+        "fetched_at": "2026-12-15T07:35:30Z"
+      }
+    ],
+    "researched_at": "2026-12-15T07:35:30.340Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

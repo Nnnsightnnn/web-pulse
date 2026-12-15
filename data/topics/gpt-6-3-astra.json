@@ -47,28 +47,57 @@
     }
   ],
   "explainer": {
-    "summary": "GPT-6.3 Astra is OpenAI's newest flagship model, rolling out in ChatGPT and Codex and available in the API as gpt-6.3-astra.",
-    "why_now": "OpenAI announced it this week, and the Hacker News thread about it had 1,355 points and 748 comments when captured, with mixed reactions.",
+    "summary": "GPT-6.3 Astra is OpenAI's new flagship model, rolling out in ChatGPT and Codex for paid plans and available in the API as gpt-6.3-astra.",
+    "why_now": "Early users are sharing 3D, animation and game demos built with it, and a Hacker News post on Simon Willison's write-up reached the top of the front page.",
     "background": [
-      "OpenAI says usage limits are 3x higher than GPT-6.2 Astra for Plus, Pro and Business users and API serving speed is up 25 percent, at unchanged prices of 8 dollars per million input tokens and 40 dollars per million output tokens. A persistent mode in Codex and the Responses API lets it work on one problem for up to 24 hours.",
-      "Commenters praised its writing and planning. The most common complaint was overly aggressive cyber-safety refusals on routine debugging work, and some users questioned the usage-limit and benchmark claims. OpenAI's own page notes some alignment evaluations showed regressions in lower-severity behaviors."
+      "OpenAI says it adds native audio and video understanding and a persistent mode that can work for hours, sometimes over a day, on one request. Plus, Pro and Business users get three times the usage of GPT-6.2 Astra, API pricing is $8 per million input tokens and $40 per million output tokens, and it is rated Critical for cybersecurity under OpenAI's Preparedness Framework.",
+      "Willison found it strong at 2D and 3D animation and modeling but noted flaws, such as a Blender bird model whose face movement did not match its body. Commenters on Hacker News were mixed, praising simulations and generated artifacts while some said the promotion overstated autonomy."
     ],
     "sources": [
       {
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "title": "Introducing GPT-6.3 Astra (OpenAI)",
-        "fetched_at": "2026-12-12T07:35:15Z"
+        "title": "Introducing GPT-6.3 Astra - OpenAI",
+        "fetched_at": "2026-12-15T07:35:30Z"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=50857431",
-        "title": "GPT-6.3 Astra (Hacker News)",
-        "fetched_at": "2026-12-12T07:35:15Z"
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "title": "Astra is a beast - Simon Willison",
+        "fetched_at": "2026-12-15T07:35:30Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50899404",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-15T07:35:30Z"
       }
     ],
-    "researched_at": "2026-12-12T07:35:15.133Z",
-    "phase_at_research": "new",
+    "researched_at": "2026-12-15T07:35:30.378Z",
+    "phase_at_research": "climbing",
     "engine": "ai"
   },
-  "explainer_history": [],
-  "needs_research": true
+  "explainer_history": [
+    {
+      "summary": "GPT-6.3 Astra is OpenAI's newest flagship model, rolling out in ChatGPT and Codex and available in the API as gpt-6.3-astra.",
+      "why_now": "OpenAI announced it this week, and the Hacker News thread about it had 1,355 points and 748 comments when captured, with mixed reactions.",
+      "background": [
+        "OpenAI says usage limits are 3x higher than GPT-6.2 Astra for Plus, Pro and Business users and API serving speed is up 25 percent, at unchanged prices of 8 dollars per million input tokens and 40 dollars per million output tokens. A persistent mode in Codex and the Responses API lets it work on one problem for up to 24 hours.",
+        "Commenters praised its writing and planning. The most common complaint was overly aggressive cyber-safety refusals on routine debugging work, and some users questioned the usage-limit and benchmark claims. OpenAI's own page notes some alignment evaluations showed regressions in lower-severity behaviors."
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "title": "Introducing GPT-6.3 Astra (OpenAI)",
+          "fetched_at": "2026-12-12T07:35:15Z"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "title": "GPT-6.3 Astra (Hacker News)",
+          "fetched_at": "2026-12-12T07:35:15Z"
+        }
+      ],
+      "researched_at": "2026-12-12T07:35:15.133Z",
+      "phase_at_research": "new",
+      "engine": "ai"
+    }
+  ],
+  "needs_research": false
 }

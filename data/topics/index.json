@@ -19,10 +19,10 @@
       ],
       "signal": 1.6,
       "url": "https://news.ycombinator.com/item?id=50889013",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "DeepSeek-V4.1-Flash-1214 is a new open-weights model from DeepSeek, released under the MIT license, with about 763B parameters and a recommended 1M-token context window.",
+      "why_now": "It was posted to Hugging Face and reached the Hacker News front page, with self-reported agentic benchmark gains over the earlier 1017 release.",
+      "researched_at": "2026-12-15T07:35:30.340Z",
+      "needs_research": false
     },
     {
       "id": "the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr",
@@ -41,10 +41,10 @@
       ],
       "signal": 1.016,
       "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "The Hunt for Gollum is an upcoming Lord of the Rings film directed by Andy Serkis, who also plays Gollum, scheduled for a US release on 17 December 2027.",
+      "why_now": "Per Wikipedia, its first trailer was released in December 2026, alongside news that Nitin Sawhney will replace Howard Shore as composer.",
+      "researched_at": "2026-12-15T07:35:30.415Z",
+      "needs_research": false
     },
     {
       "id": "avengers-doomsday",
@@ -65,10 +65,10 @@
       ],
       "signal": 0.95,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
+      "why_now": "The world premiere was held on 14 December 2026 in Los Angeles, days before release, and opening-weekend forecasts are drawing attention.",
+      "researched_at": "2026-12-15T07:35:30.289Z",
+      "needs_research": false
     },
     {
       "id": "gpt-6-3-astra",
@@ -86,29 +86,9 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50899404",
-      "summary": "GPT-6.3 Astra is OpenAI's newest flagship model, rolling out in ChatGPT and Codex and available in the API as gpt-6.3-astra.",
-      "why_now": "OpenAI announced it this week, and the Hacker News thread about it had 1,355 points and 748 comments when captured, with mixed reactions.",
-      "researched_at": "2026-12-12T07:35:15.133Z",
-      "needs_research": true
-    },
-    {
-      "id": "lee-majors",
-      "name": "Lee Majors",
-      "aliases": [
-        "Lee Majors"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "GPT-6.3 Astra is OpenAI's new flagship model, rolling out in ChatGPT and Codex for paid plans and available in the API as gpt-6.3-astra.",
+      "why_now": "Early users are sharing 3D, animation and game demos built with it, and a Hacker News post on Simon Willison's write-up reached the top of the front page.",
+      "researched_at": "2026-12-15T07:35:30.378Z",
       "needs_research": false
     },
     {
@@ -126,6 +106,26 @@
       ],
       "signal": 0.8,
       "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-injury-report-211838642.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "lee-majors",
+      "name": "Lee Majors",
+      "aliases": [
+        "Lee Majors"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2827,10 +2827,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "deepseek-ai-deepseek-v4-1-flash-1214",
-    "the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr",
-    "avengers-doomsday",
-    "gpt-6-3-astra"
-  ]
+  "research_queue": []
 }
