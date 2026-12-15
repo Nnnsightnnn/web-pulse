@@ -1,0 +1,35 @@
+{
+  "id": "g20",
+  "name": "G20",
+  "aliases": [
+    "G20"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "G20",
+          "url": "https://en.wikipedia.org/wiki/G20",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -2,13 +2,15 @@
   "id": "avengers-doomsday-magneto-vs-incursion-trailer-2026-marvel",
   "name": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
   "aliases": [
-    "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel"
+    "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
+    "marvel avengers doomsday"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-15",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
+    "google-trends",
     "polymarket",
     "wikipedia",
     "youtube"
@@ -43,6 +45,22 @@
           "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
           "rank": 16,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "marvel avengers doomsday",
+          "url": "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
+          "rank": 4,
+          "movement": "new"
         }
       ]
     }

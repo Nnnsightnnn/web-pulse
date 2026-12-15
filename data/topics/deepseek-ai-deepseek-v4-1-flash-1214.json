@@ -1,0 +1,45 @@
+{
+  "id": "deepseek-ai-deepseek-v4-1-flash-1214",
+  "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "aliases": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "DeepSeek-v4.1-Flash-1214"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "huggingface"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 1.5999999999999999,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://news.ycombinator.com/item?id=50889013",
+          "rank": 3,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

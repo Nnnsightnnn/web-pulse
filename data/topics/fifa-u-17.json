@@ -1,0 +1,35 @@
+{
+  "id": "fifa-u-17",
+  "name": "fifa u-17ワールドカップ",
+  "aliases": [
+    "fifa u-17ワールドカップ"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "fifa u-17ワールドカップ",
+          "url": "https://news.yahoo.co.jp/articles/bf8ab3ecb44d04d93b5c05aad91df416b0607929",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

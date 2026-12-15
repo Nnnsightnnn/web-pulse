@@ -1,0 +1,35 @@
+{
+  "id": "skydive",
+  "name": "Skydive",
+  "aliases": [
+    "Skydive"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Skydive",
+          "url": "https://news.ycombinator.com/item?id=50895017",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

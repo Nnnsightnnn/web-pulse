@@ -1,51 +1,59 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T06:15:54.936Z",
-  "lede": "Avengers: Doomsday is the one story crossing feeds today: a new Doom vs Magneto clip pulled 734,380 YouTube views, the film's Wikipedia page climbed to 8th after 10 days on the chart, and Polymarket traders give it 53.4% odds of being 2026's top grossing movie. The single biggest number, though, belongs to Lee Majors, new on Wikipedia with 735,726 views, 2.4 times the runner-up.",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:15:32.927Z",
+  "lede": "A new DeepSeek model went straight to the top of Hugging Face's trending list on its first day in the feeds, and its Hacker News thread reached 2,031 points and 873 comments. Middle-earth is new today too: the official teaser for The Hunt for Gollum has 8,829,100 views on YouTube. Avengers: Doomsday is the longer story, climbing from eighth to third on Wikipedia on its 11th day in the feeds.",
   "throughlines": [
     {
-      "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-      "gist": "New today on YouTube, but riding a film whose Wikipedia page has held the chart for 10 days, with Polymarket pricing it at 53.4% to top 2026's box office.",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "gist": "New today: DeepSeek's latest Flash model debuted at number one on Hugging Face with 2,283 likes, moving Qwen4-35B-A3B down to second, a sign that developers are paying attention right away.",
       "sources": [
-        "polymarket",
+        "hackernews",
+        "huggingface"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50889013",
+      "kind": "cluster",
+      "topic_id": "deepseek-ai-deepseek-v4-1-flash-1214",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-15",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#deepseek-ai-deepseek-v4-1-flash-1214"
+    },
+    {
+      "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+      "gist": "New today: the Warner Bros. teaser is number two on YouTube, and the film's Wikipedia article entered the list at number seven with 130,078 views, so interest reaches past the trailer itself.",
+      "sources": [
         "wikipedia",
         "youtube"
       ],
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
+      "kind": "cluster",
+      "topic_id": "the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-15",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "gist": "On the feeds for 11 days and still climbing, with 193,043 Wikipedia views and a fresh search trend in India, while Polymarket puts it at about 39 percent to be the top grossing movie of 2026.",
+      "sources": [
+        "google-trends",
+        "polymarket",
+        "wikipedia"
+      ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-14",
+      "topic_id": "avengers-doomsday",
+      "phase": "climbing",
+      "days_seen": 11,
+      "first_seen": "2026-11-24",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli"
-    },
-    {
-      "title": "mksglu/context-mode",
-      "gist": "A local plugin that keeps tool output out of coding agents' context windows, holding the top GitHub trending spot for a fifth day with 1,059 new stars.",
-      "sources": [
-        "github"
-      ],
-      "url": "https://github.com/mksglu/context-mode",
-      "kind": "single"
-    },
-    {
-      "title": "Young viewers are losing interest in AI-made content",
-      "gist": "New today and leading Hacker News with 316 points and 359 comments, a report that young viewers are cooling on AI-made content.",
-      "sources": [
-        "hackernews"
-      ],
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "kind": "single",
-      "topic_id": "young-viewers-are-losing-interest-in-ai-made-content",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-14",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#young-viewers-are-losing-interest-in-ai-made-content"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
     }
   ],
-  "strength": 57,
+  "strength": 93,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

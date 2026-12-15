@@ -2,12 +2,13 @@
   "id": "gpt-6-3-astra",
   "name": "GPT-6.3 Astra",
   "aliases": [
-    "GPT-6.3 Astra"
+    "GPT-6.3 Astra",
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
-  "days_seen": 1,
-  "phase": "fading",
+  "last_seen": "2026-12-15",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "hackernews"
   ],
@@ -23,6 +24,22 @@
           "source": "hackernews",
           "title": "GPT-6.3 Astra",
           "url": "https://news.ycombinator.com/item?id=50857431",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://news.ycombinator.com/item?id=50899404",
           "rank": 1,
           "movement": "new"
         }
@@ -53,5 +70,5 @@
     "engine": "ai"
   },
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }
