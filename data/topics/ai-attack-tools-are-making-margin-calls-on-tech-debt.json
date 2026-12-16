@@ -38,7 +38,25 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A Krebs on Security article argues that cheap AI attack tools let small groups exploit long-neglected weaknesses, such as unpatched systems and leaked keys, at a scale once needing large teams.",
+    "why_now": "Brian Krebs published the piece this week, and it drew attention on Hacker News and Mastodon.",
+    "background": [
+      "The article says an AI penetration-testing tool called ARTEX was released on GitHub in July 2026 and pulled by its developer in October after reports of malicious use, but copycats had already spread. It reports an FBI warning about a rise in ARTEX-driven attacks aimed at peripheral systems such as partner portals and legacy services.",
+      "One example cited: after Microsoft patched CVE-2026-142748, an actor using ARTEX reportedly planted web shells on 81 U.S. government servers within about 13 hours, according to Infrawatch. Hunt Intelligence told Krebs that 5 to 10 percent of ARTEX targets are breached.",
+      "Recommended steps include reducing internet-facing systems, detecting suspicious behavior rather than only known indicators, and removing single points of failure. The article also notes a December 11 White House directive telling agencies to remove unnecessary internet exposure. The claims are as reported by the article and its named sources."
+    ],
+    "sources": [
+      {
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "title": "AI Attack Tools are Making Margin Calls on Tech Debt (Krebs on Security)",
+        "fetched_at": "2026-12-16T07:35:18Z"
+      }
+    ],
+    "researched_at": "2026-12-16T07:35:18.716Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

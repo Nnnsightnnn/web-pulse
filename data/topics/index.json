@@ -66,7 +66,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "rtings-discovers-tv-firmware-mentioning-their-name-used-to-c",
@@ -86,7 +86,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "openpilot-1-0",
@@ -104,10 +104,10 @@
       ],
       "signal": 0.691,
       "url": "https://news.ycombinator.com/item?id=50909348",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
+      "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
+      "researched_at": "2026-12-16T07:35:18.650Z",
+      "needs_research": false
     },
     {
       "id": "trail-blazers-x-nuggets",
@@ -146,29 +146,9 @@
       ],
       "signal": 0.5,
       "url": "https://news.ycombinator.com/item?id=50914441",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "summary": "A Krebs on Security article argues that cheap AI attack tools let small groups exploit long-neglected weaknesses, such as unpatched systems and leaked keys, at a scale once needing large teams.",
+      "why_now": "Brian Krebs published the piece this week, and it drew attention on Hacker News and Mastodon.",
+      "researched_at": "2026-12-16T07:35:18.716Z",
       "needs_research": false
     },
     {
@@ -186,6 +166,26 @@
       ],
       "signal": 0.4,
       "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-16",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -212,26 +212,6 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-16",
-      "days_seen": 23,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "darts-results",
       "name": "darts results",
       "aliases": [
@@ -246,6 +226,26 @@
       ],
       "signal": 0.267,
       "url": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-16",
+      "days_seen": 23,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2864,10 +2864,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "harry-and-meghan-christmas-card",
-    "rtings-discovers-tv-firmware-mentioning-their-name-used-to-c",
-    "openpilot-1-0",
-    "ai-attack-tools-are-making-margin-calls-on-tech-debt"
-  ]
+  "research_queue": []
 }
