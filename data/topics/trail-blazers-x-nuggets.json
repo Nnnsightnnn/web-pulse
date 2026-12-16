@@ -1,0 +1,44 @@
+{
+  "id": "trail-blazers-x-nuggets",
+  "name": "trail blazers x nuggets",
+  "aliases": [
+    "trail blazers x nuggets"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.525,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "trail blazers x nuggets",
+          "url": "https://russellstreetreport.com/2026/12/15/sports-betting/thescore-bet-promo-code-russell-get-1000-bonus-for-nuggets-trail-blazers/",
+          "rank": 8,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Nuggets vs. Trail Blazers",
+          "url": "https://polymarket.com/event/nba-den-por-2026-12-15",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

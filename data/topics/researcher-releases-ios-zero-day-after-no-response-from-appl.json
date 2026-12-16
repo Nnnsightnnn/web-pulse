@@ -1,0 +1,35 @@
+{
+  "id": "researcher-releases-ios-zero-day-after-no-response-from-appl",
+  "name": "Researcher releases iOS zero-day after no response from Apple",
+  "aliases": [
+    "Researcher releases iOS zero-day after no response from Apple"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://news.ycombinator.com/item?id=50906571",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,59 +1,58 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:15:32.927Z",
-  "lede": "A new DeepSeek model went straight to the top of Hugging Face's trending list on its first day in the feeds, and its Hacker News thread reached 2,031 points and 873 comments. Middle-earth is new today too: the official teaser for The Hunt for Gollum has 8,829,100 views on YouTube. Avengers: Doomsday is the longer story, climbing from eighth to third on Wikipedia on its 11th day in the feeds.",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:15:28.982Z",
+  "lede": "Avengers: Doomsday climbed from third to first on Wikipedia with 595,017 views, two days before its December 18 US opening and on its 12th day in the feeds. New today, and louder among programmers: a researcher's release of an iOS zero-day, a flaw made public before a fix, after no response from Apple, with 1,998 points and 1,034 comments on Hacker News. Security also supplies the day's clearest new crossover, a Brian Krebs piece on AI attack tools and tech debt that reached both Hacker News and Mastodon.",
   "throughlines": [
     {
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "gist": "New today: DeepSeek's latest Flash model debuted at number one on Hugging Face with 2,283 likes, moving Qwen4-35B-A3B down to second, a sign that developers are paying attention right away.",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "gist": "New today: Brian Krebs's article is fourth on both Hacker News, with 106 points, and Mastodon, with 103 boosts, and its headline gives the stakes: AI attack tools are calling in the debt on old, unfixed technology.",
+      "sources": [
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "kind": "cluster",
+      "topic_id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-16",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "gist": "New today: comma.ai's OpenPilot 1.0 release is third on Hacker News with 741 points and 282 comments; the Hugging Face match is a separate robotics model, Dexter-1-0.8B, that appears to share only the version-style number, so read this as one strong feed, not two.",
       "sources": [
         "hackernews",
         "huggingface"
       ],
-      "url": "https://news.ycombinator.com/item?id=50889013",
+      "url": "https://news.ycombinator.com/item?id=50909348",
       "kind": "cluster",
-      "topic_id": "deepseek-ai-deepseek-v4-1-flash-1214",
+      "topic_id": "openpilot-1-0",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#deepseek-ai-deepseek-v4-1-flash-1214"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openpilot-1-0"
     },
     {
-      "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-      "gist": "New today: the Warner Bros. teaser is number two on YouTube, and the film's Wikipedia article entered the list at number seven with 130,078 views, so interest reaches past the trailer itself.",
+      "title": "own.page 2.0",
+      "gist": "An AI tool that builds a link-in-bio page from one pasted link, up from 16th to 11th on Product Hunt on its second day with 431 votes; the Hugging Face match is an unrelated speech recognition model that also carries a 2.0, so this is a small story, not a true crossover.",
       "sources": [
-        "wikipedia",
-        "youtube"
+        "huggingface",
+        "product-hunt"
       ],
-      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
+      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
-      "topic_id": "the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-15",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "gist": "On the feeds for 11 days and still climbing, with 193,043 Wikipedia views and a fresh search trend in India, while Polymarket puts it at about 39 percent to be the top grossing movie of 2026.",
-      "sources": [
-        "google-trends",
-        "polymarket",
-        "wikipedia"
-      ],
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "kind": "cluster",
-      "topic_id": "avengers-doomsday",
+      "topic_id": "dageno-ai-2-0",
       "phase": "climbing",
-      "days_seen": 11,
-      "first_seen": "2026-11-24",
+      "days_seen": 2,
+      "first_seen": "2026-12-07",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#dageno-ai-2-0"
     }
   ],
-  "strength": 93,
+  "strength": 78,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

@@ -1,0 +1,35 @@
+{
+  "id": "darts-results",
+  "name": "darts results",
+  "aliases": [
+    "darts results"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "darts results",
+          "url": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+  "name": "AI attack tools are making margin calls on tech debt",
+  "aliases": [
+    "AI attack tools are making margin calls on tech debt"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "mastodon-trending"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 0.5,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://news.ycombinator.com/item?id=50914441",
+          "rank": 4,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "New, from me: AI Attack Tools are Making Margin Calls on Tech Debt https://krebsonsecurity.com/2026/12/ai-attack-tool…",
+          "url": "https://infosec.exchange/@briankrebs/117793963588509301",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

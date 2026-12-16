@@ -5,8 +5,8 @@
     "Lee Majors"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-15",
-  "days_seen": 2,
+  "last_seen": "2026-12-16",
+  "days_seen": 3,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -41,6 +41,22 @@
           "url": "https://en.wikipedia.org/wiki/Lee_Majors",
           "rank": 1,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Lee Majors",
+          "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+          "rank": 8,
+          "movement": "falling"
         }
       ]
     }

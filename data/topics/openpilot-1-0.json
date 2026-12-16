@@ -1,0 +1,44 @@
+{
+  "id": "openpilot-1-0",
+  "name": "OpenPilot 1.0",
+  "aliases": [
+    "OpenPilot 1.0"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "huggingface"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 0.6909090909090909,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "OpenPilot 1.0",
+          "url": "https://news.ycombinator.com/item?id=50909348",
+          "rank": 3,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "SteelmanLabs/Dexter-1-0.8B",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "rank": 11,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

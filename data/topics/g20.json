@@ -5,9 +5,9 @@
     "G20"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-16",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/G20",
           "rank": 10,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "G20",
+          "url": "https://en.wikipedia.org/wiki/G20",
+          "rank": 9,
+          "movement": "holding"
         }
       ]
     }
