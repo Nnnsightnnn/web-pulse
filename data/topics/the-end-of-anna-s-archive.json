@@ -57,7 +57,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
+    "why_now": "The operators posted on the site that, due to what appears to be an enforcement action, they are locked out of their servers and data, and that this will likely be the end of the project. The announcement drew heavy discussion on Hacker News and other feeds.",
+    "background": [
+      "Anna's Archive launched in November 2022 under a pseudonymous operator. It indexes metadata and links to third-party downloads from collections such as Library Genesis, Sci-Hub, Z-Library and the Internet Archive. Wikipedia lists about 72 million books and 240 million papers as of December 8, 2026.",
+      "The project faced several lawsuits. Wikipedia reports default judgments for OCLC in January 2026 and for publishers in May 2026, plus a case involving Spotify and record labels, and court or regulator-ordered blocks in several countries.",
+      "The shutdown notice says volunteers and a few companies have backed up most of the data, that donations will not be refunded, and that future official messages will be signed with a PGP key posted on the page. Claims in discussion threads about data sales or the size of the lost collection are unconfirmed."
+    ],
+    "sources": [
+      {
+        "url": "https://annas-archive.gl/",
+        "title": "Anna's Archive announcement",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+        "title": "Anna's Archive (Wikipedia)",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50924202",
+        "title": "Hacker News discussion: The end of Anna's Archive",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      }
+    ],
+    "researched_at": "2026-12-17T07:35:19.889Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

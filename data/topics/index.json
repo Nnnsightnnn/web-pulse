@@ -45,10 +45,10 @@
       ],
       "signal": 1.533,
       "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
+      "why_now": "The operators posted on the site that, due to what appears to be an enforcement action, they are locked out of their servers and data, and that this will likely be the end of the project. The announcement drew heavy discussion on Hacker News and other feeds.",
+      "researched_at": "2026-12-17T07:35:19.889Z",
+      "needs_research": false
     },
     {
       "id": "shiloh-jolie",
@@ -68,7 +68,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
@@ -85,10 +85,10 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Bill C-22, the Lawful Access Act, 2026, received royal assent in Canada on December 16, 2026. It expands police and intelligence access to user data held by service providers.",
+      "why_now": "The bill completed passage this week, which prompted a Hacker News post claiming companies are leaving Canada. Windscribe is reported there as leaving, and other firms had earlier warned they might.",
+      "researched_at": "2026-12-17T07:35:19.922Z",
+      "needs_research": false
     },
     {
       "id": "internet-friends",
@@ -109,7 +109,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "ah-meng",
@@ -126,46 +126,6 @@
       ],
       "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-17",
-      "days_seen": 24,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ny-islanders-vs-colorado-avalanche",
-      "name": "ny islanders vs colorado avalanche",
-      "aliases": [
-        "ny islanders vs colorado avalanche"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.espn.com/nhl/recap?gameId=401892943",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -192,20 +152,40 @@
       "needs_research": false
     },
     {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
+      "id": "ny-islanders-vs-colorado-avalanche",
+      "name": "ny islanders vs colorado avalanche",
       "aliases": [
-        "Killing of JonBenét Ramsey"
+        "ny islanders vs colorado avalanche"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.espn.com/nhl/recap?gameId=401892943",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
       ],
       "phase": "holding",
-      "first_seen": "2026-12-11",
+      "first_seen": "2026-11-15",
       "last_seen": "2026-12-17",
-      "days_seen": 7,
+      "days_seen": 24,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -226,6 +206,26 @@
       ],
       "signal": 0.2,
       "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
+      "days_seen": 7,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2947,10 +2947,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "the-end-of-anna-s-archive",
-    "shiloh-jolie",
-    "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
-    "internet-friends"
-  ]
+  "research_queue": []
 }

@@ -29,7 +29,40 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Bill C-22, the Lawful Access Act, 2026, received royal assent in Canada on December 16, 2026. It expands police and intelligence access to user data held by service providers.",
+    "why_now": "The bill completed passage this week, which prompted a Hacker News post claiming companies are leaving Canada. Windscribe is reported there as leaving, and other firms had earlier warned they might.",
+    "background": [
+      "Parliament's page shows the bill passed the House on June 18, passed the Senate with amendments on December 3, had the House concur on December 9, and received royal assent on December 16. Part 1 sets judicial processes for obtaining subscriber information. Part 2 lets the government impose technical obligations on designated providers, and one report says Part 2 needs a separate commencement order.",
+      "Critics including Citizen Lab and the Canadian Civil Liberties Association object to metadata retention and to ministerial orders that could be issued without a judicial warrant and kept secret. The government has said encryption cannot be breached, while critics dispute that. The retention period is reported inconsistently across sources, so it is not stated here.",
+      "Before passage, Signal, NordVPN, DuckDuckGo, Windscribe and Tailscale said they might limit service or leave Canada. The Hacker News claim that Windscribe is leaving comes from the poster and commenters, not from a page checked here."
+    ],
+    "sources": [
+      {
+        "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "title": "LEGISinfo: Bill C-22",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      },
+      {
+        "url": "https://globalnews.ca/news/11886905/lawful-access-bill-c-22-companies-services-canada/",
+        "title": "Global News on Bill C-22 and companies",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      },
+      {
+        "url": "https://www.gadgetreview.com/canada-passes-bill-c-22-giving-authorities-broader-surveillance-powers",
+        "title": "Gadget Review on Bill C-22 passage",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "title": "Hacker News: Tell HN on Bill C-22",
+        "fetched_at": "2026-12-17T07:35:19Z"
+      }
+    ],
+    "researched_at": "2026-12-17T07:35:19.922Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
