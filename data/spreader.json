@@ -1,43 +1,45 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:15:28.982Z",
-  "lede": "Avengers: Doomsday climbed from third to first on Wikipedia with 595,017 views, two days before its December 18 US opening and on its 12th day in the feeds. New today, and louder among programmers: a researcher's release of an iOS zero-day, a flaw made public before a fix, after no response from Apple, with 1,998 points and 1,034 comments on Hacker News. Security also supplies the day's clearest new crossover, a Brian Krebs piece on AI attack tools and tech debt that reached both Hacker News and Mastodon.",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:15:35.981Z",
+  "lede": "The end of Anna's Archive is the day's widest new story, surfacing on Hacker News, Lemmy, Mastodon and Wikipedia at once, with 2,774 points and 680 comments on Hacker News alone. An xkcd comic called Internet Friends, also new today, drew 26,377 likes on Bluesky. Avengers: Doomsday, a familiar name after 13 days on the feeds, still led Wikipedia with 1,499,071 views, while Polymarket traders gave it under a 2% chance of being 2026's top-grossing movie.",
   "throughlines": [
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "gist": "New today: Brian Krebs's article is fourth on both Hacker News, with 106 points, and Mastodon, with 103 boosts, and its headline gives the stakes: AI attack tools are calling in the debt on old, unfixed technology.",
+      "title": "The end of Anna's Archive",
+      "gist": "New today: Hacker News (2,774 points) and Lemmy (732) both link to the archive's own site under the headline \"The end of Anna's Archive\", and its Wikipedia article drew 174,912 views, so the interest reaches past the tech forums.",
       "sources": [
         "hackernews",
-        "mastodon-trending"
+        "lemmy",
+        "mastodon-trending",
+        "wikipedia"
       ],
-      "url": "https://news.ycombinator.com/item?id=50914441",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
       "kind": "cluster",
-      "topic_id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "topic_id": "the-end-of-anna-s-archive",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-16",
+      "first_seen": "2026-12-17",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#ai-attack-tools-are-making-margin-calls-on-tech-debt"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-end-of-anna-s-archive"
     },
     {
-      "title": "OpenPilot 1.0",
-      "gist": "New today: comma.ai's OpenPilot 1.0 release is third on Hacker News with 741 points and 282 comments; the Hugging Face match is a separate robotics model, Dexter-1-0.8B, that appears to share only the version-style number, so read this as one strong feed, not two.",
+      "title": "Internet Friends",
+      "gist": "New today: xkcd #3338 reached 26,377 likes on Bluesky and 722 points on Lemmy, and several trending Mastodon posts praise it, one calling it \"a love letter to internet communities\".",
       "sources": [
-        "hackernews",
-        "huggingface"
+        "bluesky",
+        "lemmy"
       ],
-      "url": "https://news.ycombinator.com/item?id=50909348",
+      "url": "https://lemmy.world/post/55780337",
       "kind": "cluster",
-      "topic_id": "openpilot-1-0",
+      "topic_id": "internet-friends",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-16",
+      "first_seen": "2026-12-17",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openpilot-1-0"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#internet-friends"
     },
     {
       "title": "own.page 2.0",
-      "gist": "An AI tool that builds a link-in-bio page from one pasted link, up from 16th to 11th on Product Hunt on its second day with 431 votes; the Hugging Face match is an unrelated speech recognition model that also carries a 2.0, so this is a small story, not a true crossover.",
+      "gist": "A loose pairing, two separate products that share a 2.0 label: own.page, an AI link-in-bio builder with 435 Product Hunt votes, and Cohere's speech recognition model on Hugging Face, which slipped from 15th to 21st.",
       "sources": [
         "huggingface",
         "product-hunt"
@@ -45,14 +47,14 @@
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
       "kind": "cluster",
       "topic_id": "dageno-ai-2-0",
-      "phase": "climbing",
-      "days_seen": 2,
+      "phase": "holding",
+      "days_seen": 3,
       "first_seen": "2026-12-07",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#dageno-ai-2-0"
     }
   ],
-  "strength": 78,
+  "strength": 84,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

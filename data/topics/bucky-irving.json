@@ -1,0 +1,35 @@
+{
+  "id": "bucky-irving",
+  "name": "Bucky Irving",
+  "aliases": [
+    "Bucky Irving"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Bucky Irving",
+          "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+          "rank": 8,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "internet-friends",
+  "name": "Internet Friends",
+  "aliases": [
+    "Internet Friends"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "bluesky",
+    "lemmy"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "bluesky",
+        "lemmy"
+      ],
+      "signal": 0.5055555555555555,
+      "items": [
+        {
+          "source": "lemmy",
+          "title": "xkcd #3338: Internet Friends",
+          "url": "https://lemmy.world/post/55780337",
+          "rank": 5,
+          "movement": "new"
+        },
+        {
+          "source": "lemmy",
+          "title": "Internet Friends",
+          "url": "https://lemmy.world/post/55786503",
+          "rank": 18,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "Internet Friends",
+          "url": "https://bsky.app/profile/xkcd.com/post/3n4swkrfzrs2x",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

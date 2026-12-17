@@ -1,0 +1,35 @@
+{
+  "id": "julia-roberts",
+  "name": "julia roberts",
+  "aliases": [
+    "julia roberts"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "julia roberts",
+          "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

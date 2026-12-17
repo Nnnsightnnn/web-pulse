@@ -1,0 +1,63 @@
+{
+  "id": "the-end-of-anna-s-archive",
+  "name": "The end of Anna's Archive",
+  "aliases": [
+    "The end of Anna's Archive",
+    "Anna's Archive"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "lemmy",
+    "mastodon-trending",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "hackernews",
+        "lemmy",
+        "mastodon-trending",
+        "wikipedia"
+      ],
+      "signal": 1.5333333333333332,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Anna's Archive",
+          "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+          "rank": 6,
+          "movement": "new"
+        },
+        {
+          "source": "hackernews",
+          "title": "The end of Anna's Archive",
+          "url": "https://news.ycombinator.com/item?id=50924202",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "lemmy",
+          "title": "The End of Anna's Archive",
+          "url": "https://lemmy.world/post/55782575",
+          "rank": 4,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "RIP Anna's Archive. I hope to see you again someday.",
+          "url": "https://hachyderm.io/@molly0xfff/117798177755879242",
+          "rank": 12,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -6,9 +6,9 @@
     "own.page 2.0"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-16",
-  "days_seen": 2,
-  "phase": "climbing",
+  "last_seen": "2026-12-17",
+  "days_seen": 3,
+  "phase": "holding",
   "sources_seen": [
     "huggingface",
     "product-hunt"
@@ -65,6 +65,30 @@
           "title": "CohereLabs/cohere-transcribe-2.0",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
           "rank": 15,
+          "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.14761904761904762,
+      "items": [
+        {
+          "source": "product-hunt",
+          "title": "own.page 2.0",
+          "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+          "rank": 10,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "rank": 21,
           "movement": "falling"
         }
       ]

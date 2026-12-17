@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:15:28.982Z",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T06:15:35.981Z",
+  "date": "2026-12-17",
   "topics": [
     {
       "id": "avengers-doomsday",
@@ -9,21 +9,348 @@
         "Avengers: Doomsday",
         "Avengers: Doomsday | In Theaters December 18"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-16",
-      "days_seen": 12,
+      "last_seen": "2026-12-17",
+      "days_seen": 13,
       "sources_seen": [
         "google-trends",
         "polymarket",
         "wikipedia",
         "youtube"
       ],
-      "signal": 1.9,
+      "signal": 2.2,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
       "why_now": "The world premiere was held on 14 December 2026 in Los Angeles, days before release, and opening-weekend forecasts are drawing attention.",
       "researched_at": "2026-12-15T07:35:30.289Z",
+      "needs_research": false
+    },
+    {
+      "id": "the-end-of-anna-s-archive",
+      "name": "The end of Anna's Archive",
+      "aliases": [
+        "The end of Anna's Archive",
+        "Anna's Archive"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "lemmy",
+        "mastodon-trending",
+        "wikipedia"
+      ],
+      "signal": 1.533,
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "shiloh-jolie",
+      "name": "shiloh jolie",
+      "aliases": [
+        "shiloh jolie"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://people.com/angelina-jolie-and-brad-pitt-daughter-shiloh-first-public-comments-plea-for-privacy-12386589",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
+      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "aliases": [
+        "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "internet-friends",
+      "name": "Internet Friends",
+      "aliases": [
+        "Internet Friends"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "bluesky",
+        "lemmy"
+      ],
+      "signal": 0.506,
+      "url": "https://lemmy.world/post/55780337",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "ah-meng",
+      "name": "Ah Meng",
+      "aliases": [
+        "Ah Meng"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-17",
+      "days_seen": 24,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ny-islanders-vs-colorado-avalanche",
+      "name": "ny islanders vs colorado avalanche",
+      "aliases": [
+        "ny islanders vs colorado avalanche"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.espn.com/nhl/recap?gameId=401892943",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "condemn-alpo-ge-and-anthropic-s-anti-scientific-behavior",
+      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "aliases": [
+        "Condemn Alpöge and Anthropic's anti-scientific behavior"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50930674",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
+      "days_seen": 7,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "julia-roberts",
+      "name": "julia roberts",
+      "aliases": [
+        "julia roberts"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "t-mobile-outage",
+      "name": "t mobile outage",
+      "aliases": [
+        "t mobile outage"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://mashable.com/tech/t-mobile-outage-down-december-2026",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dageno-ai-2-0",
+      "name": "Dageno AI 2.0",
+      "aliases": [
+        "Dageno AI 2.0",
+        "own.page 2.0"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-17",
+      "days_seen": 3,
+      "sources_seen": [
+        "huggingface",
+        "product-hunt"
+      ],
+      "signal": 0.148,
+      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-secret-wars",
+      "name": "Avengers: Secret Wars",
+      "aliases": [
+        "Avengers: Secret Wars"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bucky-irving",
+      "name": "Bucky Irving",
+      "aliases": [
+        "Bucky Irving"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "jeff-bezos",
+      "name": "Jeff Bezos",
+      "aliases": [
+        "Jeff Bezos"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -33,7 +360,7 @@
         "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
         "The Lord of the Rings: The Hunt for Gollum"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
       "days_seen": 2,
@@ -54,7 +381,7 @@
       "aliases": [
         "harry and meghan christmas card"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -74,7 +401,7 @@
       "aliases": [
         "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -94,7 +421,7 @@
       "aliases": [
         "OpenPilot 1.0"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -115,7 +442,7 @@
       "aliases": [
         "trail blazers x nuggets"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -136,7 +463,7 @@
       "aliases": [
         "AI attack tools are making margin calls on tech debt"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -157,7 +484,7 @@
       "aliases": [
         "jornada de trabalho"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -172,32 +499,12 @@
       "needs_research": false
     },
     {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "researcher-releases-ios-zero-day-after-no-response-from-appl",
       "name": "Researcher releases iOS zero-day after no response from Apple",
       "aliases": [
         "Researcher releases iOS zero-day after no response from Apple"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -217,7 +524,7 @@
       "aliases": [
         "darts results"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -232,32 +539,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-16",
-      "days_seen": 23,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "carlos-alberto-sbt",
       "name": "carlos alberto sbt",
       "aliases": [
         "carlos alberto sbt"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -277,7 +564,7 @@
       "aliases": [
         "gov"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -292,34 +579,12 @@
       "needs_research": false
     },
     {
-      "id": "dageno-ai-2-0",
-      "name": "Dageno AI 2.0",
-      "aliases": [
-        "Dageno AI 2.0",
-        "own.page 2.0"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-16",
-      "days_seen": 2,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.158,
-      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "killing-of-jacky-jie-cai-liang",
       "name": "Killing of Jacky Jie Cai Liang",
       "aliases": [
         "Killing of Jacky Jie Cai Liang"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
       "days_seen": 8,
@@ -334,32 +599,12 @@
       "needs_research": false
     },
     {
-      "id": "jeff-bezos",
-      "name": "Jeff Bezos",
-      "aliases": [
-        "Jeff Bezos"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "lee-majors",
       "name": "Lee Majors",
       "aliases": [
         "Lee Majors"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-16",
       "days_seen": 3,
@@ -379,7 +624,7 @@
       "aliases": [
         "G20"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
       "days_seen": 2,
@@ -399,7 +644,7 @@
       "aliases": [
         "King (2026 film)"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "days_seen": 1,
@@ -830,7 +1075,7 @@
       "aliases": [
         "Anthony Joshua"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -850,7 +1095,7 @@
       "aliases": [
         "I found re-used images in Alzheimer's papers"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -870,7 +1115,7 @@
       "aliases": [
         "cleveland cavaliers x golden state warriors"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -890,7 +1135,7 @@
       "aliases": [
         "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -910,7 +1155,7 @@
       "aliases": [
         "Tyson Fury"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -930,7 +1175,7 @@
       "aliases": [
         "denver nuggets vs utah jazz"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -950,7 +1195,7 @@
       "aliases": [
         "Memory safe C and C++, checked at compile time"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -970,7 +1215,7 @@
       "aliases": [
         "AVENGERS 5 DOOMSDAY \"MF Doom Arrives\" Trailer (NEW 2026)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -991,7 +1236,7 @@
       "aliases": [
         "bears game tomorrow"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -1011,7 +1256,7 @@
       "aliases": [
         "Martin Bakole"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -1031,7 +1276,7 @@
       "aliases": [
         "Deontay Wilder"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -1051,7 +1296,7 @@
       "aliases": [
         "Wrestlepalooza (2026)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -1071,7 +1316,7 @@
       "aliases": [
         "Oleksandr Usyk"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "days_seen": 1,
@@ -2700,169 +2945,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "mai-transcribe-2-5-the-new-frontier-of-speech-recognition",
-      "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "aliases": [
-        "MAI Transcribe 2.5: The new frontier of speech recognition"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50780836",
-      "summary": "MAI Transcribe 2.5 is a speech recognition model from Microsoft AI, published December 3, 2026, that supports 65 languages and is priced at $0.10 per hour of audio.",
-      "why_now": "Microsoft claims it tops several accuracy benchmarks and transcribes an hour of audio in under 6 seconds, and the announcement reached the top of Hacker News.",
-      "researched_at": "2026-12-06T07:40:31.211Z",
-      "needs_research": false
-    },
-    {
-      "id": "jeff-traylor",
-      "name": "jeff traylor",
-      "aliases": [
-        "jeff traylor"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
-      "summary": "Jeff Traylor, who coached UTSA football from 2019, left on November 29, 2026 to become head coach at Baylor, and then flipped seven UTSA recruits to Baylor before signing day.",
-      "why_now": "The recruiting flips came in the days before National Signing Day, and UTSA is searching for a replacement.",
-      "researched_at": "2026-12-06T07:40:34.049Z",
-      "needs_research": false
-    },
-    {
-      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances",
-      "name": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "aliases": [
-        "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50775641",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
-      "name": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "aliases": [
-        "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50781297",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "kandinskylab-kandinsky-imagesr-2-0",
-      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "aliases": [
-        "kandinskylab/Kandinsky-ImageSR-2.0"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
-      "days_seen": 5,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.223,
-      "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cruz-azul-x-toluca",
-      "name": "cruz azul x toluca",
-      "aliases": [
-        "cruz azul x toluca"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.metropoles.com/esportes/rival-do-palmeiras-no-intercontinental-toluca-encara-semifinal-no-mexico",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "warren-buffett",
-      "name": "Warren Buffett",
-      "aliases": [
-        "Warren Buffett"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
-      "days_seen": 4,
-      "sources_seen": [
-        "hackernews",
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "summary": "Warren Buffett, the American investor who built Berkshire Hathaway from a failing New England textile firm, died on December 1, 2026, at age 96, according to Berkshire's announcement as reported by the AP.",
-      "why_now": "His death was announced on December 1, and readers are looking up his life, his legacy at Berkshire and what happens to his fortune.",
-      "researched_at": "2026-12-05T07:40:32.491Z",
-      "needs_research": false
-    },
-    {
-      "id": "mike-waltz",
-      "name": "Mike Waltz",
-      "aliases": [
-        "Mike Waltz"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "the-end-of-anna-s-archive",
+    "shiloh-jolie",
+    "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
+    "internet-friends"
+  ]
 }

@@ -5,8 +5,8 @@
     "Killing of JonBenét Ramsey"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-16",
-  "days_seen": 6,
+  "last_seen": "2026-12-17",
+  "days_seen": 7,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -105,6 +105,22 @@
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
           "rank": 2,
           "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Killing of JonBenét Ramsey",
+          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+          "rank": 4,
+          "movement": "falling"
         }
       ]
     }
