@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:15:35.981Z",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T06:54:28.620Z",
+  "date": "2026-12-18",
   "topics": [
     {
       "id": "avengers-doomsday",
@@ -9,21 +9,162 @@
         "Avengers: Doomsday",
         "Avengers: Doomsday | In Theaters December 18"
       ],
-      "phase": "holding",
+      "phase": "climbing",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-17",
-      "days_seen": 13,
+      "last_seen": "2026-12-18",
+      "days_seen": 14,
       "sources_seen": [
         "google-trends",
         "polymarket",
         "wikipedia",
         "youtube"
       ],
-      "signal": 2.2,
+      "signal": 2.424,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
       "why_now": "The world premiere was held on 14 December 2026 in Los Angeles, days before release, and opening-weekend forecasts are drawing attention.",
       "researched_at": "2026-12-15T07:35:30.289Z",
+      "needs_research": true
+    },
+    {
+      "id": "counter-strike-2",
+      "name": "Counter-Strike 2",
+      "aliases": [
+        "Counter-Strike 2"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-18",
+      "days_seen": 5,
+      "sources_seen": [
+        "polymarket",
+        "steam"
+      ],
+      "signal": 1.02,
+      "url": "https://store.steampowered.com/app/730",
+      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
+      "researched_at": "2026-11-29T07:40:19.204Z",
+      "needs_research": true
+    },
+    {
+      "id": "weather",
+      "name": "weather",
+      "aliases": [
+        "weather"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "the-hacker-news-community-in-your-city",
+      "name": "The Hacker News community in your city",
+      "aliases": [
+        "The Hacker News community in your city"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50947153",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-18",
+      "days_seen": 25,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "mistral-5-nano-and-flash",
+      "name": "Mistral 5 Nano and Flash",
+      "aliases": [
+        "Mistral 5 Nano and Flash"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-secret-wars",
+      "name": "Avengers: Secret Wars",
+      "aliases": [
+        "Avengers: Secret Wars"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bill-c-22-s-passage-is-a-generational-mistake",
+      "name": "Bill C-22's passage is a generational mistake",
+      "aliases": [
+        "Bill C-22's passage is a generational mistake"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50936183",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -33,21 +174,182 @@
         "The end of Anna's Archive",
         "Anna's Archive"
       ],
-      "phase": "new",
+      "phase": "holding",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
+      "last_seen": "2026-12-18",
+      "days_seen": 2,
       "sources_seen": [
         "hackernews",
         "lemmy",
         "mastodon-trending",
         "wikipedia"
       ],
-      "signal": 1.533,
+      "signal": 0.2,
       "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
       "summary": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
       "why_now": "The operators posted on the site that, due to what appears to be an enforcement action, they are locked out of their servers and data, and that this will likely be the end of the project. The announcement drew heavy discussion on Hacker News and other feeds.",
       "researched_at": "2026-12-17T07:35:19.889Z",
+      "needs_research": false
+    },
+    {
+      "id": "76ers-x-dallas-mavericks",
+      "name": "76ers x dallas mavericks",
+      "aliases": [
+        "76ers x dallas mavericks"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-18",
+      "days_seen": 8,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "nickeil-alexander-walker",
+      "name": "nickeil alexander-walker",
+      "aliases": [
+        "nickeil alexander-walker"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.espn.com/nba/recap?gameId=401910132",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "google-search-now-limits-results-if-you-aren-t-signed-in",
+      "name": "Google Search now limits results if you aren't signed in",
+      "aliases": [
+        "Google Search now limits results if you aren't signed in"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "lemmy"
+      ],
+      "signal": 0.136,
+      "url": "https://news.ycombinator.com/item?id=50928360",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ah-meng",
+      "name": "Ah Meng",
+      "aliases": [
+        "Ah Meng"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "howard-lutnick",
+      "name": "Howard Lutnick",
+      "aliases": [
+        "Howard Lutnick"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "library-genesis",
+      "name": "Library Genesis",
+      "aliases": [
+        "Library Genesis"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Library_Genesis",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -56,7 +358,7 @@
       "aliases": [
         "shiloh jolie"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -76,7 +378,7 @@
       "aliases": [
         "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -96,7 +398,7 @@
       "aliases": [
         "Internet Friends"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -112,32 +414,12 @@
       "needs_research": false
     },
     {
-      "id": "ah-meng",
-      "name": "Ah Meng",
-      "aliases": [
-        "Ah Meng"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "condemn-alpo-ge-and-anthropic-s-anti-scientific-behavior",
       "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "aliases": [
         "Condemn Alpöge and Anthropic's anti-scientific behavior"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -157,7 +439,7 @@
       "aliases": [
         "ny islanders vs colorado avalanche"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -172,32 +454,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-17",
-      "days_seen": 24,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "julia-roberts",
       "name": "julia roberts",
       "aliases": [
         "julia roberts"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -212,52 +474,12 @@
       "needs_research": false
     },
     {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
-      "days_seen": 7,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "t-mobile-outage",
       "name": "t mobile outage",
       "aliases": [
         "t mobile outage"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -278,7 +500,7 @@
         "Dageno AI 2.0",
         "own.page 2.0"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-17",
       "days_seen": 3,
@@ -294,32 +516,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-secret-wars",
-      "name": "Avengers: Secret Wars",
-      "aliases": [
-        "Avengers: Secret Wars"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "bucky-irving",
       "name": "Bucky Irving",
       "aliases": [
         "Bucky Irving"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -339,7 +541,7 @@
       "aliases": [
         "Jeff Bezos"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
       "days_seen": 2,
@@ -892,7 +1094,7 @@
       "aliases": [
         "bills nfl standings"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -912,7 +1114,7 @@
       "aliases": [
         "Young viewers are losing interest in AI-made content"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -933,7 +1135,7 @@
         "is instagram down",
         "instagram"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -953,7 +1155,7 @@
       "aliases": [
         "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -975,7 +1177,7 @@
       "aliases": [
         "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -995,7 +1197,7 @@
       "aliases": [
         "I’m leaving Canonical and planning to support open source software in Namibia"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -1015,7 +1217,7 @@
       "aliases": [
         "UFC 335"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -1035,7 +1237,7 @@
       "aliases": [
         "whatsapp fora do ar"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -1055,7 +1257,7 @@
       "aliases": [
         "Diego Lopes (fighter)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "days_seen": 1,
@@ -2704,248 +2906,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "pelican-ride-a-3d-ascii-pelican-on-a-bicycle-rendered-in-a-s",
-      "name": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "aliases": [
-        "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50790743",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "anonymous-lean-proof-of-resolution-of-singularities",
-      "name": "Anonymous Lean proof of resolution of singularities",
-      "aliases": [
-        "Anonymous Lean proof of resolution of singularities"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50790089",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "apostas-loterias-caixa",
-      "name": "apostas loterias caixa",
-      "aliases": [
-        "apostas loterias caixa"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/06/mega-sena-aposta-do-interior-de-sp-fica-a-um-numero-de-ganhar-r-128-milhoes.ghtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "marlyne-barrett",
-      "name": "Marlyne Barrett",
-      "aliases": [
-        "Marlyne Barrett"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cai",
-      "name": "cai",
-      "aliases": [
-        "cai"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "making-open-source-models-reliable-research-assistants-for-m",
-      "name": "Making open-source models reliable research assistants for mathematicians",
-      "aliases": [
-        "Making open-source models reliable research assistants for mathematicians"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50784883",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "taylor-swift-toy-story-5-black-dress",
-      "name": "taylor swift toy story 5 black dress",
-      "aliases": [
-        "taylor swift toy story 5 black dress"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "iger",
-      "name": "iger",
-      "aliases": [
-        "iger"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": null,
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "amanda-seyfried",
-      "name": "Amanda Seyfried",
-      "aliases": [
-        "Amanda Seyfried"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "2009-fort-hood-shooting",
-      "name": "2009 Fort Hood shooting",
-      "aliases": [
-        "2009 Fort Hood shooting"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "michael-caine",
-      "name": "Michael Caine",
-      "aliases": [
-        "Michael Caine",
-        "Michael Caine filmography"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-      "summary": "Sir Michael Caine, the British actor and two-time Oscar winner, died at his home in London on December 1, 2026, at age 93, his family said.",
-      "why_now": "His family announced his death on December 1, and tributes and retrospectives of his career are circulating.",
-      "researched_at": "2026-12-05T07:40:32.546Z",
-      "needs_research": false
-    },
-    {
-      "id": "scene-2026-film",
-      "name": "Scene (2026 film)",
-      "aliases": [
-        "Scene (2026 film)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "avengers-doomsday",
+    "counter-strike-2",
+    "weather",
+    "the-hacker-news-community-in-your-city"
+  ]
 }

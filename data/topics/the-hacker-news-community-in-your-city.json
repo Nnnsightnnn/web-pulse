@@ -1,0 +1,35 @@
+{
+  "id": "the-hacker-news-community-in-your-city",
+  "name": "The Hacker News community in your city",
+  "aliases": [
+    "The Hacker News community in your city"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "The Hacker News community in your city",
+          "url": "https://news.ycombinator.com/item?id=50947153",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

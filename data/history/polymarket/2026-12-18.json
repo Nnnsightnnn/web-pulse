@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-18T06:54:28.248Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will Katie Britt win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume_24h": 1000983.385333,
+      "volume_total": 30237801.126567,
+      "liquidity": 1470275.815826,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 675892.922302,
+      "volume_total": 5497535.03432,
+      "liquidity": 1116562.32471983,
+      "yes_price": 0.825,
+      "leader": {
+        "name": "Yes",
+        "price": 0.825
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 3,
+      "title": "Trump out as President before 2027?",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+      "volume_24h": 272395.006755,
+      "volume_total": 17371799.723091,
+      "liquidity": 663362.495996004,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 11,
+      "movement": "climbing"
+    },
+    {
+      "rank": 4,
+      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume_24h": 245010.993094,
+      "volume_total": 6085578.389352,
+      "liquidity": 165446.528650056,
+      "yes_price": 0.012,
+      "leader": {
+        "name": "No",
+        "price": 0.988
+      },
+      "end_date": "2027-01-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 5,
+      "prior_rank": 1,
+      "movement": "falling"
+    },
+    {
+      "rank": 5,
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "volume_24h": 218059.9726,
+      "volume_total": 4369591.550485,
+      "liquidity": 128168.911055025,
+      "yes_price": 0.034,
+      "leader": {
+        "name": "No",
+        "price": 0.966
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 200419.749828,
+      "volume_total": 15759718.996405,
+      "liquidity": 274643.999081059,
+      "yes_price": 0.0495,
+      "leader": {
+        "name": "No",
+        "price": 0.9505
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Will John McEntee win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 177885.86,
+      "volume_total": 177885.86,
+      "liquidity": 314078.846,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "Will the U.S. invade Iran before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_24h": 175844.299258,
+      "volume_total": 83865226.994376,
+      "liquidity": 347098.093151923,
+      "yes_price": 0.015,
+      "leader": {
+        "name": "No",
+        "price": 0.985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 9,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 174776.920279,
+      "volume_total": 22507598.317325,
+      "liquidity": 234033.045075032,
+      "yes_price": 0.0115,
+      "leader": {
+        "name": "No",
+        "price": 0.9885
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 18,
+      "movement": "climbing"
+    },
+    {
+      "rank": 10,
+      "title": "Will Mistral have the best AI model at the end of December 2026?",
+      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+      "volume_24h": 170079.218439,
+      "volume_total": 480406.012503,
+      "liquidity": 126261.719964004,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Will Red Bull Salzburg finish first in UEL league phase?",
+      "url": "https://polymarket.com/event/uefa-europa-league-league-phase-winner",
+      "volume_24h": 166952.86,
+      "volume_total": 336094.52,
+      "liquidity": 6291.8152,
+      "yes_price": 0.001,
+      "leader": {
+        "name": "No",
+        "price": 0.999
+      },
+      "end_date": "2027-02-28T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 8,
+      "movement": "falling"
+    },
+    {
+      "rank": 12,
+      "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 148655.172171,
+      "volume_total": 7551438.836901,
+      "liquidity": 162455.785078109,
+      "yes_price": 0.1265,
+      "leader": {
+        "name": "No",
+        "price": 0.8735
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 13,
+      "title": "Spread: Oregon Ducks (-15.5)",
+      "url": "https://polymarket.com/event/cbb-south-ore-2026-12-16",
+      "volume_24h": 145091.74449,
+      "volume_total": 221372.20899,
+      "liquidity": 80588.4004785,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Oregon Ducks",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-17T03:30:00Z",
+      "outcomes": [
+        "Oregon Ducks",
+        "Southern Jaguars"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "New Zealand Breakers vs. Tasmania JackJumpers",
+      "url": "https://polymarket.com/event/bknbl-new-tas-2026-12-18",
+      "volume_24h": 143758.885728,
+      "volume_total": 143758.885728,
+      "liquidity": 76341.66330077,
+      "yes_price": 0.495,
+      "leader": {
+        "name": "Tasmania JackJumpers",
+        "price": 0.505
+      },
+      "end_date": "2026-12-25T06:30:00Z",
+      "outcomes": [
+        "New Zealand Breakers",
+        "Tasmania JackJumpers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Xi Jinping out before 2027?",
+      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+      "volume_24h": 139795.666554,
+      "volume_total": 18977205.629058,
+      "liquidity": 444570.289106006,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 16,
+      "title": "US announces end of Iranian blockade by January 31, 2027?",
+      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "volume_24h": 133482.184607,
+      "volume_total": 458779.370197,
+      "liquidity": 93163.26868105,
+      "yes_price": 0.125,
+      "leader": {
+        "name": "No",
+        "price": 0.875
+      },
+      "end_date": "2027-02-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Will Loki die in Avengers: Doomsday?",
+      "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+      "volume_24h": 129793.913358,
+      "volume_total": 214726.054999,
+      "liquidity": 8932.33990779,
+      "yes_price": 0.63,
+      "leader": {
+        "name": "Yes",
+        "price": 0.63
+      },
+      "end_date": "2026-12-19T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
+      "volume_24h": 129354.79033,
+      "volume_total": 4241606.741436,
+      "liquidity": 78034.89333106,
+      "yes_price": 0.044,
+      "leader": {
+        "name": "No",
+        "price": 0.956
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 19,
+      "title": "Will Russia announce a new forced mobilization by December 31, 2026?",
+      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "volume_24h": 121061.063142,
+      "volume_total": 344759.038681,
+      "liquidity": 45296.67726805,
+      "yes_price": 0.1365,
+      "leader": {
+        "name": "No",
+        "price": 0.8635
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Counter-Strike: Chinggis Warriors vs TYLOO (BO1) - eXTREMESLAND Stage 2 Group A",
+      "url": "https://polymarket.com/event/cs2-cw-tyloo-2026-12-18",
+      "volume_24h": 119226.230978,
+      "volume_total": 119226.230978,
+      "liquidity": 62503.62914,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "TYLOO",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-18T11:30:00Z",
+      "outcomes": [
+        "Chinggis Warriors",
+        "TYLOO"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Indiana vs. BYU",
+      "url": "https://polymarket.com/event/cfb-ind-byu-2026-12-18",
+      "volume_24h": 117037.583871,
+      "volume_total": 125514.97224,
+      "liquidity": 308815.86669315,
+      "yes_price": 0.525,
+      "leader": {
+        "name": "Indiana",
+        "price": 0.525
+      },
+      "end_date": "2026-12-19T01:00:00Z",
+      "outcomes": [
+        "Indiana",
+        "BYU"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets",
+      "volume_24h": 114023.426509,
+      "volume_total": 342126.879718,
+      "liquidity": 30593.896013236,
+      "yes_price": 0.916,
+      "leader": {
+        "name": "Yes",
+        "price": 0.916
+      },
+      "end_date": "2026-12-20T12:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 15,
+      "movement": "falling"
+    },
+    {
+      "rank": 23,
+      "title": "Will the Iranian regime fall before 2027?",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume_24h": 113078.253233,
+      "volume_total": 33889043.503927,
+      "liquidity": 621110.808790524,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 9,
+      "movement": "falling"
+    },
+    {
+      "rank": 24,
+      "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office",
+      "volume_24h": 105902.169464,
+      "volume_total": 615588.27549,
+      "liquidity": 27102.396305705,
+      "yes_price": 0.082,
+      "leader": {
+        "name": "No",
+        "price": 0.918
+      },
+      "end_date": "2026-12-20T12:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Will Bitcoin dip to $35,000 in December?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
+      "volume_24h": 104384.834159,
+      "volume_total": 815022.105461,
+      "liquidity": 113365.31951016,
+      "yes_price": 0.125,
+      "leader": {
+        "name": "No",
+        "price": 0.875
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 13,
+      "movement": "falling"
+    }
+  ]
+}

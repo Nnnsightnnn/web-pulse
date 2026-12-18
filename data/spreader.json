@@ -1,60 +1,59 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:15:35.981Z",
-  "lede": "The end of Anna's Archive is the day's widest new story, surfacing on Hacker News, Lemmy, Mastodon and Wikipedia at once, with 2,774 points and 680 comments on Hacker News alone. An xkcd comic called Internet Friends, also new today, drew 26,377 likes on Bluesky. Avengers: Doomsday, a familiar name after 13 days on the feeds, still led Wikipedia with 1,499,071 views, while Polymarket traders gave it under a 2% chance of being 2026's top-grossing movie.",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:54:28.620Z",
+  "lede": "Avengers: Doomsday opens in US theaters today, and the web is already there: 1,370,914 Wikipedia views, about five times the next article, plus a post-credit spoiler video new on YouTube and a cluster of Polymarket bets on its opening weekend. The fresh story of the day is Google Search asking signed-out users to log in, which surfaced on Hacker News and Lemmy at the same time. Counter-Strike 2 holds the top of Steam with 1,178,163 players.",
   "throughlines": [
     {
-      "title": "The end of Anna's Archive",
-      "gist": "New today: Hacker News (2,774 points) and Lemmy (732) both link to the archive's own site under the headline \"The end of Anna's Archive\", and its Wikipedia article drew 174,912 views, so the interest reaches past the tech forums.",
+      "title": "Google Search now limits results if you aren't signed in",
+      "gist": "New today: reports that Google Search now caps results for signed-out users drew 457 points on Hacker News and 514 on Lemmy, a change that touches anyone who searches without an account.",
       "sources": [
         "hackernews",
-        "lemmy",
-        "mastodon-trending",
-        "wikipedia"
-      ],
-      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-      "kind": "cluster",
-      "topic_id": "the-end-of-anna-s-archive",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-17",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-end-of-anna-s-archive"
-    },
-    {
-      "title": "Internet Friends",
-      "gist": "New today: xkcd #3338 reached 26,377 likes on Bluesky and 722 points on Lemmy, and several trending Mastodon posts praise it, one calling it \"a love letter to internet communities\".",
-      "sources": [
-        "bluesky",
         "lemmy"
       ],
-      "url": "https://lemmy.world/post/55780337",
+      "url": "https://news.ycombinator.com/item?id=50928360",
       "kind": "cluster",
-      "topic_id": "internet-friends",
+      "topic_id": "google-search-now-limits-results-if-you-aren-t-signed-in",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#internet-friends"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#google-search-now-limits-results-if-you-aren-t-signed-in"
     },
     {
-      "title": "own.page 2.0",
-      "gist": "A loose pairing, two separate products that share a 2.0 label: own.page, an AI link-in-bio builder with 435 Product Hunt votes, and Cohere's speech recognition model on Hugging Face, which slipped from 15th to 21st.",
+      "title": "Avengers: Doomsday",
+      "gist": "Fourteen days on the board and peaking on release day: the Russo brothers' MCU film with Robert Downey Jr. as Doctor Doom leads Wikipedia while Polymarket traders price its opening weekend below $400 million.",
       "sources": [
-        "huggingface",
-        "product-hunt"
+        "polymarket",
+        "wikipedia",
+        "youtube"
       ],
-      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
-      "topic_id": "dageno-ai-2-0",
-      "phase": "holding",
-      "days_seen": 3,
-      "first_seen": "2026-12-07",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#dageno-ai-2-0"
+      "topic_id": "avengers-doomsday",
+      "phase": "climbing",
+      "days_seen": 14,
+      "first_seen": "2026-11-24",
+      "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+    },
+    {
+      "title": "Counter-Strike 2",
+      "gist": "Five days running across feeds: Valve's shooter is Steam's most-played game at 1,178,163 players, with Counter-Strike matches drawing Polymarket volume alongside it.",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "url": "https://store.steampowered.com/app/730",
+      "kind": "cluster",
+      "topic_id": "counter-strike-2",
+      "phase": "climbing",
+      "days_seen": 5,
+      "first_seen": "2026-11-28",
+      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
     }
   ],
-  "strength": 84,
+  "strength": 81,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

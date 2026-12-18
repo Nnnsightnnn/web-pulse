@@ -1,0 +1,44 @@
+{
+  "id": "google-search-now-limits-results-if-you-aren-t-signed-in",
+  "name": "Google Search now limits results if you aren't signed in",
+  "aliases": [
+    "Google Search now limits results if you aren't signed in"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "lemmy"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "sources": [
+        "hackernews",
+        "lemmy"
+      ],
+      "signal": 0.13636363636363635,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Google Search now forcing login after 30 results",
+          "url": "https://news.ycombinator.com/item?id=50928360",
+          "rank": 22,
+          "movement": "new"
+        },
+        {
+          "source": "lemmy",
+          "title": "Google Search now limits results if you aren't signed in",
+          "url": "https://lemmy.world/post/55824239",
+          "rank": 11,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

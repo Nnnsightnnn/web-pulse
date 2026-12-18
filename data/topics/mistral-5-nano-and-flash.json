@@ -1,0 +1,35 @@
+{
+  "id": "mistral-5-nano-and-flash",
+  "name": "Mistral 5 Nano and Flash",
+  "aliases": [
+    "Mistral 5 Nano and Flash"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://news.ycombinator.com/item?id=50940325",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

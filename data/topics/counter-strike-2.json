@@ -5,9 +5,9 @@
     "Counter-Strike 2"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
-  "days_seen": 4,
-  "phase": "closed",
+  "last_seen": "2026-12-18",
+  "days_seen": 5,
+  "phase": "climbing",
   "sources_seen": [
     "polymarket",
     "steam"
@@ -143,6 +143,30 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "signal": 1.02,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Counter-Strike 2",
+          "url": "https://store.steampowered.com/app/730",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: Chinggis Warriors vs TYLOO (BO1) - eXTREMESLAND Stage 2 Group A",
+          "url": "https://polymarket.com/event/cs2-cw-tyloo-2026-12-18",
+          "rank": 20,
+          "movement": "new"
+        }
+      ]
     }
   ],
   "explainer": {
@@ -189,5 +213,5 @@
       "engine": "ai"
     }
   ],
-  "needs_research": false
+  "needs_research": true
 }

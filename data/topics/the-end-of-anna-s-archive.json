@@ -6,9 +6,9 @@
     "Anna's Archive"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-18",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "hackernews",
     "lemmy",
@@ -53,6 +53,22 @@
           "url": "https://hachyderm.io/@molly0xfff/117798177755879242",
           "rank": 12,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Anna's Archive",
+          "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+          "rank": 4,
+          "movement": "climbing"
         }
       ]
     }
