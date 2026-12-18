@@ -21,10 +21,10 @@
       ],
       "signal": 2.424,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
-      "why_now": "The world premiere was held on 14 December 2026 in Los Angeles, days before release, and opening-weekend forecasts are drawing attention.",
-      "researched_at": "2026-12-15T07:35:30.289Z",
-      "needs_research": true
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": false
     },
     {
       "id": "counter-strike-2",
@@ -42,30 +42,10 @@
       ],
       "signal": 1.02,
       "url": "https://store.steampowered.com/app/730",
-      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
-      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
-      "researched_at": "2026-11-29T07:40:19.204Z",
-      "needs_research": true
-    },
-    {
-      "id": "weather",
-      "name": "weather",
-      "aliases": [
-        "weather"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Counter-Strike 2 is Valve's free-to-play tactical shooter, built on the Source 2 engine and offered as a free upgrade to CS:GO.",
+      "why_now": "It tops Steam's chart, and a Polymarket listing shows professional matches in the eXTREMESLAND Stage 2 Group A being played on 18 December 2026.",
+      "researched_at": "2026-12-18T07:35:21.662Z",
+      "needs_research": false
     },
     {
       "id": "the-hacker-news-community-in-your-city",
@@ -82,26 +62,26 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50947153",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "meet.hn is a site that maps Hacker News users by city so they can find others nearby, and a thread about it is on the Hacker News front page.",
+      "why_now": "The thread had 194 points and 49 comments when read, with users discussing in-person meetups and reporting that they are the only Hacker News member in their area.",
+      "researched_at": "2026-12-18T07:35:21.706Z",
+      "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
+      "id": "weather",
+      "name": "weather",
       "aliases": [
-        ".xxx"
+        "weather"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
+      "phase": "new",
+      "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "days_seen": 25,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "google-trends"
       ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -122,6 +102,26 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50940325",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-18",
+      "days_seen": 25,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -168,6 +168,26 @@
       "needs_research": false
     },
     {
+      "id": "76ers-x-dallas-mavericks",
+      "name": "76ers x dallas mavericks",
+      "aliases": [
+        "76ers x dallas mavericks"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "the-end-of-anna-s-archive",
       "name": "The end of Anna's Archive",
       "aliases": [
@@ -189,26 +209,6 @@
       "summary": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
       "why_now": "The operators posted on the site that, due to what appears to be an enforcement action, they are locked out of their servers and data, and that this will likely be the end of the project. The announcement drew heavy discussion on Hacker News and other feeds.",
       "researched_at": "2026-12-17T07:35:19.889Z",
-      "needs_research": false
-    },
-    {
-      "id": "76ers-x-dallas-mavericks",
-      "name": "76ers x dallas mavericks",
-      "aliases": [
-        "76ers x dallas mavericks"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
       "needs_research": false
     },
     {
@@ -2908,10 +2908,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "avengers-doomsday",
-    "counter-strike-2",
-    "weather",
-    "the-hacker-news-community-in-your-city"
-  ]
+  "research_queue": []
 }

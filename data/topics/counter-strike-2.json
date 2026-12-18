@@ -170,24 +170,47 @@
     }
   ],
   "explainer": {
-    "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
-    "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
+    "summary": "Counter-Strike 2 is Valve's free-to-play tactical shooter, built on the Source 2 engine and offered as a free upgrade to CS:GO.",
+    "why_now": "It tops Steam's chart, and a Polymarket listing shows professional matches in the eXTREMESLAND Stage 2 Group A being played on 18 December 2026.",
     "background": [
-      "The Major is played in Singapore Indoor Stadium from 24 November to 13 December 2026. It has three Swiss stages followed by a four-day playoff from 10 to 13 December, with a best-of-5 final.",
-      "Stage 1 had 16 teams and the top eight advanced. In Stage 2, eight invited teams join those eight qualifiers, and the top eight move on to Stage 3. NIP and FlyQuest are listed as 3-0 in Stage 1."
+      "Its Steam page presents it as the next chapter of a series with more than two decades of competitive play. Listed features include CS Ratings with an updated Premier mode, global and regional leaderboards and dynamic smoke grenades.",
+      "The Polymarket page for one of tonight's matches lists Chinggis Warriors against TYLOO, a best-of-one in Group A of eXTREMESLAND Stage 2, with hltv.org as the resolution source. The page's status is inconsistent, so no result is stated here."
     ],
     "sources": [
       {
-        "url": "https://theloadout.com/pgl-major-singapore-2026",
-        "title": "PGL Major Singapore 2026 (The Loadout)",
-        "fetched_at": "2026-11-29T07:40:19Z"
+        "url": "https://store.steampowered.com/app/730",
+        "title": "Counter-Strike 2 on Steam",
+        "fetched_at": "2026-12-18T07:35:21Z"
+      },
+      {
+        "url": "https://polymarket.com/event/cs2-cw-tyloo-2026-12-18",
+        "title": "Chinggis Warriors vs TYLOO, eXTREMESLAND Stage 2 (Polymarket)",
+        "fetched_at": "2026-12-18T07:35:21Z"
       }
     ],
-    "researched_at": "2026-11-29T07:40:19.204Z",
-    "phase_at_research": "holding",
+    "researched_at": "2026-12-18T07:35:21.662Z",
+    "phase_at_research": "climbing",
     "engine": "ai"
   },
   "explainer_history": [
+    {
+      "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
+      "why_now": "The Major's Stage 2 runs from 28 November to 1 December, so matches such as NIP vs MIBR and TheMongolz vs FlyQuest are being played and traded on prediction markets.",
+      "background": [
+        "The Major is played in Singapore Indoor Stadium from 24 November to 13 December 2026. It has three Swiss stages followed by a four-day playoff from 10 to 13 December, with a best-of-5 final.",
+        "Stage 1 had 16 teams and the top eight advanced. In Stage 2, eight invited teams join those eight qualifiers, and the top eight move on to Stage 3. NIP and FlyQuest are listed as 3-0 in Stage 1."
+      ],
+      "sources": [
+        {
+          "url": "https://theloadout.com/pgl-major-singapore-2026",
+          "title": "PGL Major Singapore 2026 (The Loadout)",
+          "fetched_at": "2026-11-29T07:40:19Z"
+        }
+      ],
+      "researched_at": "2026-11-29T07:40:19.204Z",
+      "phase_at_research": "holding",
+      "engine": "ai"
+    },
     {
       "summary": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, the second CS2 Major of the year.",
       "why_now": "Stage 2 of the PGL Major Singapore began on November 28, so betting markets are listing the day's matches, such as Astralis vs Imperial and G2 vs Liquid.",
@@ -213,5 +236,5 @@
       "engine": "ai"
     }
   ],
-  "needs_research": true
+  "needs_research": false
 }

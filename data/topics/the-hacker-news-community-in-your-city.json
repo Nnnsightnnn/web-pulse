@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "meet.hn is a site that maps Hacker News users by city so they can find others nearby, and a thread about it is on the Hacker News front page.",
+    "why_now": "The thread had 194 points and 49 comments when read, with users discussing in-person meetups and reporting that they are the only Hacker News member in their area.",
+    "background": [
+      "To join, a user fills in a form with socials and interests, pastes the text the site generates into their HN profile's about section, and presses Join. Clicking an icon on the map lists the members at that location.",
+      "Commenters raised bugs such as case-sensitive usernames and malformed LinkedIn and GitHub links, and asked for more social link types. One commenter said the site seemed to have stopped being developed. The post links back to a Show HN from September 2024."
+    ],
+    "sources": [
+      {
+        "url": "https://news.ycombinator.com/item?id=50947153",
+        "title": "The Hacker News community in your city (Hacker News)",
+        "fetched_at": "2026-12-18T07:35:21Z"
+      },
+      {
+        "url": "https://meet.hn",
+        "title": "meet.hn",
+        "fetched_at": "2026-12-18T07:35:21Z"
+      }
+    ],
+    "researched_at": "2026-12-18T07:35:21.706Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
