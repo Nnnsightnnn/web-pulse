@@ -1,0 +1,59 @@
+{
+  "id": "city-x-hull-city",
+  "name": "city x hull city",
+  "aliases": [
+    "city x hull city",
+    "man city vs hull"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.6641025641025642,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "city x hull city",
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
+          "rank": 6,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Hull City AFC win on 2026-12-19?",
+          "url": "https://polymarket.com/event/epl-mac-hul-2026-12-19",
+          "rank": 6,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Manchester City FC vs. Hull City AFC: O/U 3.5",
+          "url": "https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets",
+          "rank": 13,
+          "movement": "new"
+        },
+        {
+          "source": "google-trends",
+          "title": "man city vs hull",
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,9 +5,9 @@
     "Jeff Bezos"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "days_seen": 2,
-  "phase": "fading",
+  "last_seen": "2026-12-19",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -41,6 +41,22 @@
           "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
           "rank": 10,
           "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Jeff Bezos",
+          "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+          "rank": 9,
+          "movement": "climbing"
         }
       ]
     }

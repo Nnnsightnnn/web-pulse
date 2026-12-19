@@ -2,11 +2,12 @@
   "id": "xxx",
   "name": ".xxx",
   "aliases": [
-    ".xxx"
+    ".xxx",
+    "XXX (film series)"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-18",
-  "days_seen": 25,
+  "last_seen": "2026-12-19",
+  "days_seen": 26,
   "phase": "climbing",
   "sources_seen": [
     "wikipedia"
@@ -411,9 +412,32 @@
           "movement": "holding"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.5333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": ".xxx",
+          "url": "https://en.wikipedia.org/wiki/.xxx",
+          "rank": 2,
+          "movement": "holding"
+        },
+        {
+          "source": "wikipedia",
+          "title": "XXX (film series)",
+          "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
+          "rank": 6,
+          "movement": "climbing"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

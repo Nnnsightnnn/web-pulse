@@ -1,0 +1,51 @@
+{
+  "id": "muse-glimmer-1-5",
+  "name": "Muse Glimmer 1.5",
+  "aliases": [
+    "Muse Glimmer 1.5"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "huggingface"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 0.4416666666666667,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://news.ycombinator.com/item?id=50957517",
+          "rank": 5,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "meta-models/Muse-Glimmer-1.5-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "rank": 5,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "rank": 24,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

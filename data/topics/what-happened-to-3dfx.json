@@ -1,0 +1,35 @@
+{
+  "id": "what-happened-to-3dfx",
+  "name": "What Happened to 3dfx",
+  "aliases": [
+    "What Happened to 3dfx"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "What Happened to 3dfx",
+          "url": "https://news.ycombinator.com/item?id=50920154",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

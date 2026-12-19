@@ -3,12 +3,13 @@
   "name": "The end of Anna's Archive",
   "aliases": [
     "The end of Anna's Archive",
-    "Anna's Archive"
+    "Anna's Archive",
+    "Anna's Archive Torrent Swarm Triage"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-18",
-  "days_seen": 2,
-  "phase": "holding",
+  "last_seen": "2026-12-19",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "hackernews",
     "lemmy",
@@ -69,6 +70,30 @@
           "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
           "rank": 4,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "hackernews",
+        "wikipedia"
+      ],
+      "signal": 0.3333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Anna's Archive",
+          "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+          "rank": 12,
+          "movement": "falling"
+        },
+        {
+          "source": "hackernews",
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://news.ycombinator.com/item?id=50955002",
+          "rank": 4,
+          "movement": "new"
         }
       ]
     }

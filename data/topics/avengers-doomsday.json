@@ -6,9 +6,9 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-18",
-  "days_seen": 14,
-  "phase": "climbing",
+  "last_seen": "2026-12-19",
+  "days_seen": 15,
+  "phase": "holding",
   "sources_seen": [
     "google-trends",
     "polymarket",
@@ -372,6 +372,38 @@
           "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
           "rank": 17,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 1.9242424242424243,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "youtube",
+          "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+          "url": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
+          "rank": 11,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Loki die in Avengers: Doomsday?",
+          "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+          "rank": 12,
+          "movement": "climbing"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-no",
+  "name": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+  "aliases": [
+    "Wix refunded my com domain transfer, locked my account, and now claims ownership"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

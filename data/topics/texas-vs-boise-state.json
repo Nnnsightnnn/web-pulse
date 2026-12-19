@@ -1,0 +1,44 @@
+{
+  "id": "texas-vs-boise-state",
+  "name": "texas vs boise state",
+  "aliases": [
+    "texas vs boise state"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.1595238095238095,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "texas vs boise state",
+          "url": "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
+          "rank": 7,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Boise State vs. Texas",
+          "url": "https://polymarket.com/event/cfb-boise-tx-2026-12-19",
+          "rank": 24,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

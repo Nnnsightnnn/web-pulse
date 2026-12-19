@@ -1,27 +1,43 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:54:28.620Z",
-  "lede": "Avengers: Doomsday opens in US theaters today, and the web is already there: 1,370,914 Wikipedia views, about five times the next article, plus a post-credit spoiler video new on YouTube and a cluster of Polymarket bets on its opening weekend. The fresh story of the day is Google Search asking signed-out users to log in, which surfaced on Hacker News and Lemmy at the same time. Counter-Strike 2 holds the top of Steam with 1,178,163 players.",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:26:23.263Z",
+  "lede": "Two stories landed fresh overnight: Meta's Muse Glimmer 1.5 debuted at once on Hacker News (631 points) and Hugging Face, and a Hacker News post on triaging Anna's Archive torrents drew 1,295 points as that shutdown story climbs into its third day. Avengers: Doomsday holds Wikipedia's top spot for a 15th day with 1,372,452 views, now with spoiler talk on YouTube and cast bets on Polymarket. Bournemouth against Coventry led Google Trends across Britain, India and America.",
   "throughlines": [
     {
-      "title": "Google Search now limits results if you aren't signed in",
-      "gist": "New today: reports that Google Search now caps results for signed-out users drew 457 points on Hacker News and 514 on Lemmy, a change that touches anyone who searches without an account.",
+      "title": "Muse Glimmer 1.5",
+      "gist": "New today: the Muse Glimmer 1.5 model hit Hacker News and Hugging Face together, where an unsloth GGUF build already has 134,024 downloads.",
       "sources": [
         "hackernews",
-        "lemmy"
+        "huggingface"
       ],
-      "url": "https://news.ycombinator.com/item?id=50928360",
+      "url": "https://news.ycombinator.com/item?id=50957517",
       "kind": "cluster",
-      "topic_id": "google-search-now-limits-results-if-you-aren-t-signed-in",
+      "topic_id": "muse-glimmer-1-5",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#google-search-now-limits-results-if-you-aren-t-signed-in"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#muse-glimmer-1-5"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "gist": "Day three and climbing: after Anna's Archive said on December 16 it is probably shutting down, Hacker News is busy with efforts to keep its torrents seeded.",
+      "sources": [
+        "hackernews",
+        "wikipedia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+      "kind": "cluster",
+      "topic_id": "the-end-of-anna-s-archive",
+      "phase": "climbing",
+      "days_seen": 3,
+      "first_seen": "2026-12-17",
+      "why": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-end-of-anna-s-archive"
     },
     {
       "title": "Avengers: Doomsday",
-      "gist": "Fourteen days on the board and peaking on release day: the Russo brothers' MCU film with Robert Downey Jr. as Doctor Doom leads Wikipedia while Polymarket traders price its opening weekend below $400 million.",
+      "gist": "Holding for 15 days: the Russo brothers' Avengers sequel is now in theaters, and the conversation has moved to spoilers and Polymarket bets on who appears and who dies.",
       "sources": [
         "polymarket",
         "wikipedia",
@@ -30,30 +46,14 @@
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
       "topic_id": "avengers-doomsday",
-      "phase": "climbing",
-      "days_seen": 14,
+      "phase": "holding",
+      "days_seen": 15,
       "first_seen": "2026-11-24",
-      "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
+      "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
-    },
-    {
-      "title": "Counter-Strike 2",
-      "gist": "Five days running across feeds: Valve's shooter is Steam's most-played game at 1,178,163 players, with Counter-Strike matches drawing Polymarket volume alongside it.",
-      "sources": [
-        "polymarket",
-        "steam"
-      ],
-      "url": "https://store.steampowered.com/app/730",
-      "kind": "cluster",
-      "topic_id": "counter-strike-2",
-      "phase": "climbing",
-      "days_seen": 5,
-      "first_seen": "2026-11-28",
-      "why": "Counter-Strike 2 is Valve's competitive shooter, and it is the game behind the PGL Major Singapore 2026, a 32-team tournament with a $1,250,000 prize pool.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
     }
   ],
-  "strength": 81,
+  "strength": 93,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

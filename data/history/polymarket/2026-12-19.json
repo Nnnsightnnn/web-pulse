@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-19T14:26:22.554Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Brentford FC vs. Newcastle United FC: O/U 3.5",
+      "url": "https://polymarket.com/event/epl-bre-new-2026-12-19-more-markets",
+      "volume_24h": 1157980.739754,
+      "volume_total": 1157987.216741,
+      "liquidity": 1248231.08243,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Over",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-19T12:30:00Z",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+      "url": "https://polymarket.com/event/cs2-b8-hotu-2026-12-19",
+      "volume_24h": 837227.457594,
+      "volume_total": 837227.457594,
+      "liquidity": 73404.6178972,
+      "yes_price": 0.295,
+      "leader": {
+        "name": "HOTU",
+        "price": 0.705
+      },
+      "end_date": "2026-12-19T18:00:00Z",
+      "outcomes": [
+        "B8",
+        "HOTU"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Will Brentford FC win on 2026-12-19?",
+      "url": "https://polymarket.com/event/epl-bre-new-2026-12-19",
+      "volume_24h": 606723.208522,
+      "volume_total": 618621.375572,
+      "liquidity": 553268.0513,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-19T12:30:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Mark Ruffalo as Hulk?",
+      "url": "https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday",
+      "volume_24h": 460308.999231,
+      "volume_total": 565433.921487,
+      "liquidity": 566340.26755,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9995
+      },
+      "end_date": "2027-07-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 394267.637666,
+      "volume_total": 4033213.105154,
+      "liquidity": 572639.813878002,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Will Hull City AFC win on 2026-12-19?",
+      "url": "https://polymarket.com/event/epl-mac-hul-2026-12-19",
+      "volume_24h": 377744.738299,
+      "volume_total": 386014.475944,
+      "liquidity": 637619.36058413,
+      "yes_price": 0.075,
+      "leader": {
+        "name": "No",
+        "price": 0.925
+      },
+      "end_date": "2026-12-19T15:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Trump out as President before 2027?",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+      "volume_24h": 363032.663661,
+      "volume_total": 17745862.702502,
+      "liquidity": 594820.805172006,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 3,
+      "movement": "falling"
+    },
+    {
+      "rank": 8,
+      "title": "Will Stephen Miller win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 333170,
+      "volume_total": 902330,
+      "liquidity": 244629.45469,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 9,
+      "title": "Will the US confirm that aliens exist before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
+      "volume_24h": 313242.507609,
+      "volume_total": 50731713.744499,
+      "liquidity": 1523844.567393,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 10,
+      "title": "Sevilla FC vs. Real Racing Club: O/U 4.5",
+      "url": "https://polymarket.com/event/lal-sev-rrc-2026-12-19-more-markets",
+      "volume_24h": 281995.298962,
+      "volume_total": 281995.298962,
+      "liquidity": 87408.3065,
+      "yes_price": 0.175,
+      "leader": {
+        "name": "Under",
+        "price": 0.825
+      },
+      "end_date": "2026-12-19T13:00:00Z",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+      "volume_24h": 263208.898711,
+      "volume_total": 3025108.96331,
+      "liquidity": 108036.691679123,
+      "yes_price": 0.0565,
+      "leader": {
+        "name": "No",
+        "price": 0.9435
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 12,
+      "title": "Will Loki die in Avengers: Doomsday?",
+      "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+      "volume_24h": 238414.749088,
+      "volume_total": 524482.830233,
+      "liquidity": 851325.88375,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-19T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 17,
+      "movement": "climbing"
+    },
+    {
+      "rank": 13,
+      "title": "Manchester City FC vs. Hull City AFC: O/U 3.5",
+      "url": "https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets",
+      "volume_24h": 238254.535228,
+      "volume_total": 238453.861232,
+      "liquidity": 262649.54413109,
+      "yes_price": 0.485,
+      "leader": {
+        "name": "Under",
+        "price": 0.515
+      },
+      "end_date": "2026-12-19T15:00:00Z",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "Will Russia announce a new forced mobilization by December 31, 2026?",
+      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "volume_24h": 233368.642916,
+      "volume_total": 616658.163814,
+      "liquidity": 95915.897451856,
+      "yes_price": 0.1435,
+      "leader": {
+        "name": "No",
+        "price": 0.8565
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 19,
+      "movement": "climbing"
+    },
+    {
+      "rank": 15,
+      "title": "Counter-Strike: STATE vs WBT (BO3) - DraculaN Playoffs",
+      "url": "https://polymarket.com/event/cs2-sta6-wbt-2026-12-19",
+      "volume_24h": 225653.644925,
+      "volume_total": 225653.644925,
+      "liquidity": 252826.08537,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "WBT",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-19T18:00:00Z",
+      "outcomes": [
+        "STATE",
+        "WBT"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Will Mike Johnson win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume_24h": 209795.05,
+      "volume_total": 1752822.854665,
+      "liquidity": 263824.94021,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "Will China invade Taiwan by end of 2026?",
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
+      "volume_24h": 197780.416209,
+      "volume_total": 49285743.013576,
+      "liquidity": 253093.548447424,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 18,
+      "title": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 188322.757483,
+      "volume_total": 1800142.137987,
+      "liquidity": 238396.00104,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Lakers vs. Nuggets",
+      "url": "https://polymarket.com/event/nba-lal-den-2026-12-19",
+      "volume_24h": 182815.211955,
+      "volume_total": 186246.850133,
+      "liquidity": 117262.64162856,
+      "yes_price": 0.355,
+      "leader": {
+        "name": "Nuggets",
+        "price": 0.645
+      },
+      "end_date": "2026-12-20T02:00:00Z",
+      "outcomes": [
+        "Lakers",
+        "Nuggets"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Will FC Augsburg win on 2026-12-19?",
+      "url": "https://polymarket.com/event/bun-aug-scp-2026-12-19",
+      "volume_24h": 177487.865632,
+      "volume_total": 179384.478894,
+      "liquidity": 244993.28048107,
+      "yes_price": 0.645,
+      "leader": {
+        "name": "Yes",
+        "price": 0.645
+      },
+      "end_date": "2026-12-19T14:30:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Guangdong Southern Tigers vs. Beijing Royal Fighters",
+      "url": "https://polymarket.com/event/bkcba-gua-bei2-2026-12-19",
+      "volume_24h": 154830.803917,
+      "volume_total": 154840.281527,
+      "liquidity": 189698.98544,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Guangdong Southern Tigers",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-26T11:35:00Z",
+      "outcomes": [
+        "Guangdong Southern Tigers",
+        "Beijing Royal Fighters"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "Spread: FC Barcelona (-2.5)",
+      "url": "https://polymarket.com/event/lal-bar-rso-2026-12-19-more-markets",
+      "volume_24h": 150774.169876,
+      "volume_total": 151566.191392,
+      "liquidity": 170184.43390082,
+      "yes_price": 0.495,
+      "leader": {
+        "name": "Real Sociedad de Fútbol",
+        "price": 0.505
+      },
+      "end_date": "2026-12-19T20:00:00Z",
+      "outcomes": [
+        "FC Barcelona",
+        "Real Sociedad de Fútbol"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will the price of Bitcoin be above $46,000 on December 19?",
+      "url": "https://polymarket.com/event/bitcoin-above-on-december-19-2026",
+      "volume_24h": 149545.796439,
+      "volume_total": 189860.542596,
+      "liquidity": 32810.73444,
+      "yes_price": 0.986,
+      "leader": {
+        "name": "Yes",
+        "price": 0.986
+      },
+      "end_date": "2026-12-19T17:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "Boise State vs. Texas",
+      "url": "https://polymarket.com/event/cfb-boise-tx-2026-12-19",
+      "volume_24h": 139250.813784,
+      "volume_total": 149394.314895,
+      "liquidity": 226899.32770167,
+      "yes_price": 0.125,
+      "leader": {
+        "name": "Texas",
+        "price": 0.875
+      },
+      "end_date": "2026-12-19T20:30:00Z",
+      "outcomes": [
+        "Boise State",
+        "Texas"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Will Sevilla FC win on 2026-12-19?",
+      "url": "https://polymarket.com/event/lal-sev-rrc-2026-12-19",
+      "volume_24h": 136724.253119,
+      "volume_total": 137916.281099,
+      "liquidity": 229343.2197,
+      "yes_price": 0.955,
+      "leader": {
+        "name": "Yes",
+        "price": 0.955
+      },
+      "end_date": "2026-12-19T13:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}
