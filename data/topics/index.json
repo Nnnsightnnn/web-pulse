@@ -19,10 +19,10 @@
       ],
       "signal": 2.192,
       "url": "https://news.ycombinator.com/item?id=50972876",
-      "summary": "DeepSeek-V4.1-Flash-1214 is a new open-weights model from DeepSeek, released under the MIT license, with about 763B parameters and a recommended 1M-token context window.",
-      "why_now": "It was posted to Hugging Face and reached the Hacker News front page, with self-reported agentic benchmark gains over the earlier 1017 release.",
-      "researched_at": "2026-12-15T07:35:30.340Z",
-      "needs_research": true
+      "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded open-weights model from DeepSeek, licensed under MIT, with 763B parameters and a 1M-token context window.",
+      "why_now": "It is an update to the V4.1-Flash line that the model page says cuts tool-call round trips, and it has already drawn third-party hosted and modified variants, including an uncensored one discussed on Hacker News.",
+      "researched_at": "2026-12-20T07:35:35.001Z",
+      "needs_research": false
     },
     {
       "id": "avengers-doomsday",
@@ -70,26 +70,6 @@
       "needs_research": false
     },
     {
-      "id": "storm-diane-waves",
-      "name": "storm diane waves",
-      "aliases": [
-        "storm diane waves"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok",
       "name": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "aliases": [
@@ -107,7 +87,27 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
+    },
+    {
+      "id": "storm-diane-waves",
+      "name": "storm diane waves",
+      "aliases": [
+        "storm diane waves"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
     },
     {
       "id": "dune-part-three",
@@ -124,10 +124,10 @@
       ],
       "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
+      "needs_research": false
     },
     {
       "id": "snow-storm-weather-forecast",
@@ -170,26 +170,6 @@
       "needs_research": false
     },
     {
-      "id": "going-postal",
-      "name": "Going postal",
-      "aliases": [
-        "Going postal"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Going_postal",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "danny-ramirez",
       "name": "danny ramirez",
       "aliases": [
@@ -204,6 +184,26 @@
       ],
       "signal": 0.267,
       "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "going-postal",
+      "name": "Going postal",
+      "aliases": [
+        "Going postal"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Going_postal",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2771,10 +2771,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "deepseek-ai-deepseek-v4-1-flash-1214",
-    "storm-diane-waves",
-    "cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok",
-    "dune-part-three"
-  ]
+  "research_queue": []
 }

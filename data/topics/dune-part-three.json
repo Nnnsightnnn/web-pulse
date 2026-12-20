@@ -77,7 +77,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+    "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+    "background": [
+      "Wikipedia lists a worldwide box office of 92.4 million dollars as of December 20, on a reported budget of 250 to 270 million. It describes the film as a free adaptation inspired by Dune Messiah.",
+      "GeeksLands, citing Variety and Deadline, reports that previews in Beijing, Shanghai, Guangzhou and Shenzhen were cancelled and refunded, and that cinemas were told by the regulator. Deadline links this to a costume designer's comment comparing Paul's robe to the Dalai Lama's clothing. That link is Deadline's attribution, not an official statement.",
+      "Yicai reported on December 17 that Dune: Part Three would follow Avengers: Doomsday in China on December 31. Authorities have not said whether that date holds."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+        "title": "Dune: Part Three, Wikipedia",
+        "fetched_at": "2026-12-20T07:35:34Z"
+      },
+      {
+        "url": "https://geekslands.fr/dune-3-chine-avant-premieres-annulees-dalai-lama/",
+        "title": "GeeksLands on cancelled China previews",
+        "fetched_at": "2026-12-20T07:35:34Z"
+      },
+      {
+        "url": "https://www.yicaiglobal.com/news/hollywood-steps-up-china-push-with-avengers-dune-releases-as-market-gains-importance",
+        "title": "Yicai Global on Hollywood China releases",
+        "fetched_at": "2026-12-20T07:35:34Z"
+      }
+    ],
+    "researched_at": "2026-12-20T07:35:35.057Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
