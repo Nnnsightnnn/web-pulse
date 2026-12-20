@@ -5,9 +5,9 @@
     "Counter-Strike 2"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-18",
-  "days_seen": 5,
-  "phase": "fading",
+  "last_seen": "2026-12-20",
+  "days_seen": 6,
+  "phase": "climbing",
   "sources_seen": [
     "polymarket",
     "steam"
@@ -164,6 +164,37 @@
           "title": "Counter-Strike: Chinggis Warriors vs TYLOO (BO1) - eXTREMESLAND Stage 2 Group A",
           "url": "https://polymarket.com/event/cs2-cw-tyloo-2026-12-18",
           "rank": 20,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "signal": 1.1583333333333332,
+      "items": [
+        {
+          "source": "steam",
+          "title": "Counter-Strike 2",
+          "url": "https://store.steampowered.com/app/730",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+          "url": "https://polymarket.com/event/cs2-fly-bcg-2026-12-20",
+          "rank": 3,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Counter-Strike: TYLOO vs 100RA (BO3) - eXTREMESLAND Stage 2 Playoffs",
+          "url": "https://polymarket.com/event/cs2-tyloo-100ra-2026-12-19",
+          "rank": 16,
           "movement": "new"
         }
       ]

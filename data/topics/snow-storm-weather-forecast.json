@@ -1,0 +1,35 @@
+{
+  "id": "snow-storm-weather-forecast",
+  "name": "snow storm weather forecast",
+  "aliases": [
+    "snow storm weather forecast"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "snow storm weather forecast",
+          "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

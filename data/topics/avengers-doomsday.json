@@ -6,8 +6,8 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-19",
-  "days_seen": 15,
+  "last_seen": "2026-12-20",
+  "days_seen": 16,
   "phase": "holding",
   "sources_seen": [
     "google-trends",
@@ -404,6 +404,38 @@
           "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
           "rank": 12,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "google-trends",
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 1.9736263736263735,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "google-trends",
+          "title": "avengers doomsday day 3 collections",
+          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+          "rank": 7,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+          "url": "https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026",
+          "rank": 13,
+          "movement": "new"
         }
       ]
     }

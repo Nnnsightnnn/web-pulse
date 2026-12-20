@@ -1,0 +1,35 @@
+{
+  "id": "tabby-stoecker",
+  "name": "Tabby Stoecker",
+  "aliases": [
+    "Tabby Stoecker"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Tabby Stoecker",
+          "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
+          "rank": 9,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

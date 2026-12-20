@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:26:23.263Z",
-  "lede": "Two stories landed fresh overnight: Meta's Muse Glimmer 1.5 debuted at once on Hacker News (631 points) and Hugging Face, and a Hacker News post on triaging Anna's Archive torrents drew 1,295 points as that shutdown story climbs into its third day. Avengers: Doomsday holds Wikipedia's top spot for a 15th day with 1,372,452 views, now with spoiler talk on YouTube and cast bets on Polymarket. Bournemouth against Coventry led Google Trends across Britain, India and America.",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:15:44.219Z",
+  "lede": "DeepSeek's V4.1 Flash model was the day's freshest crossover: new at number one on Hacker News, and holding the top of Hugging Face's trending list for a sixth day. Avengers: Doomsday, now 16 days into its run, drew 1,142,950 Wikipedia views, about three and a half times Dune: Part Three in second, as Polymarket bettors weighed its opening weekend. Counter-Strike 2 led Steam with 1,320,202 players while two eXTREMESLAND playoff matches drew fresh Polymarket volume.",
   "throughlines": [
     {
-      "title": "Muse Glimmer 1.5",
-      "gist": "New today: the Muse Glimmer 1.5 model hit Hacker News and Hugging Face together, where an unsloth GGUF build already has 134,024 downloads.",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "gist": "An MIT-licensed open-weights model of about 763B parameters, new on Hacker News today after six days at the top of Hugging Face, with quantized and uncensored community variants trailing it in the top 20.",
       "sources": [
         "hackernews",
         "huggingface"
       ],
-      "url": "https://news.ycombinator.com/item?id=50957517",
+      "url": "https://news.ycombinator.com/item?id=50972876",
       "kind": "cluster",
-      "topic_id": "muse-glimmer-1-5",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-19",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#muse-glimmer-1-5"
-    },
-    {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "gist": "Day three and climbing: after Anna's Archive said on December 16 it is probably shutting down, Hacker News is busy with efforts to keep its torrents seeded.",
-      "sources": [
-        "hackernews",
-        "wikipedia"
-      ],
-      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-      "kind": "cluster",
-      "topic_id": "the-end-of-anna-s-archive",
+      "topic_id": "deepseek-ai-deepseek-v4-1-flash-1214",
       "phase": "climbing",
-      "days_seen": 3,
-      "first_seen": "2026-12-17",
-      "why": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-end-of-anna-s-archive"
+      "days_seen": 2,
+      "first_seen": "2026-12-15",
+      "why": "DeepSeek-V4.1-Flash-1214 is a new open-weights model from DeepSeek, released under the MIT license, with about 763B parameters and a recommended 1M-token context window.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#deepseek-ai-deepseek-v4-1-flash-1214"
     },
     {
       "title": "Avengers: Doomsday",
-      "gist": "Holding for 15 days: the Russo brothers' Avengers sequel is now in theaters, and the conversation has moved to spoilers and Polymarket bets on who appears and who dies.",
+      "gist": "Marvel's Russo-directed Endgame sequel has held first on Wikipedia for 15 days, and Polymarket now prices about an 86% chance of 2026's best domestic opening weekend but only about 1% for a $400M one.",
       "sources": [
+        "google-trends",
         "polymarket",
-        "wikipedia",
-        "youtube"
+        "wikipedia"
       ],
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "kind": "cluster",
       "topic_id": "avengers-doomsday",
       "phase": "holding",
-      "days_seen": 15,
+      "days_seen": 16,
       "first_seen": "2026-11-24",
       "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+    },
+    {
+      "title": "Counter-Strike 2",
+      "gist": "Valve's free-to-play shooter held first on Steam at 1,320,202 players, while two eXTREMESLAND Stage 2 playoff matches, FlyQuest vs BC.Game and TYLOO vs 100RA, are new on Polymarket today.",
+      "sources": [
+        "polymarket",
+        "steam"
+      ],
+      "url": "https://store.steampowered.com/app/730",
+      "kind": "cluster",
+      "topic_id": "counter-strike-2",
+      "phase": "climbing",
+      "days_seen": 6,
+      "first_seen": "2026-11-28",
+      "why": "Counter-Strike 2 is Valve's free-to-play tactical shooter, built on the Source 2 engine and offered as a free upgrade to CS:GO.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
     }
   ],
-  "strength": 93,
+  "strength": 69,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

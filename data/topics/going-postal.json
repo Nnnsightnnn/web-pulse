@@ -1,0 +1,35 @@
+{
+  "id": "going-postal",
+  "name": "Going postal",
+  "aliases": [
+    "Going postal"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Going postal",
+          "url": "https://en.wikipedia.org/wiki/Going_postal",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -6,9 +6,9 @@
     "DeepSeek-v4.1-Flash-1214"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-20",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "hackernews",
     "huggingface"
@@ -37,6 +37,44 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 2.1920546558704457,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://news.ycombinator.com/item?id=50972876",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "rank": 13,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "rank": 16,
+          "movement": "holding"
+        }
+      ]
     }
   ],
   "explainer": {
@@ -58,5 +96,5 @@
     "engine": "ai"
   },
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }
