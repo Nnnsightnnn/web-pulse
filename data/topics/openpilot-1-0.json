@@ -65,29 +65,53 @@
     }
   ],
   "explainer": {
-    "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
-    "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
+    "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, where a single end-to-end model controls steering, gas and brakes.",
+    "why_now": "comma has just published the 1.0 release, which arrives ten years after the project's 0.1 alpha. Tonight's feed items under this topic, a programming meme and a small Hugging Face model, do not appear to be about it.",
     "background": [
-      "According to comma.ai, the driving model is learned end-to-end from 10 million minutes of human driving, and a vision-based driver monitoring system includes sleep detection that runs even when openpilot is not engaged.",
-      "The project reports support for 335 cars from 26 brands, 102 releases, 972 contributors and over 420 million miles driven, with a device that installs in about 5 minutes. These figures are the company's own.",
-      "On Hacker News, owners praised reduced fatigue, while others called it closer to a very good adaptive cruise control, complained that driver monitoring is overly sensitive, and argued over how to read crash statistics given the limited mileage."
+      "According to comma's own release page, the driving model was learned end to end from 10 million minutes of human driving. The release also includes vision-based driver monitoring, with sleep detection that stays on even when openpilot is not engaged.",
+      "The page lists support for 335 cars from 26 brands and says the project has 102 releases, more than 420 million miles driven and 972 contributors. These figures are comma's own claims. The only stated constraint is that hands-free driving requires an attentive driver."
     ],
     "sources": [
       {
         "url": "https://blog.comma.ai/openpilot1.0/",
         "title": "openpilot 1.0 (comma.ai blog)",
-        "fetched_at": "2026-12-16T07:35:18Z"
+        "fetched_at": "2026-12-21T07:35:37Z"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=50909348",
-        "title": "OpenPilot 1.0 (Hacker News)",
-        "fetched_at": "2026-12-16T07:35:18Z"
+        "url": "https://lemmy.world/post/55950746",
+        "title": "There's no place like 127.0.0.1 (Lemmy)",
+        "fetched_at": "2026-12-21T07:35:37Z"
       }
     ],
-    "researched_at": "2026-12-16T07:35:18.650Z",
-    "phase_at_research": "new",
+    "researched_at": "2026-12-21T07:35:37.614Z",
+    "phase_at_research": "climbing",
     "engine": "ai"
   },
-  "explainer_history": [],
-  "needs_research": true
+  "explainer_history": [
+    {
+      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
+      "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
+      "background": [
+        "According to comma.ai, the driving model is learned end-to-end from 10 million minutes of human driving, and a vision-based driver monitoring system includes sleep detection that runs even when openpilot is not engaged.",
+        "The project reports support for 335 cars from 26 brands, 102 releases, 972 contributors and over 420 million miles driven, with a device that installs in about 5 minutes. These figures are the company's own.",
+        "On Hacker News, owners praised reduced fatigue, while others called it closer to a very good adaptive cruise control, complained that driver monitoring is overly sensitive, and argued over how to read crash statistics given the limited mileage."
+      ],
+      "sources": [
+        {
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "title": "openpilot 1.0 (comma.ai blog)",
+          "fetched_at": "2026-12-16T07:35:18Z"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50909348",
+          "title": "OpenPilot 1.0 (Hacker News)",
+          "fetched_at": "2026-12-16T07:35:18Z"
+        }
+      ],
+      "researched_at": "2026-12-16T07:35:18.650Z",
+      "phase_at_research": "new",
+      "engine": "ai"
+    }
+  ],
+  "needs_research": false
 }

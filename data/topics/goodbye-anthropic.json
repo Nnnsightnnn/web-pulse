@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A personal blog post dated December 20, 2026 in which a long-time paying Anthropic customer announces they are cancelling their Claude subscriptions and deleting the app.",
+    "why_now": "The post reached the top of Hacker News, where the thread (over 1,100 points and 570 comments when read) turned into a debate about Anthropic's reported decision to restrict access to its most capable internal models.",
+    "background": [
+      "The author, who writes under the name verne, says they have paid Anthropic since March 2024 and have spent $5,945.90 in total. They say a recent Anthropic announcement, which they link but do not describe, pushed them to leave, and that they object to a company deciding what users may talk or think about.",
+      "The Hacker News discussion is mixed. Some commenters defend restricting access, citing cyber, biological and alignment risks. Others call it an unjustified concentration of power or suspect regulatory capture, and some doubt the company's claims about its models. Commenters' views are opinion, and the underlying announcement was not read directly for this note."
+    ],
+    "sources": [
+      {
+        "url": "https://verne.sh/goodbye-anthropic/",
+        "title": "Goodbye, Anthropic (verne.sh)",
+        "fetched_at": "2026-12-21T07:35:37Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50983207",
+        "title": "Goodbye, Anthropic (Hacker News thread)",
+        "fetched_at": "2026-12-21T07:35:37Z"
+      }
+    ],
+    "researched_at": "2026-12-21T07:35:37.558Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

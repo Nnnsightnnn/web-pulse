@@ -44,7 +44,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "goodbye-anthropic",
@@ -61,10 +61,10 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50983207",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A personal blog post dated December 20, 2026 in which a long-time paying Anthropic customer announces they are cancelling their Claude subscriptions and deleting the app.",
+      "why_now": "The post reached the top of Hacker News, where the thread (over 1,100 points and 570 comments when read) turned into a debate about Anthropic's reported decision to restrict access to its most capable internal models.",
+      "researched_at": "2026-12-21T07:35:37.558Z",
+      "needs_research": false
     },
     {
       "id": "openpilot-1-0",
@@ -84,10 +84,30 @@
       ],
       "signal": 0.542,
       "url": "https://lemmy.world/post/55950746",
-      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
-      "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
-      "researched_at": "2026-12-16T07:35:18.650Z",
-      "needs_research": true
+      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, where a single end-to-end model controls steering, gas and brakes.",
+      "why_now": "comma has just published the 1.0 release, which arrives ten years after the project's 0.1 alpha. Tonight's feed items under this topic, a programming meme and a small Hugging Face model, do not appear to be about it.",
+      "researched_at": "2026-12-21T07:35:37.614Z",
+      "needs_research": false
+    },
+    {
+      "id": "anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b",
+      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "aliases": [
+        "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
     },
     {
       "id": "dune-part-three",
@@ -127,13 +147,13 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
-      "id": "anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b",
-      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "id": "ey-study-58-employees-say-checking-the-output-of-ai-agents-t",
+      "name": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "aliases": [
-        "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+        "EY study: 58% employees say checking the output of AI agents takes more effort"
       ],
       "phase": "new",
       "first_seen": "2026-12-21",
@@ -142,8 +162,8 @@
       "sources_seen": [
         "hackernews"
       ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50983657",
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50984235",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -184,26 +204,6 @@
       ],
       "signal": 0.267,
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ey-study-58-employees-say-checking-the-output-of-ai-agents-t",
-      "name": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "aliases": [
-        "EY study: 58% employees say checking the output of AI agents takes more effort"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50984235",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2565,10 +2565,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "frankie-valli",
-    "goodbye-anthropic",
-    "openpilot-1-0",
-    "lance-henriksen"
-  ]
+  "research_queue": []
 }
