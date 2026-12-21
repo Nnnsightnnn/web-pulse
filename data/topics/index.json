@@ -1,7 +1,335 @@
 {
-  "generated_at": "2026-12-20T06:15:44.219Z",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T06:15:41.253Z",
+  "date": "2026-12-21",
   "topics": [
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
+      "days_seen": 17,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 1.973,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": false
+    },
+    {
+      "id": "frankie-valli",
+      "name": "frankie valli",
+      "aliases": [
+        "frankie valli"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "goodbye-anthropic",
+      "name": "Goodbye, Anthropic",
+      "aliases": [
+        "Goodbye, Anthropic"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=50983207",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "openpilot-1-0",
+      "name": "OpenPilot 1.0",
+      "aliases": [
+        "OpenPilot 1.0",
+        "\"There's no place like 127.0.0.1\""
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "days_seen": 2,
+      "sources_seen": [
+        "hackernews",
+        "huggingface",
+        "lemmy"
+      ],
+      "signal": 0.542,
+      "url": "https://lemmy.world/post/55950746",
+      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
+      "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
+      "researched_at": "2026-12-16T07:35:18.650Z",
+      "needs_research": true
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
+      "needs_research": false
+    },
+    {
+      "id": "lance-henriksen",
+      "name": "lance henriksen",
+      "aliases": [
+        "lance henriksen"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b",
+      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "aliases": [
+        "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "going-postal",
+      "name": "Going postal",
+      "aliases": [
+        "Going postal"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Going_postal",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "sean-dyche",
+      "name": "sean dyche",
+      "aliases": [
+        "sean dyche"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ey-study-58-employees-say-checking-the-output-of-ai-agents-t",
+      "name": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "aliases": [
+        "EY study: 58% employees say checking the output of AI agents takes more effort"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50984235",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-secret-wars",
+      "name": "Avengers: Secret Wars",
+      "aliases": [
+        "Avengers: Secret Wars"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "killing-of-jonbene-t-ramsey",
+      "name": "Killing of JonBenét Ramsey",
+      "aliases": [
+        "Killing of JonBenét Ramsey"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-21",
+      "days_seen": 11,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-21",
+      "days_seen": 28,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "luigi-mangione",
+      "name": "Luigi Mangione",
+      "aliases": [
+        "Luigi Mangione"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tabby-stoecker",
+      "name": "Tabby Stoecker",
+      "aliases": [
+        "Tabby Stoecker"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxxx-beer",
+      "name": "XXXX (beer)",
+      "aliases": [
+        "XXXX (beer)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "deepseek-ai-deepseek-v4-1-flash-1214",
       "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -9,7 +337,7 @@
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "DeepSeek-v4.1-Flash-1214"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-20",
       "days_seen": 2,
@@ -25,36 +353,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-20",
-      "days_seen": 16,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 1.974,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
-      "researched_at": "2026-12-18T07:35:21.606Z",
-      "needs_research": false
-    },
-    {
       "id": "counter-strike-2",
       "name": "Counter-Strike 2",
       "aliases": [
         "Counter-Strike 2"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-20",
       "days_seen": 6,
@@ -75,7 +379,7 @@
       "aliases": [
         "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -95,7 +399,7 @@
       "aliases": [
         "storm diane waves"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -110,32 +414,12 @@
       "needs_research": false
     },
     {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
-      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
-      "researched_at": "2026-12-20T07:35:35.057Z",
-      "needs_research": false
-    },
-    {
       "id": "snow-storm-weather-forecast",
       "name": "snow storm weather forecast",
       "aliases": [
         "snow storm weather forecast"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -155,7 +439,7 @@
       "aliases": [
         "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -175,7 +459,7 @@
       "aliases": [
         "danny ramirez"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -190,32 +474,12 @@
       "needs_research": false
     },
     {
-      "id": "going-postal",
-      "name": "Going postal",
-      "aliases": [
-        "Going postal"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Going_postal",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "the-rank-conjecture-of-birch-and-swinnerton-dyer-for-ellipti",
       "name": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "aliases": [
         "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -230,52 +494,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-secret-wars",
-      "name": "Avengers: Secret Wars",
-      "aliases": [
-        "Avengers: Secret Wars"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-20",
-      "days_seen": 10,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "smiths",
       "name": "smiths",
       "aliases": [
         "smiths"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -284,87 +508,6 @@
       ],
       "signal": 0.16,
       "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-20",
-      "days_seen": 27,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "luigi-mangione",
-      "name": "Luigi Mangione",
-      "aliases": [
-        "Luigi Mangione"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "tabby-stoecker",
-      "name": "Tabby Stoecker",
-      "aliases": [
-        "Tabby Stoecker"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxxx-beer",
-      "name": "XXXX (beer)",
-      "aliases": [
-        "XXXX (beer)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -846,7 +989,7 @@
       "aliases": [
         "shiloh jolie"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -866,7 +1009,7 @@
       "aliases": [
         "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -886,7 +1029,7 @@
       "aliases": [
         "Internet Friends"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -907,7 +1050,7 @@
       "aliases": [
         "Condemn Alpöge and Anthropic's anti-scientific behavior"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -927,7 +1070,7 @@
       "aliases": [
         "ny islanders vs colorado avalanche"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -947,7 +1090,7 @@
       "aliases": [
         "julia roberts"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -967,7 +1110,7 @@
       "aliases": [
         "t mobile outage"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -988,7 +1131,7 @@
         "Dageno AI 2.0",
         "own.page 2.0"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-17",
       "days_seen": 3,
@@ -1009,7 +1152,7 @@
       "aliases": [
         "Bucky Irving"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "days_seen": 1,
@@ -1083,27 +1226,6 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "openpilot-1-0",
-      "name": "OpenPilot 1.0",
-      "aliases": [
-        "OpenPilot 1.0"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "huggingface"
-      ],
-      "signal": 0.691,
-      "url": "https://news.ycombinator.com/item?id=50909348",
-      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
-      "why_now": "comma.ai published the 1.0 announcement, marking ten years since the first alpha, and it reached the top of Hacker News with several hundred comments.",
-      "researched_at": "2026-12-16T07:35:18.650Z",
       "needs_research": false
     },
     {
@@ -2441,335 +2563,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "meta-s-universal-brain-model-one-encoder-for-five-brain-devi",
-      "name": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "aliases": [
-        "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50832741",
-      "summary": "Meta's FAIR lab released the Universal Brain Model, a single model trained on 113,000 hours of brain recordings from five kinds of devices: EEG, MEG, intracranial EEG, fMRI and fNIRS.",
-      "why_now": "Meta published the model with an open code repository and a project blog, and the Hacker News post drew 187 points and 106 comments, with much of the discussion about privacy and what brain signals can really reveal.",
-      "researched_at": "2026-12-10T07:40:19.648Z",
-      "needs_research": false
-    },
-    {
-      "id": "primitive-accumulation",
-      "name": "Primitive accumulation",
-      "aliases": [
-        "Primitive accumulation"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
-      "summary": "Primitive accumulation is the Marxist term for the historical process that turned feudal and subsistence economies into capitalism by separating producers from their means of livelihood.",
-      "why_now": "The sources fetched do not say why the Wikipedia article is drawing attention today.",
-      "researched_at": "2026-12-09T07:40:09.333Z",
-      "needs_research": false
-    },
-    {
-      "id": "uk-universities-going-bust",
-      "name": "uk universities going bust",
-      "aliases": [
-        "uk universities going bust"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.com/news/articles/c9n70pm77246o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "what-s-actually-illegal-in-gta-6",
-      "name": "What's ACTUALLY Illegal in GTA 6?",
-      "aliases": [
-        "What's ACTUALLY Illegal in GTA 6?"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "youtube"
-      ],
-      "signal": 0.424,
-      "url": "https://www.estadao.com.br/tecmundo/voxel/quando-gta-6-sera-lancado-no-pc-movimentacao-na-steam-sugere-anuncio-no-the-game-awards-2026/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "camilo-santana",
-      "name": "camilo santana",
-      "aliases": [
-        "camilo santana"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "rip-frank-miller-gone-too-soon",
-      "name": "RIP Frank Miller, gone too soon. ",
-      "aliases": [
-        "RIP Frank Miller, gone too soon. ",
-        "Frank Miller"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
-      "days_seen": 3,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
-      "summary": "Frank Miller, the American comics writer and artist known for Sin City, died on December 6, 2026, at a hospital in New York City, aged 69.",
-      "why_now": "His death was reported on December 6 and obituaries ran on December 8, which sent readers to his Wikipedia page.",
-      "researched_at": "2026-12-10T07:40:19.750Z",
-      "needs_research": false
-    },
-    {
-      "id": "run-ios-27-as-an-app-on-android",
-      "name": "Run iOS 27 as an App on Android",
-      "aliases": [
-        "Run iOS 27 as an App on Android"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50833569",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "david-letterman",
-      "name": "david letterman",
-      "aliases": [
-        "david letterman"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-internet-needs-new-locks-don-t-let-nsa-pick-them",
-      "name": "The internet needs new locks. Don't let NSA pick them",
-      "aliases": [
-        "The internet needs new locks. Don't let NSA pick them"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50826306",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "alexandria-ocasio-cortez",
-      "name": "Alexandria Ocasio-Cortez",
-      "aliases": [
-        "Alexandria Ocasio-Cortez"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
-      "days_seen": 2,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lotto-results-national-lottery-results",
-      "name": "lotto results national lottery results",
-      "aliases": [
-        "lotto results national lottery results",
-        "national lottery lotto results"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-9-december-b3099921.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "godzilla-x-kong-supernova-official-teaser-trailer",
-      "name": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-      "aliases": [
-        "Godzilla x Kong: Supernova | Official Teaser Trailer"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.14,
-      "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ramayana-2026-film",
-      "name": "Ramayana (2026 film)",
-      "aliases": [
-        "Ramayana (2026 film)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "eetha",
-      "name": "Eetha",
-      "aliases": [
-        "Eetha"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Eetha",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "maatrubhumi-may-war-rest-in-peace",
-      "name": "Maatrubhumi: May War Rest in Peace",
-      "aliases": [
-        "Maatrubhumi: May War Rest in Peace"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-      "summary": "Maatrubhumi: May War Rest in Peace is a Hindi war film starring Salman Khan, loosely based on the 2020 India-China clash in the Galwan Valley, released in theatres on December 4, 2026.",
-      "why_now": "It opened this week to mixed reviews and a modest first day, after a long history of title changes, reshoots and delays.",
-      "researched_at": "2026-12-06T07:40:31.255Z",
-      "needs_research": false
-    },
-    {
-      "id": "max-purcell",
-      "name": "max purcell",
-      "aliases": [
-        "max purcell"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "polymarket"
-      ],
-      "signal": 0.064,
-      "url": "https://decrypt.co/predict/nonthaburi-3-filip-peliwo-vs-pawit-sornlaksup--pwmkv",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "frankie-valli",
+    "goodbye-anthropic",
+    "openpilot-1-0",
+    "lance-henriksen"
+  ]
 }

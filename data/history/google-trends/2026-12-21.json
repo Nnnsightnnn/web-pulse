@@ -1,0 +1,368 @@
+{
+  "source": "google-trends",
+  "label": "Google Trends — trending searches",
+  "fetched_at": "2026-12-21T06:15:40.337Z",
+  "countries": [
+    "US",
+    "GB",
+    "IN",
+    "JP",
+    "BR",
+    "DE"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "frankie valli",
+      "geos": [
+        "BR",
+        "DE",
+        "GB"
+      ],
+      "traffic_estimate": 5600,
+      "news_title": "Four Seasons singer Frankie Valli has died aged 92",
+      "news_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+      "news_source": "BBC",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "lance henriksen",
+      "geos": [
+        "BR",
+        "GB"
+      ],
+      "traffic_estimate": 2500,
+      "news_title": "Lance Henriksen: a life in pictures",
+      "news_url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
+      "news_source": "The Guardian",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "sean dyche",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 10000,
+      "news_title": "Gary O'Neil: Ipswich sack manager after just six months in charge",
+      "news_url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+      "news_source": "BBC",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "競馬騎手",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 10000,
+      "news_title": "朝日杯フューチュリティステークス",
+      "news_url": "https://www.jra.go.jp/datafile/seiseki/g1/afs/result/afs2026.html",
+      "news_source": "JRA日本中央競馬会",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "キャリントン井上尚弥",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 5000,
+      "news_title": "ボクシング井上尚弥選手 5階級制覇へ 来年3月フェザー級世界戦",
+      "news_url": "https://news.web.nhk/newsweb/na/nd-20261221de94906",
+      "news_source": "NHKニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "brad bird",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
+      "news_url": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/",
+      "news_source": "Forbes",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "தமிழ் நாடு",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "மேகதாது அணை கட்டுவதற்கான ஆய்வுக்கு அனுமதி; எதிர்ப்பு தெரிவித்து விவசாயிகள் போராட்டம் அறிவிப்பு",
+      "news_url": "https://www.dinamalar.com/news/premium-news/farmers-protest-against-permission-for-mekedatu-dam-survey/4409303",
+      "news_source": "Dinamalar",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "ウマ娘 プリティーダービー",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "『ウマ娘』サービス再開は予定通り12月23日見込み！万が一に備え「連携パスワード」と「既存のシリアルコード」を無効化する対応も（インサイド）",
+      "news_url": "https://news.yahoo.co.jp/articles/05fe2bb07fd7c2e649b120f6f3dcb46093b350c1",
+      "news_source": "Yahoo!ニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "starship flight",
+      "geos": [
+        "DE"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "Live updates: SpaceX aborts Starship megarocket launch attempt due to ‘groundside issue’",
+      "news_url": "https://www.cnn.com/2026/12/20/science/live-news/spacex-starship-flight-16-launch",
+      "news_source": "CNN",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "nz vs aus",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Australia v New Zealand: second men’s Test, day five – live",
+      "news_url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+      "news_source": "The Guardian",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 11,
+      "title": "andrew scott",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Andrew Scott & Olivia Colman’s New R-Rated Drama Removed From 768 Theaters",
+      "news_url": "https://screenrant.com/elsinore-box-office-theater-removal-week-5/",
+      "news_source": "ScreenRant",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "上田竜也",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "堂本光一から「お前２度と俺のステージに立つな」と激怒された後輩が告白「100億％俺らが悪い」（日刊スポーツ）",
+      "news_url": "https://news.yahoo.co.jp/articles/2ba5106fabf46ccf40b37f58b0cdf33a81db0824",
+      "news_source": "Yahoo!ニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "latveria",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Avengers: Doomsday: The True Identities Of The Latverian Witches, Explained",
+      "news_url": "https://www.slashfilm.com/2351492/latverian-witches-identities-avengers-doomsday-explained/",
+      "news_source": "SlashFilm",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "pike",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Christa Pike’s sister reveals lasting injuries after botched execution",
+      "news_url": "https://www.newsnationnow.com/crime/christa-pike-sister-injuries-botched-execution-nerve-damage/",
+      "news_source": "NewsNation",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "내일 날씨",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "올해 ‘화이트 크리스마스’ 없다...주말 서울 영하 10도 한파",
+      "news_url": "https://www.chosun.com/national/transport-environment/2026/12/21/YPKIVUAAWND6XDCU3N6NT5OY64/",
+      "news_source": "조선일보",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "बिहार",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "बिहार में IPL टीम बनाने की तैयारी, वेदांता ग्रुप लगाएगा ₹1 लाख करोड़; युवाओं को मिलेंगे रोजगार के मौके",
+      "news_url": "https://navbharatlive.com/business/vedanta-group-investment-bihar-1-lakh-crore-ipl-team-kns18",
+      "news_source": "Navbharat Live",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "aus vs nz live",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Australia v New Zealand: second men’s Test, day five – live",
+      "news_url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+      "news_source": "The Guardian",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "miami heat x sacramento kings",
+      "geos": [
+        "BR"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "NBA Roundup: Giannis powers Miami, Wemby dominates in Spurs win",
+      "news_url": "https://www.eurohoops.net/en/nba-news/2053136/giannis-antetokounmpo-victor-wembanyama-nba-european-full-recap/",
+      "news_source": "Eurohoops",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "andreas gassen",
+      "geos": [
+        "DE"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "„Riesenangebot an Terminen“ – Kassenärzte-Chef fordert mehr Verbindlichkeit von Patienten",
+      "news_url": "https://www.welt.de/politik/deutschland/article6b289a1db95cbfb855ace0d1/arzt-wartezeiten-riesenangebot-an-terminen-kassenaerzte-chef-fordert-mehr-verbindlichkeit-von-patienten.html",
+      "news_source": "WELT",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "namor",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "‘Avengers: Doomsday’: There’s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm",
+      "news_url": "https://www.imdb.com/news/ni66161142/?ref_=nwc_art_perm",
+      "news_source": "IMDb",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "jeremiah fears",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "Spurs Pelicans Basketball",
+      "news_url": "https://www.corsicanadailysun.com/sports/national_sports/spurs-pelicans-basketball/image_12abacc2-17c0-5d30-9385-42d8426d60b6.html",
+      "news_source": "Corsicana Daily Sun",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "janelle brown",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "‘Sister Wives’: Janelle Brown Says She Didn’t Tell Ex Kody About Event Honoring Their Late Son Garrison",
+      "news_url": "https://people.com/sister-wives-janelle-brown-didnt-tell-kody-brown-event-late-son-12393573",
+      "news_source": "People.com",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "pge power outage",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "Power outage affects several PG&E customers in San Francisco",
+      "news_url": "https://www.nbcbayarea.com/news/local/power-outage-san-francisco-pge/4193824/",
+      "news_source": "NBC Bay Area",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "saniyah hall",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "Cameras Catch Saniyah Hall Taunting Hannah Hidalgo With Too Small Celly in Heated Clash at Players Era Showcase",
+      "news_url": "https://sports.yahoo.com/womens-college-basketball/articles/cameras-catch-saniyah-hall-taunting-133433618.html",
+      "news_source": "Yahoo Sports",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "marvel avengers doomsday movie",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 200,
+      "news_title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+      "news_url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+      "news_source": "The Guardian",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

@@ -6,8 +6,8 @@
     "XXX (film series)"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-20",
-  "days_seen": 27,
+  "last_seen": "2026-12-21",
+  "days_seen": 28,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -449,6 +449,22 @@
           "url": "https://en.wikipedia.org/wiki/.xxx",
           "rank": 6,
           "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": ".xxx",
+          "url": "https://en.wikipedia.org/wiki/.xxx",
+          "rank": 6,
+          "movement": "holding"
         }
       ]
     }

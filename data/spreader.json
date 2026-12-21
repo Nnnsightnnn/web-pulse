@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T06:15:44.219Z",
-  "lede": "DeepSeek's V4.1 Flash model was the day's freshest crossover: new at number one on Hacker News, and holding the top of Hugging Face's trending list for a sixth day. Avengers: Doomsday, now 16 days into its run, drew 1,142,950 Wikipedia views, about three and a half times Dune: Part Three in second, as Polymarket bettors weighed its opening weekend. Counter-Strike 2 led Steam with 1,320,202 players while two eXTREMESLAND playoff matches drew fresh Polymarket volume.",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:15:41.253Z",
+  "lede": "Frankie Valli, the Four Seasons singer, has died aged 92, the BBC reports, and his name is new today in Google searches across Brazil, Germany and Britain. On Hacker News, a post titled \"Goodbye, Anthropic\" is new at number one with 947 points and 459 comments. Avengers: Doomsday still holds the top of Wikipedia with 1,142,950 views, about 3.5 times Dune: Part Three in second.",
   "throughlines": [
     {
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "gist": "An MIT-licensed open-weights model of about 763B parameters, new on Hacker News today after six days at the top of Hugging Face, with quantized and uncensored community variants trailing it in the top 20.",
+      "title": "\"There's no place like 127.0.0.1\"",
+      "gist": "A joke about localhost, the address a computer uses for itself, is new today at number two on Lemmy with 904 points in its programmer humor community.",
       "sources": [
-        "hackernews",
-        "huggingface"
+        "huggingface",
+        "lemmy"
       ],
-      "url": "https://news.ycombinator.com/item?id=50972876",
+      "url": "https://lemmy.world/post/55950746",
       "kind": "cluster",
-      "topic_id": "deepseek-ai-deepseek-v4-1-flash-1214",
+      "topic_id": "openpilot-1-0",
       "phase": "climbing",
       "days_seen": 2,
-      "first_seen": "2026-12-15",
-      "why": "DeepSeek-V4.1-Flash-1214 is a new open-weights model from DeepSeek, released under the MIT license, with about 763B parameters and a recommended 1M-token context window.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#deepseek-ai-deepseek-v4-1-flash-1214"
+      "first_seen": "2026-12-16",
+      "why": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openpilot-1-0"
     },
     {
       "title": "Avengers: Doomsday",
-      "gist": "Marvel's Russo-directed Endgame sequel has held first on Wikipedia for 15 days, and Polymarket now prices about an 86% chance of 2026's best domestic opening weekend but only about 1% for a $400M one.",
+      "gist": "Marvel's Endgame sequel opened in US cinemas on December 18 and has now been on the board for 17 days, yet Polymarket traders give it only about a 1% chance of being 2026's top-grossing film.",
       "sources": [
         "google-trends",
         "polymarket",
@@ -31,29 +31,22 @@
       "kind": "cluster",
       "topic_id": "avengers-doomsday",
       "phase": "holding",
-      "days_seen": 16,
+      "days_seen": 17,
       "first_seen": "2026-11-24",
       "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
     },
     {
-      "title": "Counter-Strike 2",
-      "gist": "Valve's free-to-play shooter held first on Steam at 1,320,202 players, while two eXTREMESLAND Stage 2 playoff matches, FlyQuest vs BC.Game and TYLOO vs 100RA, are new on Polymarket today.",
+      "title": "google/GNM",
+      "gist": "Google's open collection of parametric human models, meaning adjustable digital people, starts with the head and holds first on GitHub trending for a third day, with 1,240 stars today.",
       "sources": [
-        "polymarket",
-        "steam"
+        "github"
       ],
-      "url": "https://store.steampowered.com/app/730",
-      "kind": "cluster",
-      "topic_id": "counter-strike-2",
-      "phase": "climbing",
-      "days_seen": 6,
-      "first_seen": "2026-11-28",
-      "why": "Counter-Strike 2 is Valve's free-to-play tactical shooter, built on the Source 2 engine and offered as a free upgrade to CS:GO.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#counter-strike-2"
+      "url": "https://github.com/google/GNM",
+      "kind": "single"
     }
   ],
-  "strength": 69,
+  "strength": 57,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

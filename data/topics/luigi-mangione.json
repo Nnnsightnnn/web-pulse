@@ -5,9 +5,9 @@
     "Luigi Mangione"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-20",
-  "days_seen": 2,
-  "phase": "climbing",
+  "last_seen": "2026-12-21",
+  "days_seen": 3,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -41,6 +41,22 @@
           "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
           "rank": 7,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Luigi Mangione",
+          "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+          "rank": 7,
+          "movement": "holding"
         }
       ]
     }

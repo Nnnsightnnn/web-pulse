@@ -2,15 +2,17 @@
   "id": "openpilot-1-0",
   "name": "OpenPilot 1.0",
   "aliases": [
-    "OpenPilot 1.0"
+    "OpenPilot 1.0",
+    "\"There's no place like 127.0.0.1\""
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-21",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "hackernews",
-    "huggingface"
+    "huggingface",
+    "lemmy"
   ],
   "timeline": [
     {
@@ -34,6 +36,30 @@
           "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
           "rank": 11,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "huggingface",
+        "lemmy"
+      ],
+      "signal": 0.5416666666666666,
+      "items": [
+        {
+          "source": "lemmy",
+          "title": "\"There's no place like 127.0.0.1\"",
+          "url": "https://lemmy.world/post/55950746",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "SteelmanLabs/Dexter-1-0.8B",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "rank": 24,
+          "movement": "falling"
         }
       ]
     }
@@ -63,5 +89,5 @@
     "engine": "ai"
   },
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

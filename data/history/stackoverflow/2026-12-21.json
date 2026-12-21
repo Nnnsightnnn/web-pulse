@@ -1,0 +1,402 @@
+{
+  "source": "stackoverflow",
+  "label": "Stack Overflow — hot questions",
+  "fetched_at": "2026-12-21T06:15:40.398Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Transferring Data from Java to Python for Training ML Model",
+      "url": "https://stackoverflow.com/questions/80024037/transferring-data-from-java-to-python-for-training-ml-model",
+      "score": -2,
+      "answers": 0,
+      "views": 45,
+      "tags": [
+        "python",
+        "java",
+        "parquet"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "How can I safely pick randomly at a list to shuffle it into a new one?",
+      "url": "https://stackoverflow.com/questions/80024033/how-can-i-safely-pick-randomly-at-a-list-to-shuffle-it-into-a-new-one",
+      "score": 1,
+      "answers": 1,
+      "views": 102,
+      "tags": [
+        "c#",
+        "sorting"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "SQL Server BIGNIT conversion causes arithemetic overflow after migrating Oracle NUMBER columns",
+      "url": "https://stackoverflow.com/questions/80024025/sql-server-bignit-conversion-causes-arithemetic-overflow-after-migrating-oracle",
+      "score": -5,
+      "answers": 0,
+      "views": 70,
+      "tags": [
+        "sql-server"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Compute a five-minute baseline before each alarm",
+      "url": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm",
+      "score": -2,
+      "answers": 0,
+      "views": 41,
+      "tags": [
+        "sql",
+        "join",
+        "dolphindb"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+      "url": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic",
+      "score": 3,
+      "answers": 1,
+      "views": 57,
+      "tags": [
+        "postgresql"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "Why did my runtime always disconnects in colab with this RVC code?",
+      "url": "https://stackoverflow.com/questions/80024022/why-did-my-runtime-always-disconnects-in-colab-with-this-rvc-code",
+      "score": -7,
+      "answers": 0,
+      "views": 51,
+      "tags": [
+        "python",
+        "google-colaboratory"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "How to deserialize a JSON object with arbitrary property names for values with a chiefly uniform structure using Newtonsoft?",
+      "url": "https://stackoverflow.com/questions/80024002/how-to-deserialize-a-json-object-with-arbitrary-property-names-for-values-with-a",
+      "score": -2,
+      "answers": 2,
+      "views": 190,
+      "tags": [
+        "c#",
+        "json.net",
+        ".net-9.0"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "Why no reflection in clang?",
+      "url": "https://stackoverflow.com/questions/80024010/why-no-reflection-in-clang",
+      "score": -9,
+      "answers": 0,
+      "views": 253,
+      "tags": [
+        "c++",
+        "gcc",
+        "clang",
+        "clang++"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "sliderTextInput is not showing proper \"Choices\" numeric or text values when only 1 choice is present",
+      "url": "https://stackoverflow.com/questions/80023990/slidertextinput-is-not-showing-proper-choices-numeric-or-text-values-when-only",
+      "score": 0,
+      "answers": 0,
+      "views": 154,
+      "tags": [
+        "r",
+        "shiny",
+        "slider",
+        "reactive"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "\"Strings concatenated from constant expressions\" vs \"Strings computed by concatenation\" vs \"Strings that are the values of constant expressions\"",
+      "url": "https://stackoverflow.com/questions/80023917/strings-concatenated-from-constant-expressions-vs-strings-computed-by-concate",
+      "score": 0,
+      "answers": 3,
+      "views": 147,
+      "tags": [
+        "java",
+        "string",
+        "terminology",
+        "jls",
+        "constant-expression"
+      ],
+      "days_on": 2,
+      "prior_rank": 8,
+      "movement": "falling"
+    },
+    {
+      "rank": 11,
+      "title": "Why may a preprocessor directive be used in a function declaration?",
+      "url": "https://stackoverflow.com/questions/80023980/why-may-a-preprocessor-directive-be-used-in-a-function-declaration",
+      "score": 2,
+      "answers": 1,
+      "views": 149,
+      "tags": [
+        "c",
+        "c-preprocessor"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "How can i have a condition or function with javascript redirect to another page when met within google sites",
+      "url": "https://stackoverflow.com/questions/80023987/how-can-i-have-a-condition-or-function-with-javascript-redirect-to-another-page",
+      "score": -3,
+      "answers": 1,
+      "views": 119,
+      "tags": [
+        "javascript",
+        "google-sites"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Why does the Dart formatter behave differently on Ubuntu compared to Windows in VS Code?",
+      "url": "https://stackoverflow.com/questions/80024001/why-does-the-dart-formatter-behave-differently-on-ubuntu-compared-to-windows-in",
+      "score": 1,
+      "answers": 0,
+      "views": 90,
+      "tags": [
+        "flutter",
+        "dart",
+        "vs-code",
+        "ubuntu",
+        "formatting"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "Why does normalising a quaternion inside the solve_ivp right-hand side increase the attitude error?",
+      "url": "https://stackoverflow.com/questions/80023961/why-does-normalising-a-quaternion-inside-the-solve-ivp-right-hand-side-increase",
+      "score": -2,
+      "answers": 0,
+      "views": 129,
+      "tags": [
+        "python",
+        "scipy",
+        "ode",
+        "quaternions",
+        "numerical-integration"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "AmbiguousImplementationException on get_AllowedTymeds when use Copy&Paste in TextBox (.NET10 WPF)",
+      "url": "https://stackoverflow.com/questions/80023974/ambiguousimplementationexception-on-get-allowedtymeds-when-use-copypaste-in-tex",
+      "score": 1,
+      "answers": 1,
+      "views": 111,
+      "tags": [
+        "c#",
+        "wpf",
+        "copy-paste"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "How to create a summarized experiment from coldata and counts",
+      "url": "https://stackoverflow.com/questions/80023986/how-to-create-a-summarized-experiment-from-coldata-and-counts",
+      "score": 0,
+      "answers": 0,
+      "views": 94,
+      "tags": [
+        "r",
+        "bioconductor"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "How do I turn off logging in Hunchentoot on Common Lisp?",
+      "url": "https://stackoverflow.com/questions/80023988/how-do-i-turn-off-logging-in-hunchentoot-on-common-lisp",
+      "score": -3,
+      "answers": 0,
+      "views": 90,
+      "tags": [
+        "common-lisp",
+        "hunchentoot"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Two columns with grid to set images",
+      "url": "https://stackoverflow.com/questions/80023973/two-columns-with-grid-to-set-images",
+      "score": 2,
+      "answers": 1,
+      "views": 115,
+      "tags": [
+        "html",
+        "css",
+        "grid"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Automate running multiple Python scripts in order on Windows",
+      "url": "https://stackoverflow.com/questions/80023929/automate-running-multiple-python-scripts-in-order-on-windows",
+      "score": -4,
+      "answers": 1,
+      "views": 181,
+      "tags": [
+        "advice",
+        "python",
+        "windows",
+        "automation"
+      ],
+      "days_on": 2,
+      "prior_rank": 3,
+      "movement": "falling"
+    },
+    {
+      "rank": 20,
+      "title": "Window lose focus when opened after double tap event",
+      "url": "https://stackoverflow.com/questions/80023954/window-lose-focus-when-opened-after-double-tap-event",
+      "score": 1,
+      "answers": 2,
+      "views": 81,
+      "tags": [
+        "c#",
+        "winui-3"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Passing arguments to widgets in tkinter",
+      "url": "https://stackoverflow.com/questions/80023971/passing-arguments-to-widgets-in-tkinter",
+      "score": -5,
+      "answers": 0,
+      "views": 114,
+      "tags": [
+        "python",
+        "tkinter"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "In CsvHelper v34, can the writer omit writing the final newline",
+      "url": "https://stackoverflow.com/questions/80023873/in-csvhelper-v34-can-the-writer-omit-writing-the-final-newline",
+      "score": 3,
+      "answers": 1,
+      "views": 115,
+      "tags": [
+        "c#",
+        ".net",
+        "csvhelper",
+        "csvhelperv34"
+      ],
+      "days_on": 2,
+      "prior_rank": 18,
+      "movement": "falling"
+    },
+    {
+      "rank": 23,
+      "title": "How can I preserve UTM parameters and gclid through a form submit in JavaScript?",
+      "url": "https://stackoverflow.com/questions/80023927/how-can-i-preserve-utm-parameters-and-gclid-through-a-form-submit-in-javascript",
+      "score": -3,
+      "answers": 1,
+      "views": 99,
+      "tags": [
+        "javascript",
+        "session-storage"
+      ],
+      "days_on": 2,
+      "prior_rank": 5,
+      "movement": "falling"
+    },
+    {
+      "rank": 24,
+      "title": "How to execute program using the version (not default) lib in Ubuntu?",
+      "url": "https://stackoverflow.com/questions/80023955/how-to-execute-program-using-the-version-not-default-lib-in-ubuntu",
+      "score": -3,
+      "answers": 1,
+      "views": 85,
+      "tags": [
+        "ubuntu",
+        "ubuntu-22.04"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "passenger release for nginx 1.31.11",
+      "url": "https://stackoverflow.com/questions/80023940/passenger-release-for-nginx-1-31-11",
+      "score": -7,
+      "answers": 0,
+      "views": 79,
+      "tags": [
+        "nginx",
+        "passenger"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

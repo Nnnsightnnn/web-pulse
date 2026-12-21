@@ -1,0 +1,35 @@
+{
+  "id": "goodbye-anthropic",
+  "name": "Goodbye, Anthropic",
+  "aliases": [
+    "Goodbye, Anthropic"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Goodbye, Anthropic",
+          "url": "https://news.ycombinator.com/item?id=50983207",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

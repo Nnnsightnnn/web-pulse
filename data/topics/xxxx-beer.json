@@ -5,9 +5,9 @@
     "XXXX (beer)"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-21",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
           "rank": 10,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "XXXX (beer)",
+          "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+          "rank": 10,
+          "movement": "holding"
         }
       ]
     }

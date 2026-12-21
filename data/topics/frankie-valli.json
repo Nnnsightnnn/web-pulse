@@ -1,0 +1,35 @@
+{
+  "id": "frankie-valli",
+  "name": "frankie valli",
+  "aliases": [
+    "frankie valli"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "frankie valli",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}
