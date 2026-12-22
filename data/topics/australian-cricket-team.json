@@ -1,0 +1,35 @@
+{
+  "id": "australian-cricket-team",
+  "name": "australian cricket team",
+  "aliases": [
+    "australian cricket team"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "australian cricket team",
+          "url": "https://www.cricbuzz.com/cricket-news/141400/new-zealands-reluctant-rockstars-script-a-triumph-on-their-own-terms",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

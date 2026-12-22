@@ -1,0 +1,35 @@
+{
+  "id": "i-can-t-give-you-that-tokenizer",
+  "name": "\"I can't give you that tokenizer\"",
+  "aliases": [
+    "\"I can't give you that tokenizer\""
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "\"I can't give you that tokenizer\"",
+          "url": "https://news.ycombinator.com/item?id=50999227",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

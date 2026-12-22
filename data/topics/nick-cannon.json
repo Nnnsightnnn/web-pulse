@@ -1,0 +1,35 @@
+{
+  "id": "nick-cannon",
+  "name": "Nick Cannon",
+  "aliases": [
+    "Nick Cannon"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Nick Cannon",
+          "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+          "rank": 9,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

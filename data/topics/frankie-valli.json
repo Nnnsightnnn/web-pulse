@@ -2,14 +2,16 @@
   "id": "frankie-valli",
   "name": "frankie valli",
   "aliases": [
-    "frankie valli"
+    "frankie valli",
+    "Frankie Valli"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-22",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
-    "google-trends"
+    "google-trends",
+    "wikipedia"
   ],
   "timeline": [
     {
@@ -24,6 +26,22 @@
           "title": "frankie valli",
           "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
           "rank": 1,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Frankie Valli",
+          "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+          "rank": 2,
           "movement": "new"
         }
       ]

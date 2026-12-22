@@ -1,0 +1,394 @@
+{
+  "source": "stackoverflow",
+  "label": "Stack Overflow — hot questions",
+  "fetched_at": "2026-12-22T06:15:32.488Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "PolarDB for MySQL: EMBEDDING() fails with \"empty dashscope sk\" — how to configure loose_dashscope_sk?",
+      "url": "https://stackoverflow.com/questions/80024170/polardb-for-mysql-embedding-fails-with-empty-dashscope-sk-how-to-configur",
+      "score": -1,
+      "answers": 0,
+      "views": 58,
+      "tags": [
+        "mysql",
+        "polardb"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Can PolarDB binlogs be integrated with Flink?",
+      "url": "https://stackoverflow.com/questions/80024168/can-polardb-binlogs-be-integrated-with-flink",
+      "score": -1,
+      "answers": 0,
+      "views": 26,
+      "tags": [
+        "apache-flink",
+        "change-data-capture",
+        "polardb",
+        "binlog"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "SQL Server trigger produces different audit results after migrating MySQL row-level triggers",
+      "url": "https://stackoverflow.com/questions/80024161/sql-server-trigger-produces-different-audit-results-after-migrating-mysql-row-le",
+      "score": 2,
+      "answers": 0,
+      "views": 40,
+      "tags": [
+        "mysql",
+        "sql-server-2022"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "How to append 2 half blocks with different color with crossterm",
+      "url": "https://stackoverflow.com/questions/80024163/how-to-append-2-half-blocks-with-different-color-with-crossterm",
+      "score": 0,
+      "answers": 1,
+      "views": 74,
+      "tags": [
+        "rust",
+        "crossterm"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Rex | How to focus a new session created progromatically",
+      "url": "https://stackoverflow.com/questions/80024162/rex-how-to-focus-a-new-session-created-progromatically",
+      "score": -4,
+      "answers": 0,
+      "views": 34,
+      "tags": [
+        "lua",
+        "rex"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "0.0.0.0 or Tailscale/LAN?",
+      "url": "https://stackoverflow.com/questions/80024155/0-0-0-0-or-tailscale-lan",
+      "score": -6,
+      "answers": 0,
+      "views": 64,
+      "tags": [
+        "best-practices",
+        "server",
+        "lan",
+        "tailscale"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "yfinance is inconsistent with (yesterday's) OHLC data",
+      "url": "https://stackoverflow.com/questions/80024149/yfinance-is-inconsistent-with-yesterdays-ohlc-data",
+      "score": 1,
+      "answers": 0,
+      "views": 62,
+      "tags": [
+        "python",
+        "yfinance"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "Request counts over ten-minute windows stepped by one minute",
+      "url": "https://stackoverflow.com/questions/80024148/request-counts-over-ten-minute-windows-stepped-by-one-minute",
+      "score": -2,
+      "answers": 0,
+      "views": 25,
+      "tags": [
+        "group-by",
+        "rolling-computation",
+        "dolphindb"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "Monitored Memory Associated with GPU Retains Stale Value",
+      "url": "https://stackoverflow.com/questions/80024142/monitored-memory-associated-with-gpu-retains-stale-value",
+      "score": 0,
+      "answers": 0,
+      "views": 90,
+      "tags": [
+        "advice",
+        "linux",
+        "cuda",
+        "opencl",
+        "mmap"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "Why am I getting `401 Invalid OAuth access token. null` after setting up Claude with an apiKeyHelper that talks to the keychain?",
+      "url": "https://stackoverflow.com/questions/80024136/why-am-i-getting-401-invalid-oauth-access-token-null-after-setting-up-claude",
+      "score": 0,
+      "answers": 2,
+      "views": 136,
+      "tags": [
+        "keychain",
+        "claude"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "I forget HOW to code - can anyone help me?",
+      "url": "https://stackoverflow.com/questions/80024132/i-forget-how-to-code-can-anyone-help-me",
+      "score": -9,
+      "answers": 0,
+      "views": 228,
+      "tags": [
+        "advice"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Does Visual Studio have a XAML escaper?",
+      "url": "https://stackoverflow.com/questions/80024125/does-visual-studio-have-a-xaml-escaper",
+      "score": -8,
+      "answers": 0,
+      "views": 125,
+      "tags": [
+        "c#",
+        "wpf",
+        "visual-studio",
+        "xaml",
+        "visual-studio-2026"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "How to request Google Home Developer Console registration/access while it is \"not yet available for registration\"?",
+      "url": "https://stackoverflow.com/questions/80024131/how-to-request-google-home-developer-console-registration-access-while-it-is-no",
+      "score": -4,
+      "answers": 0,
+      "views": 66,
+      "tags": [
+        "android",
+        "google-smart-home"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "How to load reCAPTCHA script only after form focus in WordPress?",
+      "url": "https://stackoverflow.com/questions/80024044/how-to-load-recaptcha-script-only-after-form-focus-in-wordpress",
+      "score": -9,
+      "answers": 0,
+      "views": 215,
+      "tags": [
+        "javascript",
+        "wordpress",
+        "recaptcha",
+        "elementor",
+        "litespeed"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Recommendation for best way to use GitHub Copilot to generate code documentation for a .NET codebase",
+      "url": "https://stackoverflow.com/questions/80024090/recommendation-for-best-way-to-use-github-copilot-to-generate-code-documentation",
+      "score": -10,
+      "answers": 0,
+      "views": 144,
+      "tags": [
+        "best-practices",
+        "c#",
+        "github-copilot"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "How to add drag behavior on a scrollPane on JavaFX",
+      "url": "https://stackoverflow.com/questions/80024106/how-to-add-drag-behavior-on-a-scrollpane-on-javafx",
+      "score": 1,
+      "answers": 1,
+      "views": 133,
+      "tags": [
+        "java",
+        "javafx",
+        "scrollpane"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "How to work around Delphi 13 Smart Codeinsight Claude configuration bug that prevents using any Sonnet model newer than 4-6?",
+      "url": "https://stackoverflow.com/questions/80024119/how-to-work-around-delphi-13-smart-codeinsight-claude-configuration-bug-that-pre",
+      "score": -5,
+      "answers": 0,
+      "views": 100,
+      "tags": [
+        "delphi",
+        "claude"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "add a string in for loop beside each child",
+      "url": "https://stackoverflow.com/questions/80024111/add-a-string-in-for-loop-beside-each-child",
+      "score": -7,
+      "answers": 1,
+      "views": 233,
+      "tags": [
+        "python"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+      "url": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic",
+      "score": 2,
+      "answers": 4,
+      "views": 208,
+      "tags": [
+        "postgresql"
+      ],
+      "days_on": 2,
+      "prior_rank": 5,
+      "movement": "falling"
+    },
+    {
+      "rank": 20,
+      "title": "Transferring Data from Java to Python for Training ML Model",
+      "url": "https://stackoverflow.com/questions/80024037/transferring-data-from-java-to-python-for-training-ml-model",
+      "score": -10,
+      "answers": 0,
+      "views": 281,
+      "tags": [
+        "python",
+        "java",
+        "parquet"
+      ],
+      "days_on": 2,
+      "prior_rank": 1,
+      "movement": "falling"
+    },
+    {
+      "rank": 21,
+      "title": "Compute a five-minute baseline before each alarm",
+      "url": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm",
+      "score": -1,
+      "answers": 1,
+      "views": 133,
+      "tags": [
+        "join",
+        "dolphindb"
+      ],
+      "days_on": 2,
+      "prior_rank": 4,
+      "movement": "falling"
+    },
+    {
+      "rank": 22,
+      "title": "Simple property binding in a for loop",
+      "url": "https://stackoverflow.com/questions/80024091/simple-property-binding-in-a-for-loop",
+      "score": -6,
+      "answers": 0,
+      "views": 203,
+      "tags": [
+        "angular"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "There is an application for Linux and Windows called Audacious , its fast and very lightweight , how can i port it to Android",
+      "url": "https://stackoverflow.com/questions/80024086/there-is-an-application-for-linux-and-windows-called-audacious-its-fast-and-ve",
+      "score": -13,
+      "answers": 0,
+      "views": 195,
+      "tags": [
+        "linux"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "What is the difference between <Link prefetch=\"navigation\"> and <Link prefetch={true}> when using await navigation()?",
+      "url": "https://stackoverflow.com/questions/80024080/what-is-the-difference-between-link-prefetch-navigation-and-link-prefetch",
+      "score": 0,
+      "answers": 0,
+      "views": 144,
+      "tags": [
+        "next.js",
+        "app-router"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "How can I safely pick randomly at a list to shuffle it into a new one?",
+      "url": "https://stackoverflow.com/questions/80024033/how-can-i-safely-pick-randomly-at-a-list-to-shuffle-it-into-a-new-one",
+      "score": 2,
+      "answers": 2,
+      "views": 346,
+      "tags": [
+        "c#",
+        "sorting"
+      ],
+      "days_on": 2,
+      "prior_rank": 2,
+      "movement": "falling"
+    }
+  ]
+}

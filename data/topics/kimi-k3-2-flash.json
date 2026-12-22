@@ -1,0 +1,35 @@
+{
+  "id": "kimi-k3-2-flash",
+  "name": "Kimi K3.2 Flash",
+  "aliases": [
+    "Kimi K3.2 Flash"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Kimi K3.2 Flash",
+          "url": "https://news.ycombinator.com/item?id=51000756",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

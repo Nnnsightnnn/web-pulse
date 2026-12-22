@@ -1,0 +1,35 @@
+{
+  "id": "steelers-schedule",
+  "name": "steelers schedule",
+  "aliases": [
+    "steelers schedule"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "steelers schedule",
+          "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

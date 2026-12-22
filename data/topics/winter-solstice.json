@@ -1,0 +1,44 @@
+{
+  "id": "winter-solstice",
+  "name": "Winter solstice",
+  "aliases": [
+    "Winter solstice"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "mastodon-trending",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "mastodon-trending",
+        "wikipedia"
+      ],
+      "signal": 0.08695652173913043,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Winter solstice",
+          "url": "https://en.wikipedia.org/wiki/Winter_solstice",
+          "rank": 23,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "Wait is today Winter Solstice AND a full moon that's so. Witchy",
+          "url": "https://mastodon.social/@mcc/117826687468982883",
+          "rank": 23,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -2,14 +2,16 @@
   "id": "lance-henriksen",
   "name": "lance henriksen",
   "aliases": [
-    "lance henriksen"
+    "lance henriksen",
+    "Lance Henriksen"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-22",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
-    "google-trends"
+    "google-trends",
+    "wikipedia"
   ],
   "timeline": [
     {
@@ -24,6 +26,22 @@
           "title": "lance henriksen",
           "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
           "rank": 2,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Lance Henriksen",
+          "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+          "rank": 3,
           "movement": "new"
         }
       ]

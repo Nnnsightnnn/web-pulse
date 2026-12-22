@@ -1,29 +1,28 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T06:15:41.253Z",
-  "lede": "Frankie Valli, the Four Seasons singer, has died aged 92, the BBC reports, and his name is new today in Google searches across Brazil, Germany and Britain. On Hacker News, a post titled \"Goodbye, Anthropic\" is new at number one with 947 points and 459 comments. Avengers: Doomsday still holds the top of Wikipedia with 1,142,950 views, about 3.5 times Dune: Part Three in second.",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:15:33.508Z",
+  "lede": "The new arrival at the top of Hacker News is a post titled \"I can't give you that tokenizer\", with 1,533 points and 466 comments on its first day. The winter solstice is new today too, surfacing on both Wikipedia and Mastodon. The biggest crowd is still at the movies: Avengers: Doomsday holds first place on Wikipedia with 879,746 views, on its 18th day in our tracking. Frankie Valli's page is second, with 633,832.",
   "throughlines": [
     {
-      "title": "\"There's no place like 127.0.0.1\"",
-      "gist": "A joke about localhost, the address a computer uses for itself, is new today at number two on Lemmy with 904 points in its programmer humor community.",
+      "title": "Winter solstice",
+      "gist": "New today on two feeds at once: Wikipedia readers are looking up the solstice while Mastodon users post about marking it, one of them with an annual bonfire.",
       "sources": [
-        "huggingface",
-        "lemmy"
+        "mastodon-trending",
+        "wikipedia"
       ],
-      "url": "https://lemmy.world/post/55950746",
+      "url": "https://en.wikipedia.org/wiki/Winter_solstice",
       "kind": "cluster",
-      "topic_id": "openpilot-1-0",
-      "phase": "climbing",
-      "days_seen": 2,
-      "first_seen": "2026-12-16",
-      "why": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, which steers, accelerates and brakes using a single end-to-end driving model.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openpilot-1-0"
+      "topic_id": "winter-solstice",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-22",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#winter-solstice"
     },
     {
       "title": "Avengers: Doomsday",
-      "gist": "Marvel's Endgame sequel opened in US cinemas on December 18 and has now been on the board for 17 days, yet Polymarket traders give it only about a 1% chance of being 2026's top-grossing film.",
+      "gist": "Day 18 in our tracking and still Wikipedia's most-read page in this snapshot: the Russo brothers' sequel to Avengers: Endgame, with Robert Downey Jr. as Doctor Doom, opened in US cinemas on December 18.",
       "sources": [
-        "google-trends",
         "polymarket",
         "wikipedia"
       ],
@@ -31,22 +30,22 @@
       "kind": "cluster",
       "topic_id": "avengers-doomsday",
       "phase": "holding",
-      "days_seen": 17,
+      "days_seen": 18,
       "first_seen": "2026-11-24",
       "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
     },
     {
-      "title": "google/GNM",
-      "gist": "Google's open collection of parametric human models, meaning adjustable digital people, starts with the head and holds first on GitHub trending for a third day, with 1,240 stars today.",
+      "title": "sickn33/agentic-awesome-skills",
+      "gist": "A library of more than 3,899 reusable skills for AI coding agents climbed from seventh to first on GitHub trending, adding 753 stars today for a total of 53,675.",
       "sources": [
         "github"
       ],
-      "url": "https://github.com/google/GNM",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
       "kind": "single"
     }
   ],
-  "strength": 57,
+  "strength": 42,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
