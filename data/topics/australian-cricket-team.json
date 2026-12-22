@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Australia's men's cricket team is playing a four-match home Test series against New Zealand. It trails 1-0 after losing the second Test in Adelaide by 77 runs.",
+    "why_now": "New Zealand bowled Australia out on the final day in Adelaide, with five overs remaining, for its first Test win over Australia since December 2011.",
+    "background": [
+      "Australia was chasing 351 and had reached 223 for 5 when Steve Smith was dismissed for 61. Matthew Fisher took four wickets on the final day, and Mitchell Swepson was the last man out, caught.",
+      "The opening Test in Perth was drawn. The third is in Melbourne from December 26 to 30, and a win there would give New Zealand its first Test series victory in Australia since 1985-86."
+    ],
+    "sources": [
+      {
+        "url": "https://www.skysports.com/cricket/news/13626368/new-zealand-claim-first-first-test-win-against-australia-in-15-years-with-77-run-victory-in-adelaide-after-tense-finish",
+        "title": "Sky Sports: New Zealand claim first Test win against Australia in 15 years",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+        "title": "ABC News: New Zealand claims thrilling Adelaide Test after dramatic Australian collapse in final session",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      }
+    ],
+    "researched_at": "2026-12-22T07:35:46.415Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

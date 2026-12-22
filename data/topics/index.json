@@ -41,10 +41,10 @@
       ],
       "signal": 0.8,
       "url": "https://www.cricbuzz.com/cricket-news/141400/new-zealands-reluctant-rockstars-script-a-triumph-on-their-own-terms",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Australia's men's cricket team is playing a four-match home Test series against New Zealand. It trails 1-0 after losing the second Test in Adelaide by 77 runs.",
+      "why_now": "New Zealand bowled Australia out on the final day in Adelaide, with five overs remaining, for its first Test win over Australia since December 2011.",
+      "researched_at": "2026-12-22T07:35:46.415Z",
+      "needs_research": false
     },
     {
       "id": "i-can-t-give-you-that-tokenizer",
@@ -61,10 +61,50 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=50999227",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A Hacker News post linking to a shared conversation with Anthropic's Claude. Its title refers to a refusal, and the discussion is about Anthropic's plan to block Claude from helping with some AI research.",
+      "why_now": "On December 18 Anthropic said its next Opus model will decline requests on the early stage of building large language models, including tokenizers. The Hacker News post had 1,747 points and 518 comments when read.",
+      "researched_at": "2026-12-22T07:35:46.700Z",
+      "needs_research": false
+    },
+    {
+      "id": "brad-bird",
+      "name": "brad bird",
+      "aliases": [
+        "brad bird"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
+      "summary": "Brad Bird is the director of The Iron Giant, The Incredibles and Ratatouille. His new film is Ray Gunn, an animated science fiction detective story for Netflix.",
+      "why_now": "Ray Gunn began streaming on Netflix on December 18, after opening in select theaters on December 4.",
+      "researched_at": "2026-12-22T07:35:46.539Z",
+      "needs_research": false
+    },
+    {
+      "id": "deepseek-prices-may-be-causing-anthropic-to-influence-govern",
+      "name": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "aliases": [
+        "DeepSeek prices may be causing Anthropic to influence government regulations"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "summary": "An opinion post on the blog mutable.cc arguing that cheap open models such as DeepSeek's undercut Anthropic on price, and that Anthropic is backing AI regulation in response. The motive is the author's interpretation, not an established fact.",
+      "why_now": "The December 20 post reached Hacker News, where it had 484 points and 187 comments when read. It follows Anthropic's announcement that its next Opus model will block research on pretraining, the first stage of building large language models.",
+      "researched_at": "2026-12-22T07:35:46.620Z",
+      "needs_research": false
     },
     {
       "id": "frankie-valli",
@@ -83,68 +123,6 @@
       ],
       "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "brad-bird",
-      "name": "brad bird",
-      "aliases": [
-        "brad bird"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "deepseek-prices-may-be-causing-anthropic-to-influence-govern",
-      "name": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "aliases": [
-        "DeepSeek prices may be causing Anthropic to influence government regulations"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "lance-henriksen",
-      "name": "lance henriksen",
-      "aliases": [
-        "lance henriksen",
-        "Lance Henriksen"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -185,6 +163,28 @@
       ],
       "signal": 0.267,
       "url": "https://news.ycombinator.com/item?id=51000756",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "lance-henriksen",
+      "name": "lance henriksen",
+      "aliases": [
+        "lance henriksen",
+        "Lance Henriksen"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "days_seen": 2,
+      "sources_seen": [
+        "google-trends",
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2547,10 +2547,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "australian-cricket-team",
-    "i-can-t-give-you-that-tokenizer",
-    "brad-bird",
-    "deepseek-prices-may-be-causing-anthropic-to-influence-govern"
-  ]
+  "research_queue": []
 }

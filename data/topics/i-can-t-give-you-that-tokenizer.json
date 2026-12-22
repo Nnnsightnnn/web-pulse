@@ -29,7 +29,40 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A Hacker News post linking to a shared conversation with Anthropic's Claude. Its title refers to a refusal, and the discussion is about Anthropic's plan to block Claude from helping with some AI research.",
+    "why_now": "On December 18 Anthropic said its next Opus model will decline requests on the early stage of building large language models, including tokenizers. The Hacker News post had 1,747 points and 518 comments when read.",
+    "background": [
+      "The blocks cover training data, tokenizers, architectures, optimizers and scaling, at every model size. Anthropic says machine-learning work on other kinds of models, such as fraud prevention tools, is not targeted, though it admits some legitimate work may be blocked. In its apps, a blocked request visibly falls back to an earlier Claude model.",
+      "Anthropic's stated worry is \"compute multipliers\", algorithmic improvements that let developers train models with less computing power and that cannot be recalled once they spread. Critics quoted by TechCrunch call the move anti-competitive, and some ask why the limits do not apply to Anthropic's own internal work.",
+      "The shared conversation itself could not be opened for this summary, so what was asked and exactly how Claude replied is not confirmed here."
+    ],
+    "sources": [
+      {
+        "url": "https://news.ycombinator.com/item?id=50999227",
+        "title": "Hacker News: \"I can't give you that tokenizer\"",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+        "title": "Reuters via Investing.com: Anthropic expands Claude safeguards on AI research",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://welcome.ai/content/expanding-our-safeguards-on-ai-research",
+        "title": "Welcome.AI: Expanding our safeguards on AI research",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "title": "TechCrunch: Is Anthropic restricting AI research for safety or to kneecap its competitors?",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      }
+    ],
+    "researched_at": "2026-12-22T07:35:46.700Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

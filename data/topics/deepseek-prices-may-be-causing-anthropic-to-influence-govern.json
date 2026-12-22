@@ -29,7 +29,40 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "An opinion post on the blog mutable.cc arguing that cheap open models such as DeepSeek's undercut Anthropic on price, and that Anthropic is backing AI regulation in response. The motive is the author's interpretation, not an established fact.",
+    "why_now": "The December 20 post reached Hacker News, where it had 484 points and 187 comments when read. It follows Anthropic's announcement that its next Opus model will block research on pretraining, the first stage of building large language models.",
+    "background": [
+      "The author estimates that a DeepSeek model costs roughly 34 to 57 times less per request than Claude Sonnet 5.5, depending on the provider. These are the blog's own approximate figures, and several Hacker News commenters said claims in the debate over pricing and margins lacked sources.",
+      "Anthropic does openly support regulation. It says it would prefer laws covering all frontier developers, with waiting periods of 60 to 90 days and government power to block training runs or releases. It gives safety reasons, including the risk of AI development moving beyond human control. Critics such as David Sacks say safety is being used to make anti-competitive moves look acceptable.",
+      "On open models, chief executive Dario Amodei wrote in July that Anthropic has never advocated a ban on open-weights models. He did call for mandatory safety testing of all sufficiently capable models, open and closed."
+    ],
+    "sources": [
+      {
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "title": "mutable.cc: AI open model economics cause Anthropic to capture market",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51000839",
+        "title": "Hacker News: DeepSeek prices may be causing Anthropic to influence government regulations",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "title": "TechCrunch: Is Anthropic restricting AI research for safety or to kneecap its competitors?",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      },
+      {
+        "url": "https://www.anthropic.com/news/position-open-weights-models",
+        "title": "Anthropic: position on open-weights models",
+        "fetched_at": "2026-12-22T07:35:46Z"
+      }
+    ],
+    "researched_at": "2026-12-22T07:35:46.620Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
