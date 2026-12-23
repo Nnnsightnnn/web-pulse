@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "SpaceX caught both stages of its Starship rocket with launch tower arms on the same mission, Flight 16 from Starbase, Texas. SpaceX describes it as the first full recovery of an orbital launch system.",
+    "why_now": "The upper stage, Ship 43, was caught on December 22, about 22.5 hours after liftoff. The Super Heavy booster had been caught the day before, roughly 6.5 minutes into the flight. Each stage had been caught before, but never both on one mission.",
+    "background": [
+      "Flight 16 lifted off on December 21, a day late after a propellant leak in ground equipment. The ship reached an orbit of about 275 km and released 24 Starlink V3 satellites, three of them carrying cameras to inspect its heat shield.",
+      "On Flight 15 in November, SpaceX caught an upper stage for the first time but lost the booster, which ran too low on propellant to attempt a catch safely. For Flight 16 the company held more propellant in reserve and cut the payload from 26 satellites to 24. The booster catch was the fourth overall and the first since March 2025.",
+      "The flight was not flawless: the ship lost two heat shield tiles during ascent, which SpaceX said did not threaten the return, and one booster engine dropped out during the landing burn. Elon Musk said both stages are in good shape and will fly again, which has yet to be shown."
+    ],
+    "sources": [
+      {
+        "url": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/",
+        "title": "Starlust: Starship Flight 16 live updates",
+        "fetched_at": "2026-12-23T07:36:38Z"
+      },
+      {
+        "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+        "title": "Teslarati: SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+        "fetched_at": "2026-12-23T07:36:38Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "title": "Wikipedia: Starship flight 16",
+        "fetched_at": "2026-12-23T07:36:38Z"
+      }
+    ],
+    "researched_at": "2026-12-23T07:36:38.719Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

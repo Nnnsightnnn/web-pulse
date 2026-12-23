@@ -27,28 +27,6 @@
       "needs_research": false
     },
     {
-      "id": "the-legend-of-zelda-official-trailer",
-      "name": "The Legend of Zelda – Official Trailer",
-      "aliases": [
-        "The Legend of Zelda – Official Trailer",
-        "The Legend of Zelda (film)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "patrick-stewart",
       "name": "patrick stewart",
       "aliases": [
@@ -63,10 +41,10 @@
       ],
       "signal": 0.8,
       "url": "https://www.theguardian.com/culture/2026/dec/22/letter-sir-patrick-stewart-obituary",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Sir Patrick Stewart, the British actor known as Captain Picard in Star Trek and Professor X in the X-Men films, died at his Los Angeles home on October 28, 2026, aged 86.",
+      "why_now": "His death was in October and is not new. The likeliest reason for fresh interest is his final turn as Professor X in Avengers: Doomsday, which was due in theaters on December 18 and has fans debating how much screen time the character gets. No page opened tonight reported a separate new event.",
+      "researched_at": "2026-12-23T07:36:38.668Z",
+      "needs_research": false
     },
     {
       "id": "starship-caught",
@@ -83,10 +61,32 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=51012156",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "SpaceX caught both stages of its Starship rocket with launch tower arms on the same mission, Flight 16 from Starbase, Texas. SpaceX describes it as the first full recovery of an orbital launch system.",
+      "why_now": "The upper stage, Ship 43, was caught on December 22, about 22.5 hours after liftoff. The Super Heavy booster had been caught the day before, roughly 6.5 minutes into the flight. Each stage had been caught before, but never both on one mission.",
+      "researched_at": "2026-12-23T07:36:38.719Z",
+      "needs_research": false
+    },
+    {
+      "id": "the-legend-of-zelda-official-trailer",
+      "name": "The Legend of Zelda – Official Trailer",
+      "aliases": [
+        "The Legend of Zelda – Official Trailer",
+        "The Legend of Zelda (film)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+      "summary": "The first trailer for the live-action film of Nintendo's fantasy game series The Legend of Zelda. Wes Ball directs, with Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda, and it reaches US theaters on April 30, 2027.",
+      "why_now": "Nintendo premiered the trailer on December 22 in a Nintendo Direct presentation devoted to the film, which had been billed as the first look at its footage. The trailer also revealed that Sam Neill plays King Rhoam and that Simon Helberg is in the cast as Beedle.",
+      "researched_at": "2026-12-23T07:36:38.607Z",
+      "needs_research": false
     },
     {
       "id": "warriors-vs-mavericks",
@@ -110,26 +110,6 @@
       "needs_research": false
     },
     {
-      "id": "tommy-devito-american-football",
-      "name": "Tommy DeVito (American football)",
-      "aliases": [
-        "Tommy DeVito (American football)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-23",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "bam-margera",
       "name": "bam margera",
       "aliases": [
@@ -147,6 +127,26 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tommy-devito-american-football",
+      "name": "Tommy DeVito (American football)",
+      "aliases": [
+        "Tommy DeVito (American football)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-23",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+      "summary": "Tommy DeVito is a quarterback for the New England Patriots, starting in place of the injured Drake Maye. He went undrafted in 2023 and first drew notice as a rookie with the New York Giants.",
+      "why_now": "On Monday night, December 21, he threw a 9-yard touchdown pass to Hunter Henry with eight seconds left to beat the Kansas City Chiefs 23-20. He had been listed as questionable with injured ribs. The win moved New England to 8-6.",
+      "researched_at": "2026-12-23T07:36:38.776Z",
       "needs_research": false
     },
     {
@@ -273,6 +273,26 @@
       "needs_research": false
     },
     {
+      "id": "morrisons",
+      "name": "morrisons",
+      "aliases": [
+        "morrisons"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.independent.co.uk/bulletin/news/tesco-free-carrots-december-23-b3106487.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "xxx",
       "name": ".xxx",
       "aliases": [
@@ -288,26 +308,6 @@
       ],
       "signal": 0.2,
       "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "morrisons",
-      "name": "morrisons",
-      "aliases": [
-        "morrisons"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.independent.co.uk/bulletin/news/tesco-free-carrots-december-23-b3106487.html",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2592,10 +2592,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "the-legend-of-zelda-official-trailer",
-    "patrick-stewart",
-    "starship-caught",
-    "tommy-devito-american-football"
-  ]
+  "research_queue": []
 }
