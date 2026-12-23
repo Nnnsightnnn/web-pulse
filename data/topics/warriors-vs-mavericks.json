@@ -1,0 +1,44 @@
+{
+  "id": "warriors-vs-mavericks",
+  "name": "warriors vs mavericks",
+  "aliases": [
+    "warriors vs mavericks"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.4625,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "warriors vs mavericks",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/dallas-mavericks-vs-golden-state-warriors-prediction-odds-6020013/",
+          "rank": 16,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Mavericks vs. Warriors",
+          "url": "https://polymarket.com/event/nba-dal-gsw-2026-12-22",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -5,9 +5,9 @@
     "Tommy DeVito (American football)"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-23",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -27,9 +27,25 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Tommy DeVito (American football)",
+          "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

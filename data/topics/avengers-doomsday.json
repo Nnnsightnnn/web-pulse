@@ -6,8 +6,8 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-22",
-  "days_seen": 18,
+  "last_seen": "2026-12-23",
+  "days_seen": 19,
   "phase": "holding",
   "sources_seen": [
     "google-trends",
@@ -492,6 +492,22 @@
           "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
           "rank": 5,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 1,
+          "movement": "holding"
         }
       ]
     }

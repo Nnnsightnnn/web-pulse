@@ -1,0 +1,35 @@
+{
+  "id": "san-antonio-weather",
+  "name": "san antonio weather",
+  "aliases": [
+    "san antonio weather"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "san antonio weather",
+          "url": "https://www.fox26houston.com/weather/houston-weather-tuesday-dec-22-2026",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

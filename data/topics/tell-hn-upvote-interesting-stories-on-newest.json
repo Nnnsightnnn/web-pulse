@@ -1,0 +1,35 @@
+{
+  "id": "tell-hn-upvote-interesting-stories-on-newest",
+  "name": "Tell HN: Upvote interesting stories on /newest",
+  "aliases": [
+    "Tell HN: Upvote interesting stories on /newest"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Tell HN: Upvote interesting stories on /newest",
+          "url": "https://news.ycombinator.com/item?id=51008888",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

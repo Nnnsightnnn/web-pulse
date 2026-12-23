@@ -1,0 +1,35 @@
+{
+  "id": "starship-caught",
+  "name": "Starship Caught",
+  "aliases": [
+    "Starship Caught"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Starship Caught",
+          "url": "https://news.ycombinator.com/item?id=51012156",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

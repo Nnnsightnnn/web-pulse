@@ -1,0 +1,35 @@
+{
+  "id": "utm-5-brings-snapshots-and-disposable-vms-to-apple-virtualiz",
+  "name": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+  "aliases": [
+    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "url": "https://news.ycombinator.com/item?id=51018472",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

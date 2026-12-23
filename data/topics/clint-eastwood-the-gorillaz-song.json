@@ -1,0 +1,44 @@
+{
+  "id": "clint-eastwood-the-gorillaz-song",
+  "name": "clint eastwood? the gorillaz song?",
+  "aliases": [
+    "clint eastwood? the gorillaz song?"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "bluesky",
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "sources": [
+        "bluesky",
+        "hackernews"
+      ],
+      "signal": 0.25,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Clint Eastwood has died",
+          "url": "https://news.ycombinator.com/item?id=51017091",
+          "rank": 12,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "clint eastwood? the gorillaz song?",
+          "url": "https://bsky.app/profile/californiatexas.bsky.social/post/3n5ckqntk4k2w",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

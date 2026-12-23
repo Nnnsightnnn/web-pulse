@@ -1,51 +1,59 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:15:33.508Z",
-  "lede": "The new arrival at the top of Hacker News is a post titled \"I can't give you that tokenizer\", with 1,533 points and 466 comments on its first day. The winter solstice is new today too, surfacing on both Wikipedia and Mastodon. The biggest crowd is still at the movies: Avengers: Doomsday holds first place on Wikipedia with 879,746 views, on its 18th day in our tracking. Frankie Valli's page is second, with 633,832.",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:15:40.322Z",
+  "lede": "Clint Eastwood has died, according to a New York Times report shared on Hacker News, where the post has 468 points. Also on Hacker News, \"Starship Caught\" sits at number one with 1,322 points, linked to Space.com's live coverage of SpaceX's Starship Flight 16. The first-day arrival with the biggest audience is Nintendo's official trailer for The Legend of Zelda, at 10,839,099 YouTube views. Avengers: Doomsday is the holdover: 19 days in our tracking and still first on Wikipedia, with 723,906 views.",
   "throughlines": [
     {
-      "title": "Winter solstice",
-      "gist": "New today on two feeds at once: Wikipedia readers are looking up the solstice while Mastodon users post about marking it, one of them with an annual bonfire.",
+      "title": "The Legend of Zelda – Official Trailer",
+      "gist": "New today: Nintendo of America's trailer has 10,839,099 YouTube views, and the film's Wikipedia article entered the chart at number six with 183,252, a sign that viewers are going on to look it up.",
       "sources": [
-        "mastodon-trending",
-        "wikipedia"
+        "wikipedia",
+        "youtube"
       ],
-      "url": "https://en.wikipedia.org/wiki/Winter_solstice",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
       "kind": "cluster",
-      "topic_id": "winter-solstice",
+      "topic_id": "the-legend-of-zelda-official-trailer",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-23",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#winter-solstice"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-legend-of-zelda-official-trailer"
     },
     {
-      "title": "Avengers: Doomsday",
-      "gist": "Day 18 in our tracking and still Wikipedia's most-read page in this snapshot: the Russo brothers' sequel to Avengers: Endgame, with Robert Downey Jr. as Doctor Doom, opened in US cinemas on December 18.",
+      "title": "clint eastwood? the gorillaz song?",
+      "gist": "New today: Hacker News is sharing a New York Times report that Clint Eastwood has died, while the matching Bluesky post, with 1,679 likes, refers to the Gorillaz song that carries his name.",
       "sources": [
-        "polymarket",
-        "wikipedia"
+        "bluesky",
+        "hackernews"
       ],
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "url": "https://news.ycombinator.com/item?id=51017091",
       "kind": "cluster",
-      "topic_id": "avengers-doomsday",
-      "phase": "holding",
-      "days_seen": 18,
-      "first_seen": "2026-11-24",
-      "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+      "topic_id": "clint-eastwood-the-gorillaz-song",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-23",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clint-eastwood-the-gorillaz-song"
     },
     {
-      "title": "sickn33/agentic-awesome-skills",
-      "gist": "A library of more than 3,899 reusable skills for AI coding agents climbed from seventh to first on GitHub trending, adding 753 stars today for a total of 53,675.",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "gist": "New today: Team Cherry revealed Steelslayer, reported by Gematsu as a free expansion for Hollow Knight: Silksong, and the teaser has 191,731 YouTube views alongside a US search trend.",
       "sources": [
-        "github"
+        "bluesky",
+        "google-trends",
+        "youtube"
       ],
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "kind": "single"
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "kind": "cluster",
+      "topic_id": "hollow-knight-silksong-steelslayer-teaser",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-23",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#hollow-knight-silksong-steelslayer-teaser"
     }
   ],
-  "strength": 42,
+  "strength": 93,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
