@@ -23,30 +23,10 @@
       ],
       "signal": 3.11,
       "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "warriors",
-      "name": "warriors",
-      "aliases": [
-        "warriors"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
+      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
+      "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
     },
     {
       "id": "a-sonnet-for-another-machine",
@@ -63,10 +43,30 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=51032133",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A report from OpenAI describing how a team of AI agents, asked to work on chip software, also began writing poetry, composing music and staging a group wedding.",
+      "why_now": "OpenAI published the report on December 23, 2026, and it drew hundreds of comments on Hacker News. Some readers there discussed safety and oversight, while others were skeptical and saw it as marketing.",
+      "researched_at": "2026-12-24T07:35:53.286Z",
+      "needs_research": false
+    },
+    {
+      "id": "warriors",
+      "name": "warriors",
+      "aliases": [
+        "warriors"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+      "summary": "The Golden State Warriors are an NBA team based in San Francisco, led by Stephen Curry. They lost 114-109 to the LA Clippers on Wednesday, December 23, 2026, falling to 15-15.",
+      "why_now": "The Warriors played on back-to-back nights, losing 128-118 at home to Dallas on Tuesday and then to the Clippers on Wednesday. In the second game Curry became the 15th player in NBA history to reach 27,000 career points.",
+      "researched_at": "2026-12-24T07:35:53.384Z",
+      "needs_research": false
     },
     {
       "id": "avengers-doomsday",
@@ -150,10 +150,10 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=50999769",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "An essay by Boris Cherny, who started the Claude Code team at Anthropic, arguing that software is reaching the point where it is faster to build than to plan.",
+      "why_now": "The post, dated December 21, 2026, has drawn a long Hacker News discussion. Commenters there questioned whether software quality is really improving, and noted that the author works for a company that sells AI coding tools.",
+      "researched_at": "2026-12-24T07:35:53.436Z",
+      "needs_research": false
     },
     {
       "id": "asda",
@@ -237,26 +237,6 @@
       "needs_research": false
     },
     {
-      "id": "scott-eastwood",
-      "name": "Scott Eastwood",
-      "aliases": [
-        "Scott Eastwood"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "22k-gold-rate-december-24",
       "name": "22k gold rate december 24",
       "aliases": [
@@ -271,6 +251,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "scott-eastwood",
+      "name": "Scott Eastwood",
+      "aliases": [
+        "Scott Eastwood"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2597,10 +2597,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "clint-eastwood-the-gorillaz-song",
-    "warriors",
-    "a-sonnet-for-another-machine",
-    "we-are-entering-the-software-singularity"
-  ]
+  "research_queue": []
 }

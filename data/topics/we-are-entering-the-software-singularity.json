@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "An essay by Boris Cherny, who started the Claude Code team at Anthropic, arguing that software is reaching the point where it is faster to build than to plan.",
+    "why_now": "The post, dated December 21, 2026, has drawn a long Hacker News discussion. Commenters there questioned whether software quality is really improving, and noted that the author works for a company that sells AI coding tools.",
+    "background": [
+      "Cherny describes three eras of programming: machine code and assembly, high-level languages, and now prompting AI. He argues that each step sharply cut the effort between wanting a program and having one.",
+      "He writes that nearly all code merged at Anthropic is now written by its Claude model, up from a low single-digit percentage in February 2025. He also says shipped defects have fallen substantially. These are the company's own figures.",
+      "The essay acknowledges limits. Some large projects still take many months, steering a model can still take significant human effort, and Cherny describes a bug he shipped in March that passed every human and automated check."
+    ],
+    "sources": [
+      {
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "title": "We are entering the software singularity",
+        "fetched_at": "2026-12-24T07:35:53Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50999769",
+        "title": "We are entering the software singularity (Hacker News discussion)",
+        "fetched_at": "2026-12-24T07:35:53Z"
+      }
+    ],
+    "researched_at": "2026-12-24T07:35:53.436Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

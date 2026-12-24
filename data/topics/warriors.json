@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The Golden State Warriors are an NBA team based in San Francisco, led by Stephen Curry. They lost 114-109 to the LA Clippers on Wednesday, December 23, 2026, falling to 15-15.",
+    "why_now": "The Warriors played on back-to-back nights, losing 128-118 at home to Dallas on Tuesday and then to the Clippers on Wednesday. In the second game Curry became the 15th player in NBA history to reach 27,000 career points.",
+    "background": [
+      "Curry missed the Dallas game with a right elbow injury. He returned against the Clippers and finished with 32 points and 10 rebounds, though he made only 8 of 22 shots.",
+      "Golden State has lost five of its last six games. The win was only the sixth of the season for the Clippers, who had lost eight in a row.",
+      "In the Dallas game, Cooper Flagg led the Mavericks with 29 points, and Brandin Podziemski had 29 points and 11 assists for the Warriors. Golden State next hosts Denver on Friday night."
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/nba/recap?gameId=401910186",
+        "title": "Clippers 114-109 Warriors (Dec 23, 2026) Game Recap",
+        "fetched_at": "2026-12-24T07:35:53Z"
+      },
+      {
+        "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+        "title": "Mavericks 128-118 Warriors (Dec 22, 2026) Game Recap",
+        "fetched_at": "2026-12-24T07:35:53Z"
+      }
+    ],
+    "researched_at": "2026-12-24T07:35:53.384Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
