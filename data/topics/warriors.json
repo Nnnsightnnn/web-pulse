@@ -1,0 +1,35 @@
+{
+  "id": "warriors",
+  "name": "warriors",
+  "aliases": [
+    "warriors"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "warriors",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+          "rank": 1,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

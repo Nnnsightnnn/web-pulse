@@ -6,9 +6,9 @@
     "The Legend of Zelda (film)"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-24",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia",
     "youtube"
@@ -35,6 +35,30 @@
           "url": "https://www.youtube.com/watch?v=nij2SeF120M",
           "rank": 2,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.5454545454545454,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "The Legend of Zelda (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+          "rank": 22,
+          "movement": "falling"
+        },
+        {
+          "source": "youtube",
+          "title": "The Legend of Zelda – Official Trailer",
+          "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+          "rank": 2,
+          "movement": "holding"
         }
       ]
     }

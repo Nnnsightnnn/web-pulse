@@ -5,9 +5,9 @@
     "taiwan index"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-08",
-  "days_seen": 2,
-  "phase": "closed",
+  "last_seen": "2026-12-24",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -41,6 +41,22 @@
           "url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
           "rank": 5,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "taiwan index",
+          "url": "https://finance.biggo.com/news/dd364479-52e6-4918-8a45-28175f7fc0aa",
+          "rank": 4,
+          "movement": "returning"
         }
       ]
     }

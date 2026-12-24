@@ -1,0 +1,35 @@
+{
+  "id": "asda",
+  "name": "asda",
+  "aliases": [
+    "asda"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "asda",
+          "url": "https://www.independent.co.uk/news/uk/home-news/supermarket-opening-times-christmas-boxing-day-tesco-b3107664.html",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

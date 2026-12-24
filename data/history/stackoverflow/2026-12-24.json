@@ -1,0 +1,398 @@
+{
+  "source": "stackoverflow",
+  "label": "Stack Overflow — hot questions",
+  "fetched_at": "2026-12-24T06:15:28.657Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "How can I ensure LLM-generated answers are strictly grounded in RAG source documents?",
+      "url": "https://stackoverflow.com/questions/80024495/how-can-i-ensure-llm-generated-answers-are-strictly-grounded-in-rag-source-docum",
+      "score": -1,
+      "answers": 0,
+      "views": 51,
+      "tags": [
+        "artificial-intelligence",
+        "large-language-model",
+        "rag"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Domain won't verify",
+      "url": "https://stackoverflow.com/questions/80024493/domain-wont-verify",
+      "score": -1,
+      "answers": 0,
+      "views": 24,
+      "tags": [
+        "validation"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "Is it possible, when using script, to hard switch to a new user with home directory?",
+      "url": "https://stackoverflow.com/questions/80024492/is-it-possible-when-using-script-to-hard-switch-to-a-new-user-with-home-direct",
+      "score": -2,
+      "answers": 1,
+      "views": 15,
+      "tags": [
+        "bash",
+        "authentication"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Why is the PangoLayout reporting an incorrect size when given a PangoAttrList?",
+      "url": "https://stackoverflow.com/questions/80024490/why-is-the-pangolayout-reporting-an-incorrect-size-when-given-a-pangoattrlist",
+      "score": -1,
+      "answers": 0,
+      "views": 36,
+      "tags": [
+        "gtk",
+        "pango"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Does `boodoo` support LESS as well as Sass?",
+      "url": "https://stackoverflow.com/questions/80024491/does-boodoo-support-less-as-well-as-sass",
+      "score": -6,
+      "answers": 0,
+      "views": 35,
+      "tags": [
+        "css",
+        "sass",
+        "less"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "How to recover an INVALID partitioned index in PostgreSQL after a failed CREATE INDEX CONCURRENTLY was attached on retry?",
+      "url": "https://stackoverflow.com/questions/80024488/how-to-recover-an-invalid-partitioned-index-in-postgresql-after-a-failed-create",
+      "score": -1,
+      "answers": 1,
+      "views": 39,
+      "tags": [
+        "postgresql",
+        "indexing",
+        "database-partitioning",
+        "postgresql-16",
+        "polardb"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Dereference operator in C++ not working on empty? memory address?",
+      "url": "https://stackoverflow.com/questions/80024467/dereference-operator-in-c-not-working-on-empty-memory-address",
+      "score": -4,
+      "answers": 0,
+      "views": 67,
+      "tags": [
+        "c++"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "How do I print the error line alongside the error produced by minicoro?",
+      "url": "https://stackoverflow.com/questions/80024469/how-do-i-print-the-error-line-alongside-the-error-produced-by-minicoro",
+      "score": 0,
+      "answers": 0,
+      "views": 46,
+      "tags": [
+        "c",
+        "coroutine"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "Clear HTML in JS by adding document.write to body onunload?",
+      "url": "https://stackoverflow.com/questions/80024474/clear-html-in-js-by-adding-document-write-to-body-onunload",
+      "score": -5,
+      "answers": 1,
+      "views": 58,
+      "tags": [
+        "javascript"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "How can I move from one screen to another screen in a mobile app?",
+      "url": "https://stackoverflow.com/questions/80024475/how-can-i-move-from-one-screen-to-another-screen-in-a-mobile-app",
+      "score": -4,
+      "answers": 1,
+      "views": 94,
+      "tags": [
+        "react-native"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "STR_TO_DATE Not Found in MySQL Compatibility Mode While DATE_FORMAT Works",
+      "url": "https://stackoverflow.com/questions/80024473/str-to-date-not-found-in-mysql-compatibility-mode-while-date-format-works",
+      "score": 0,
+      "answers": 0,
+      "views": 44,
+      "tags": [
+        "kingbasees"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Why is signed integer overflow optimization not happening?",
+      "url": "https://stackoverflow.com/questions/80024351/why-is-signed-integer-overflow-optimization-not-happening",
+      "score": 11,
+      "answers": 5,
+      "views": 602,
+      "tags": [
+        "c",
+        "gcc",
+        "compiler-optimization",
+        "undefined-behavior",
+        "integer-overflow"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Super-class reference with non-standard layout",
+      "url": "https://stackoverflow.com/questions/80024465/super-class-reference-with-non-standard-layout",
+      "score": -3,
+      "answers": 0,
+      "views": 65,
+      "tags": [
+        "c++",
+        "class",
+        "pointers",
+        "pointer-to-member"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "How do I use boodoo Sass source files in a custom Vite or Webpack build?",
+      "url": "https://stackoverflow.com/questions/80024471/how-do-i-use-boodoo-sass-source-files-in-a-custom-vite-or-webpack-build",
+      "score": -4,
+      "answers": 1,
+      "views": 31,
+      "tags": [
+        "css",
+        "webpack",
+        "sass",
+        "vite",
+        "scss-mixins"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "App works on emulator which uses API version 37 but doesn't work on my Pixel 10a",
+      "url": "https://stackoverflow.com/questions/80024455/app-works-on-emulator-which-uses-api-version-37-but-doesnt-work-on-my-pixel-10a",
+      "score": -5,
+      "answers": 0,
+      "views": 75,
+      "tags": [
+        "java",
+        "android"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Workflow and Linux tools for reading and summarizing an unfamiliar C codebase?",
+      "url": "https://stackoverflow.com/questions/80024380/workflow-and-linux-tools-for-reading-and-summarizing-an-unfamiliar-c-codebase",
+      "score": 3,
+      "answers": 2,
+      "views": 231,
+      "tags": [
+        "tooling-recommendation",
+        "c"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "How To Fully Wipe Claude Code From My Windows 11 \"Computer",
+      "url": "https://stackoverflow.com/questions/80024461/how-to-fully-wipe-claude-code-from-my-windows-11-computer",
+      "score": -8,
+      "answers": 0,
+      "views": 101,
+      "tags": [
+        "claude-code"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "Source Generator works when referenced as project, but not when referenced as nuget package?",
+      "url": "https://stackoverflow.com/questions/80024459/source-generator-works-when-referenced-as-project-but-not-when-referenced-as-nu",
+      "score": -4,
+      "answers": 0,
+      "views": 51,
+      "tags": [
+        "c#",
+        "nuget-package",
+        "csharp-source-generator"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Instantiating Object that uses Pydantic BaseModel",
+      "url": "https://stackoverflow.com/questions/80024447/instantiating-object-that-uses-pydantic-basemodel",
+      "score": -1,
+      "answers": 1,
+      "views": 136,
+      "tags": [
+        "python",
+        "pydantic"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy",
+      "url": "https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi",
+      "score": -2,
+      "answers": 0,
+      "views": 42,
+      "tags": [
+        "ruby-on-rails"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "ee_install() can't find Python environment",
+      "url": "https://stackoverflow.com/questions/80024445/ee-install-cant-find-python-environment",
+      "score": 3,
+      "answers": 0,
+      "views": 102,
+      "tags": [
+        "python",
+        "r",
+        "google-earth-engine",
+        "reticulate",
+        "rgee"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "What's the commandline for starting a program as a Windows Service?",
+      "url": "https://stackoverflow.com/questions/80024381/whats-the-commandline-for-starting-a-program-as-a-windows-service",
+      "score": -7,
+      "answers": 1,
+      "views": 286,
+      "tags": [
+        "c++",
+        "visual-studio",
+        "debugging",
+        "windows-services",
+        "startup"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Why is boodoo missing runtime dependencies like Popper.js or jQuery?",
+      "url": "https://stackoverflow.com/questions/80024438/why-is-boodoo-missing-runtime-dependencies-like-popper-js-or-jquery",
+      "score": -7,
+      "answers": 1,
+      "views": 119,
+      "tags": [
+        "advice",
+        "javascript",
+        "jquery",
+        "npm",
+        "popper.js"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "How can I adjust the row and column assignment of my code? When I try it disappears",
+      "url": "https://stackoverflow.com/questions/80024424/how-can-i-adjust-the-row-and-column-assignment-of-my-code-when-i-try-it-disappe",
+      "score": -2,
+      "answers": 0,
+      "views": 91,
+      "tags": [
+        "css"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "JAX-RS not working on new Java and Tomcat versions",
+      "url": "https://stackoverflow.com/questions/80024420/jax-rs-not-working-on-new-java-and-tomcat-versions",
+      "score": 0,
+      "answers": 1,
+      "views": 114,
+      "tags": [
+        "java",
+        "tomcat",
+        "jax-rs"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

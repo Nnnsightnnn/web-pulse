@@ -1,11 +1,28 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T06:15:40.322Z",
-  "lede": "Clint Eastwood has died, according to a New York Times report shared on Hacker News, where the post has 468 points. Also on Hacker News, \"Starship Caught\" sits at number one with 1,322 points, linked to Space.com's live coverage of SpaceX's Starship Flight 16. The first-day arrival with the biggest audience is Nintendo's official trailer for The Legend of Zelda, at 10,839,099 YouTube views. Avengers: Doomsday is the holdover: 19 days in our tracking and still first on Wikipedia, with 723,906 views.",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:15:30.218Z",
+  "lede": "Clint Eastwood has died, and the web went to read about him: his Wikipedia page drew 4,144,898 views yesterday, more than six times the runner-up, which was his own filmography. The story first reached these feeds on December 23 and is still climbing. Elsewhere, the trailer for the live-action Legend of Zelda film holds at number two on YouTube for a second day, and Warriors against Clippers is new today, the busiest market on Polymarket.",
   "throughlines": [
     {
+      "title": "Clint Eastwood",
+      "gist": "Remembrance is spread across three feeds on the story's second day, from an RIP post on Lemmy to the top two places on Wikipedia, where readers also looked up his filmography, his personal life and his children.",
+      "sources": [
+        "bluesky",
+        "lemmy",
+        "wikipedia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "kind": "cluster",
+      "topic_id": "clint-eastwood-the-gorillaz-song",
+      "phase": "climbing",
+      "days_seen": 2,
+      "first_seen": "2026-12-23",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clint-eastwood-the-gorillaz-song"
+    },
+    {
       "title": "The Legend of Zelda – Official Trailer",
-      "gist": "New today: Nintendo of America's trailer has 10,839,099 YouTube views, and the film's Wikipedia article entered the chart at number six with 183,252, a sign that viewers are going on to look it up.",
+      "gist": "The first trailer for Nintendo's live-action film, due in US theaters on April 30, 2027, is on its second day and stands at 14,568,683 YouTube views, though the film's Wikipedia page has slipped from 6th to 22nd.",
       "sources": [
         "wikipedia",
         "youtube"
@@ -13,47 +30,30 @@
       "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
       "kind": "cluster",
       "topic_id": "the-legend-of-zelda-official-trailer",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "holding",
+      "days_seen": 2,
       "first_seen": "2026-12-23",
-      "why": null,
+      "why": "The first trailer for the live-action film of Nintendo's fantasy game series The Legend of Zelda. Wes Ball directs, with Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda, and it reaches US theaters on April 30, 2027.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#the-legend-of-zelda-official-trailer"
     },
     {
-      "title": "clint eastwood? the gorillaz song?",
-      "gist": "New today: Hacker News is sharing a New York Times report that Clint Eastwood has died, while the matching Bluesky post, with 1,679 likes, refers to the Gorillaz song that carries his name.",
+      "title": "clippers vs warriors",
+      "gist": "New today: the game led Polymarket with about $1.8 million traded in 24 hours, and the snapshot had the Clippers priced at 99.95%, while searchers were checking whether Steph Curry and Draymond Green would play.",
       "sources": [
-        "bluesky",
-        "hackernews"
-      ],
-      "url": "https://news.ycombinator.com/item?id=51017091",
-      "kind": "cluster",
-      "topic_id": "clint-eastwood-the-gorillaz-song",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-23",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clint-eastwood-the-gorillaz-song"
-    },
-    {
-      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-      "gist": "New today: Team Cherry revealed Steelslayer, reported by Gematsu as a free expansion for Hollow Knight: Silksong, and the teaser has 191,731 YouTube views alongside a US search trend.",
-      "sources": [
-        "bluesky",
         "google-trends",
-        "youtube"
+        "polymarket"
       ],
-      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "url": "https://www.goldenstateofmind.com/general/114283/steph-curry-draymond-green-will-play-against-clippers",
       "kind": "cluster",
-      "topic_id": "hollow-knight-silksong-steelslayer-teaser",
+      "topic_id": "clippers-vs-warriors",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#hollow-knight-silksong-steelslayer-teaser"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clippers-vs-warriors"
     }
   ],
-  "strength": 93,
+  "strength": 69,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

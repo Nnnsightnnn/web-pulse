@@ -1,0 +1,35 @@
+{
+  "id": "we-are-entering-the-software-singularity",
+  "name": "We are entering the software singularity",
+  "aliases": [
+    "We are entering the software singularity"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=50999769",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

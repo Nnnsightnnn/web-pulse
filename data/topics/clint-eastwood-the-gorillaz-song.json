@@ -2,15 +2,20 @@
   "id": "clint-eastwood-the-gorillaz-song",
   "name": "clint eastwood? the gorillaz song?",
   "aliases": [
-    "clint eastwood? the gorillaz song?"
+    "clint eastwood? the gorillaz song?",
+    "Clint Eastwood",
+    "Clint Eastwood filmography",
+    "Personal life of Clint Eastwood"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-24",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "bluesky",
-    "hackernews"
+    "hackernews",
+    "lemmy",
+    "wikipedia"
   ],
   "timeline": [
     {
@@ -36,9 +41,48 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "bluesky",
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 3.1097744360902255,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Clint Eastwood",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "wikipedia",
+          "title": "Clint Eastwood filmography",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "wikipedia",
+          "title": "Personal life of Clint Eastwood",
+          "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+          "rank": 7,
+          "movement": "new"
+        },
+        {
+          "source": "lemmy",
+          "title": "RIP Clint Eastwood",
+          "url": "https://lemmy.world/post/56091167",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-24T06:15:28.945Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Warriors vs. Clippers",
+      "url": "https://polymarket.com/event/nba-gsw-lac-2026-12-23",
+      "volume_24h": 1814323.078475,
+      "volume_total": 1846236.856399,
+      "liquidity": 991111.3571,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "Clippers",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-24T03:30:00Z",
+      "outcomes": [
+        "Warriors",
+        "Clippers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "url": "https://polymarket.com/event/boxing-paul-doumbe-2026-12-24",
+      "volume_24h": 793065.547805,
+      "volume_total": 1747832.703019,
+      "liquidity": 1131783.22059501,
+      "yes_price": 0.715,
+      "leader": {
+        "name": "Paul",
+        "price": 0.715
+      },
+      "end_date": "2026-12-25T04:59:00Z",
+      "outcomes": [
+        "Paul",
+        "Doumbé"
+      ],
+      "days_on": 3,
+      "prior_rank": 5,
+      "movement": "climbing"
+    },
+    {
+      "rank": 3,
+      "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
+      "volume_24h": 688112.57,
+      "volume_total": 1100685.134162,
+      "liquidity": 1160966.1309,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9995
+      },
+      "end_date": "2027-04-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 21,
+      "movement": "climbing"
+    },
+    {
+      "rank": 4,
+      "title": "Spread: Oregon State (-1.5)",
+      "url": "https://polymarket.com/event/cfb-stan-oregst-2026-12-23",
+      "volume_24h": 436170.381346,
+      "volume_total": 436693.937908,
+      "liquidity": 172157.02444,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "Stanford",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-24T00:30:00Z",
+      "outcomes": [
+        "Oregon State",
+        "Stanford"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 434708.388907,
+      "volume_total": 3759927.432608,
+      "liquidity": 232157.778747031,
+      "yes_price": 0.0095,
+      "leader": {
+        "name": "No",
+        "price": 0.9905
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Will Chris Van Hollen win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 389829.65,
+      "volume_total": 1258657.616748,
+      "liquidity": 274160.829847,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 7,
+      "title": "Will Variational launch a token by December 31, 2026?",
+      "url": "https://polymarket.com/event/will-variational-launch-a-token-in-2025",
+      "volume_24h": 364948.704143,
+      "volume_total": 1936785.469331,
+      "liquidity": 33927.280216132,
+      "yes_price": 0.3625,
+      "leader": {
+        "name": "No",
+        "price": 0.6375
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 13,
+      "movement": "climbing"
+    },
+    {
+      "rank": 8,
+      "title": "Liberty vs. New Mexico",
+      "url": "https://polymarket.com/event/cfb-librty-nmx-2026-12-23",
+      "volume_24h": 340739.125901,
+      "volume_total": 342949.157969,
+      "liquidity": 206422.60459,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "New Mexico",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-24T02:00:00Z",
+      "outcomes": [
+        "Liberty",
+        "New Mexico"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "Trump out as President before 2027?",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+      "volume_24h": 334960.677303,
+      "volume_total": 19279209.986266,
+      "liquidity": 693530.999457021,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 8,
+      "prior_rank": 4,
+      "movement": "falling"
+    },
+    {
+      "rank": 10,
+      "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "volume_24h": 292059.162724,
+      "volume_total": 6857457.439661,
+      "liquidity": 194606.546293013,
+      "yes_price": 0.9955,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9955
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 11,
+      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 285248.384611,
+      "volume_total": 8564401.37323,
+      "liquidity": 99749.230834182,
+      "yes_price": 0.082,
+      "leader": {
+        "name": "No",
+        "price": 0.918
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 12,
+      "title": "Will Jesus Christ return before 2027?",
+      "url": "https://polymarket.com/event/will-jesus-christ-return-before-2027",
+      "volume_24h": 217569.778001,
+      "volume_total": 70676326.62872,
+      "liquidity": 1466756.430098002,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Will Scott Colom win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 211031,
+      "volume_total": 1783736.651632,
+      "liquidity": 1113183.58635,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2028-11-07T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 14,
+      "title": "US strike on Cuba by December 31?",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+      "volume_24h": 173877.612959,
+      "volume_total": 6093212.658648,
+      "liquidity": 92849.472337912,
+      "yes_price": 0.1095,
+      "leader": {
+        "name": "No",
+        "price": 0.8905
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Will Spider-Man die in Avengers: Doomsday?",
+      "url": "https://polymarket.com/event/who-will-die-in-avengers-doomsday-20260701214257877",
+      "volume_24h": 155080.37,
+      "volume_total": 586228.734293,
+      "liquidity": 699099.39237,
+      "yes_price": 0.0005,
+      "leader": {
+        "name": "No",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-19T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 16,
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "volume_24h": 140381.076866,
+      "volume_total": 4855967.90264,
+      "liquidity": 159470.044102732,
+      "yes_price": 0.05,
+      "leader": {
+        "name": "No",
+        "price": 0.95
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 17,
+      "title": "Xi Jinping out before 2027?",
+      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+      "volume_24h": 103706.89,
+      "volume_total": 19389589.161713,
+      "liquidity": 571036.303529,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 18,
+      "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+      "url": "https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+      "volume_24h": 98269.761158,
+      "volume_total": 238960.245418,
+      "liquidity": 17562.951405683,
+      "yes_price": 0.8185,
+      "leader": {
+        "name": "Yes",
+        "price": 0.8185
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "Will Thinking Machines default before 2028?",
+      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+      "volume_24h": 91680.575907,
+      "volume_total": 208413.866162,
+      "liquidity": 30437.5702,
+      "yes_price": 0.135,
+      "leader": {
+        "name": "No",
+        "price": 0.865
+      },
+      "end_date": "2028-01-31T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+      "volume_24h": 90807.266322,
+      "volume_total": 3310723.440773,
+      "liquidity": 112022.296047017,
+      "yes_price": 0.0265,
+      "leader": {
+        "name": "No",
+        "price": 0.9735
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 21,
+      "title": "Will Bitcoin reach $50,000 in December?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
+      "volume_24h": 88472.033671,
+      "volume_total": 447419.486185,
+      "liquidity": 73127.51296295,
+      "yes_price": 0.535,
+      "leader": {
+        "name": "Yes",
+        "price": 0.535
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "Putin out as President of Russia by December 31, 2026?",
+      "url": "https://polymarket.com/event/putin-out-before-2027",
+      "volume_24h": 82210.422241,
+      "volume_total": 30512572.849018,
+      "liquidity": 258204.511900675,
+      "yes_price": 0.0035,
+      "leader": {
+        "name": "No",
+        "price": 0.9965
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 9,
+      "movement": "falling"
+    },
+    {
+      "rank": 23,
+      "title": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+      "volume_24h": 74341.727783,
+      "volume_total": 1138107.94528,
+      "liquidity": 58219.991873782,
+      "yes_price": 0.008,
+      "leader": {
+        "name": "No",
+        "price": 0.992
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "US recession by end of 2026?",
+      "url": "https://polymarket.com/event/us-recession-by-end-of-2026",
+      "volume_24h": 73709.7504,
+      "volume_total": 2741409.323131,
+      "liquidity": 130017.92577,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-31T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Will Anthropic have the best AI model at the end of December 2026?",
+      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+      "volume_24h": 69216.603391,
+      "volume_total": 1481536.280519,
+      "liquidity": 37063.17049029,
+      "yes_price": 0.095,
+      "leader": {
+        "name": "No",
+        "price": 0.905
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

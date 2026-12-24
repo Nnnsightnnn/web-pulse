@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-23T06:15:40.322Z",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T06:15:30.218Z",
+  "date": "2026-12-24",
   "topics": [
+    {
+      "id": "clint-eastwood-the-gorillaz-song",
+      "name": "clint eastwood? the gorillaz song?",
+      "aliases": [
+        "clint eastwood? the gorillaz song?",
+        "Clint Eastwood",
+        "Clint Eastwood filmography",
+        "Personal life of Clint Eastwood"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "days_seen": 2,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 3.11,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "warriors",
+      "name": "warriors",
+      "aliases": [
+        "warriors"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "a-sonnet-for-another-machine",
+      "name": "A sonnet for another machine",
+      "aliases": [
+        "A sonnet for another machine"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51032133",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
     {
       "id": "avengers-doomsday",
       "name": "Avengers: Doomsday",
@@ -11,19 +77,283 @@
       ],
       "phase": "holding",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23",
-      "days_seen": 19,
+      "last_seen": "2026-12-24",
+      "days_seen": 20,
       "sources_seen": [
         "google-trends",
         "polymarket",
         "wikipedia",
         "youtube"
       ],
-      "signal": 0.8,
+      "signal": 0.627,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
       "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
       "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": false
+    },
+    {
+      "id": "the-legend-of-zelda-official-trailer",
+      "name": "The Legend of Zelda – Official Trailer",
+      "aliases": [
+        "The Legend of Zelda – Official Trailer",
+        "The Legend of Zelda (film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.545,
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+      "summary": "The first trailer for the live-action film of Nintendo's fantasy game series The Legend of Zelda. Wes Ball directs, with Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda, and it reaches US theaters on April 30, 2027.",
+      "why_now": "Nintendo premiered the trailer on December 22 in a Nintendo Direct presentation devoted to the film, which had been billed as the first look at its footage. The trailer also revealed that Sam Neill plays King Rhoam and that Simon Helberg is in the cast as Beedle.",
+      "researched_at": "2026-12-23T07:36:38.607Z",
+      "needs_research": false
+    },
+    {
+      "id": "clippers-vs-warriors",
+      "name": "clippers vs warriors",
+      "aliases": [
+        "clippers vs warriors"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.477,
+      "url": "https://www.goldenstateofmind.com/general/114283/steph-curry-draymond-green-will-play-against-clippers",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "we-are-entering-the-software-singularity",
+      "name": "We are entering the software singularity",
+      "aliases": [
+        "We are entering the software singularity"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=50999769",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "asda",
+      "name": "asda",
+      "aliases": [
+        "asda"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.independent.co.uk/news/uk/home-news/supermarket-opening-times-christmas-boxing-day-tesco-b3107664.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "shellvetica",
+      "name": "Shellvetica",
+      "aliases": [
+        "Shellvetica"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51025885",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "taiwan-index",
+      "name": "taiwan index",
+      "aliases": [
+        "taiwan index"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-24",
+      "days_seen": 3,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://finance.biggo.com/news/dd364479-52e6-4918-8a45-28175f7fc0aa",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-24",
+      "days_seen": 31,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "scott-eastwood",
+      "name": "Scott Eastwood",
+      "aliases": [
+        "Scott Eastwood"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "22k-gold-rate-december-24",
+      "name": "22k gold rate december 24",
+      "aliases": [
+        "22k gold rate december 24"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "sondra-locke",
+      "name": "Sondra Locke",
+      "aliases": [
+        "Sondra Locke"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "francesca-eastwood",
+      "name": "Francesca Eastwood",
+      "aliases": [
+        "Francesca Eastwood"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "frances-fisher",
+      "name": "Frances Fisher",
+      "aliases": [
+        "Frances Fisher"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "kyle-eastwood",
+      "name": "Kyle Eastwood",
+      "aliases": [
+        "Kyle Eastwood"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -32,7 +362,7 @@
       "aliases": [
         "patrick stewart"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -52,7 +382,7 @@
       "aliases": [
         "Starship Caught"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -67,34 +397,12 @@
       "needs_research": false
     },
     {
-      "id": "the-legend-of-zelda-official-trailer",
-      "name": "The Legend of Zelda – Official Trailer",
-      "aliases": [
-        "The Legend of Zelda – Official Trailer",
-        "The Legend of Zelda (film)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-      "summary": "The first trailer for the live-action film of Nintendo's fantasy game series The Legend of Zelda. Wes Ball directs, with Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda, and it reaches US theaters on April 30, 2027.",
-      "why_now": "Nintendo premiered the trailer on December 22 in a Nintendo Direct presentation devoted to the film, which had been billed as the first look at its footage. The trailer also revealed that Sam Neill plays King Rhoam and that Simon Helberg is in the cast as Beedle.",
-      "researched_at": "2026-12-23T07:36:38.607Z",
-      "needs_research": false
-    },
-    {
       "id": "warriors-vs-mavericks",
       "name": "warriors vs mavericks",
       "aliases": [
         "warriors vs mavericks"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -115,7 +423,7 @@
       "aliases": [
         "bam margera"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -135,7 +443,7 @@
       "aliases": [
         "Tommy DeVito (American football)"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-23",
       "days_seen": 2,
@@ -155,7 +463,7 @@
       "aliases": [
         "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -175,7 +483,7 @@
       "aliases": [
         "Dune: Part Three"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-23",
       "days_seen": 7,
@@ -195,7 +503,7 @@
       "aliases": [
         "san antonio weather"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -215,7 +523,7 @@
       "aliases": [
         "Tell HN: Upvote interesting stories on /newest"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -230,33 +538,12 @@
       "needs_research": false
     },
     {
-      "id": "clint-eastwood-the-gorillaz-song",
-      "name": "clint eastwood? the gorillaz song?",
-      "aliases": [
-        "clint eastwood? the gorillaz song?"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "bluesky",
-        "hackernews"
-      ],
-      "signal": 0.25,
-      "url": "https://news.ycombinator.com/item?id=51017091",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "hollow-knight-silksong-steelslayer-teaser",
       "name": "Hollow Knight: Silksong - Steelslayer Teaser",
       "aliases": [
         "Hollow Knight: Silksong - Steelslayer Teaser"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -278,7 +565,7 @@
       "aliases": [
         "morrisons"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -293,34 +580,13 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-23",
-      "days_seen": 30,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "frankie-valli",
       "name": "frankie valli",
       "aliases": [
         "frankie valli",
         "Frankie Valli"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
       "days_seen": 3,
@@ -341,7 +607,7 @@
       "aliases": [
         "rick"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -361,7 +627,7 @@
       "aliases": [
         "Richard Portnow"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -381,7 +647,7 @@
       "aliases": [
         "XXX: Return of Xander Cage"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -401,7 +667,7 @@
       "aliases": [
         "XXXX (beer)"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-23",
       "days_seen": 4,
@@ -828,7 +1094,7 @@
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "DeepSeek-v4.1-Flash-1214"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-20",
       "days_seen": 2,
@@ -849,7 +1115,7 @@
       "aliases": [
         "Counter-Strike 2"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-20",
       "days_seen": 6,
@@ -870,7 +1136,7 @@
       "aliases": [
         "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -890,7 +1156,7 @@
       "aliases": [
         "storm diane waves"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -910,7 +1176,7 @@
       "aliases": [
         "snow storm weather forecast"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -930,7 +1196,7 @@
       "aliases": [
         "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -950,7 +1216,7 @@
       "aliases": [
         "danny ramirez"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -970,7 +1236,7 @@
       "aliases": [
         "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -990,7 +1256,7 @@
       "aliases": [
         "smiths"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "days_seen": 1,
@@ -2329,268 +2595,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "anthony-joshua",
-      "name": "Anthony Joshua",
-      "aliases": [
-        "Anthony Joshua"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
-      "summary": "Anthony Joshua is a British heavyweight boxer who beat Tyson Fury by majority decision in Cardiff, in a fight that ended in the early hours of 12 December 2026.",
-      "why_now": "He won the all-British heavyweight fight against Tyson Fury on Netflix this weekend, which made him a three-time heavyweight world champion according to the pre-fight coverage.",
-      "researched_at": "2026-12-13T07:35:29.887Z",
-      "needs_research": false
-    },
-    {
-      "id": "i-found-re-used-images-in-alzheimer-s-papers",
-      "name": "I found re-used images in Alzheimer's papers",
-      "aliases": [
-        "I found re-used images in Alzheimer's papers"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50870018",
-      "summary": "Casey Handmer, using an AI-assisted screen of figures from top Alzheimer's research groups, reports finding re-used images in papers from several groups. He makes no claim about intent.",
-      "why_now": "His blog post, dated 10 December 2026, reached the top of Hacker News, where commenters are debating what image problems mean for amyloid research.",
-      "researched_at": "2026-12-13T07:35:29.959Z",
-      "needs_research": false
-    },
-    {
-      "id": "cleveland-cavaliers-x-golden-state-warriors",
-      "name": "cleveland cavaliers x golden state warriors",
-      "aliases": [
-        "cleveland cavaliers x golden state warriors"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.espn.com/nba/recap?gameId=401910093",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "openai-s-proof-of-the-extended-riemann-hypothesis-passes-lea",
-      "name": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "aliases": [
-        "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50870672",
-      "summary": "An independent report says Lean checks accept formal solutions in OpenAI's openai/math repository to challenge statements covering the Riemann Hypothesis and its generalized and extended versions. Whether the statements match the papers is a separate question.",
-      "why_now": "The verification report was generated on 12 December 2026 and reached Hacker News the next day, amid a month of competing AI and human claims about the Riemann Hypothesis.",
-      "researched_at": "2026-12-13T07:35:29.997Z",
-      "needs_research": false
-    },
-    {
-      "id": "tyson-fury",
-      "name": "Tyson Fury",
-      "aliases": [
-        "Tyson Fury"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
-      "summary": "Tyson Fury is a British heavyweight boxer who lost a majority decision to Anthony Joshua in Cardiff, in a fight that ended in the early hours of 12 December 2026.",
-      "why_now": "He was on the losing side of the long-awaited all-British heavyweight fight against Anthony Joshua, shown on Netflix this weekend.",
-      "researched_at": "2026-12-13T07:35:29.928Z",
-      "needs_research": false
-    },
-    {
-      "id": "denver-nuggets-vs-utah-jazz",
-      "name": "denver nuggets vs utah jazz",
-      "aliases": [
-        "denver nuggets vs utah jazz"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-nuggets",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "memory-safe-c-and-c-checked-at-compile-time",
-      "name": "Memory safe C and C++, checked at compile time",
-      "aliases": [
-        "Memory safe C and C++, checked at compile time"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50873078",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-5-doomsday-mf-doom-arrives-trailer-new-2026",
-      "name": "AVENGERS 5 DOOMSDAY \"MF Doom Arrives\" Trailer (NEW 2026)",
-      "aliases": [
-        "AVENGERS 5 DOOMSDAY \"MF Doom Arrives\" Trailer (NEW 2026)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.216,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "bears-game-tomorrow",
-      "name": "bears game tomorrow",
-      "aliases": [
-        "bears game tomorrow"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "martin-bakole",
-      "name": "Martin Bakole",
-      "aliases": [
-        "Martin Bakole"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "deontay-wilder",
-      "name": "Deontay Wilder",
-      "aliases": [
-        "Deontay Wilder"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "wrestlepalooza-2026",
-      "name": "Wrestlepalooza (2026)",
-      "aliases": [
-        "Wrestlepalooza (2026)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "oleksandr-usyk",
-      "name": "Oleksandr Usyk",
-      "aliases": [
-        "Oleksandr Usyk"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "clint-eastwood-the-gorillaz-song",
+    "warriors",
+    "a-sonnet-for-another-machine",
+    "we-are-entering-the-software-singularity"
+  ]
 }

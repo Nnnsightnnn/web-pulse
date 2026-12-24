@@ -1,0 +1,44 @@
+{
+  "id": "clippers-vs-warriors",
+  "name": "clippers vs warriors",
+  "aliases": [
+    "clippers vs warriors"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.47692307692307695,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "clippers vs warriors",
+          "url": "https://www.goldenstateofmind.com/general/114283/steph-curry-draymond-green-will-play-against-clippers",
+          "rank": 13,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Warriors vs. Clippers",
+          "url": "https://polymarket.com/event/nba-gsw-lac-2026-12-23",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
