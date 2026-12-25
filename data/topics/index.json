@@ -29,26 +29,6 @@
       "needs_research": false
     },
     {
-      "id": "roblox",
-      "name": "roblox",
-      "aliases": [
-        "roblox"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "open-source-ai-backers-are-organizing-for-a-washington-fight",
       "name": "Open-source AI backers are organizing for a Washington fight",
       "aliases": [
@@ -63,10 +43,50 @@
       ],
       "signal": 0.8,
       "url": "https://news.ycombinator.com/item?id=51027595",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A Semafor report on a loose coalition of open-source AI advocates, including Hugging Face's chief executive and Mozilla, that is organizing to influence how the incoming US Congress regulates AI.",
+      "why_now": "Semafor published the story on December 23, 2026, and it drew hundreds of comments on Hacker News. The advocates want to counter the political weight of labs such as Anthropic and OpenAI, and to push back on bills they consider misguided.",
+      "researched_at": "2026-12-25T07:35:57.341Z",
+      "needs_research": false
+    },
+    {
+      "id": "roblox",
+      "name": "roblox",
+      "aliases": [
+        "roblox"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+      "summary": "Roblox is an online gaming platform that says it has at least 130 million daily users and allows children as young as 5. The US Federal Trade Commission, Pennsylvania and Utah are suing it over child safety claims.",
+      "why_now": "The suit was filed on Monday, December 21, 2026, in federal court in Utah, and also names chief executive David Baszucki. It alleges that Roblox misled parents about how well its chat filters and parental controls protected children.",
+      "researched_at": "2026-12-25T07:35:57.281Z",
+      "needs_research": false
+    },
+    {
+      "id": "what-s-new-in-ruby-4-1",
+      "name": "What's New in Ruby 4.1",
+      "aliases": [
+        "What's New in Ruby 4.1"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51045612",
+      "summary": "A blog post by Nithin Bekal walking through a personal selection of the changes in version 4.1 of the Ruby programming language, from small syntax additions to a faster just-in-time compiler.",
+      "why_now": "The post is dated December 25, 2026, the day it says Ruby 4.1.0 is due. When checked early that day (UTC), Ruby's official news page still listed a December 8 preview as the latest 4.1 release.",
+      "researched_at": "2026-12-25T07:35:57.394Z",
+      "needs_research": false
     },
     {
       "id": "xxx",
@@ -87,27 +107,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "what-s-new-in-ruby-4-1",
-      "name": "What's New in Ruby 4.1",
-      "aliases": [
-        "What's New in Ruby 4.1"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=51045612",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "tell-hn-merry-christmas",
@@ -126,26 +126,6 @@
       ],
       "signal": 0.308,
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -186,6 +166,26 @@
       ],
       "signal": 0.267,
       "url": "https://news.ycombinator.com/item?id=50991550",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-25",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -236,26 +236,6 @@
       "needs_research": false
     },
     {
-      "id": "the-further-mis-adventures-of-cliff-booth",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "aliases": [
-        "The Further Mis-Adventures of Cliff Booth"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "florence-pugh",
       "name": "florence pugh",
       "aliases": [
@@ -270,6 +250,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-further-mis-adventures-of-cliff-booth",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2616,10 +2616,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "roblox",
-    "open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "xxx",
-    "what-s-new-in-ruby-4-1"
-  ]
+  "research_queue": []
 }

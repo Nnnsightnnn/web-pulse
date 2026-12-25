@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Roblox is an online gaming platform that says it has at least 130 million daily users and allows children as young as 5. The US Federal Trade Commission, Pennsylvania and Utah are suing it over child safety claims.",
+    "why_now": "The suit was filed on Monday, December 21, 2026, in federal court in Utah, and also names chief executive David Baszucki. It alleges that Roblox misled parents about how well its chat filters and parental controls protected children.",
+    "background": [
+      "The complaint also alleges violations of federal children's privacy rules, including collecting personal information from children without properly notifying parents or getting their verifiable consent. It has 14 counts: ten from the FTC and two from each state. The Commission voted 2-0 to file.",
+      "Roblox disagrees with the lawsuit and calls the claims flawed. It says it is certified by an FTC-approved children's privacy program and was among the first in the industry to require an age check before users can chat. The allegations have not been decided by a court.",
+      "The FTC and the states are asking for a jury trial, penalties and restitution. In May, two advocacy groups, Fairplay and the National Center on Sexual Exploitation, had asked the FTC to investigate the company."
+    ],
+    "sources": [
+      {
+        "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+        "title": "FTC sues Roblox (ABC News / GMA)",
+        "fetched_at": "2026-12-25T07:35:28Z"
+      },
+      {
+        "url": "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa",
+        "title": "FTC sues Roblox and its CEO over child safety 'empty promises' (The Next Web)",
+        "fetched_at": "2026-12-25T07:35:28Z"
+      }
+    ],
+    "researched_at": "2026-12-25T07:35:57.281Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

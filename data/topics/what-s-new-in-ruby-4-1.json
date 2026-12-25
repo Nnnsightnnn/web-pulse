@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A blog post by Nithin Bekal walking through a personal selection of the changes in version 4.1 of the Ruby programming language, from small syntax additions to a faster just-in-time compiler.",
+    "why_now": "The post is dated December 25, 2026, the day it says Ruby 4.1.0 is due. When checked early that day (UTC), Ruby's official news page still listed a December 8 preview as the latest 4.1 release.",
+    "background": [
+      "Ruby's change notes describe ZJIT, its newer just-in-time compiler, as ready for production and faster than the older YJIT on many benchmarks, though YJIT may still win on some larger applications.",
+      "Error-display helpers now load only when first needed, which shortens startup. The post cites one measurement by the patch's author, on an Apple M1 Pro, of a script's boot time falling from 114 to 30 milliseconds.",
+      "Ractors, Ruby's feature for running code in parallel, now each collect their own memory garbage without stopping the others. Bekal would not yet run production apps on them. Some changes may affect existing code, such as Symbol#to_s now returning a frozen string."
+    ],
+    "sources": [
+      {
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "title": "What's New in Ruby 4.1 (Nithin Bekal)",
+        "fetched_at": "2026-12-25T07:35:28Z"
+      },
+      {
+        "url": "https://docs.ruby-lang.org/en/master/NEWS_md.html",
+        "title": "NEWS for Ruby 4.1.0",
+        "fetched_at": "2026-12-25T07:35:28Z"
+      },
+      {
+        "url": "https://www.ruby-lang.org/en/news/",
+        "title": "Ruby News",
+        "fetched_at": "2026-12-25T07:35:28Z"
+      }
+    ],
+    "researched_at": "2026-12-25T07:35:57.394Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

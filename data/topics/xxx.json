@@ -535,5 +535,9 @@
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false,
+  "research_skipped": {
+    "at": "2026-12-25T07:35:57.444Z",
+    "reason": "Recurring Wikipedia pageview entry; no fetched page explains why it is up now, and searches found nothing from 2026"
+  }
 }
