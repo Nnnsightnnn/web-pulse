@@ -1,0 +1,35 @@
+{
+  "id": "roblox",
+  "name": "roblox",
+  "aliases": [
+    "roblox"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "roblox",
+          "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

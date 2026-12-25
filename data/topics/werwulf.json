@@ -1,0 +1,35 @@
+{
+  "id": "werwulf",
+  "name": "Werwulf",
+  "aliases": [
+    "Werwulf"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Werwulf",
+          "url": "https://en.wikipedia.org/wiki/Werwulf",
+          "rank": 8,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

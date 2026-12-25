@@ -5,9 +5,9 @@
     "King (2026 film)"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "days_seen": 1,
-  "phase": "closed",
+  "last_seen": "2026-12-25",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
           "rank": 10,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "King (2026 film)",
+          "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+          "rank": 3,
+          "movement": "returning"
         }
       ]
     }

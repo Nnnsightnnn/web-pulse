@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T06:15:30.218Z",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T06:15:36.111Z",
+  "date": "2026-12-25",
   "topics": [
     {
       "id": "clint-eastwood-the-gorillaz-song",
@@ -11,21 +11,328 @@
         "Clint Eastwood filmography",
         "Personal life of Clint Eastwood"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "days_seen": 2,
+      "last_seen": "2026-12-25",
+      "days_seen": 3,
       "sources_seen": [
         "bluesky",
         "hackernews",
         "lemmy",
         "wikipedia"
       ],
-      "signal": 3.11,
+      "signal": 0.914,
       "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
       "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
       "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
       "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
+    },
+    {
+      "id": "roblox",
+      "name": "roblox",
+      "aliases": [
+        "roblox"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "name": "Open-source AI backers are organizing for a Washington fight",
+      "aliases": [
+        "Open-source AI backers are organizing for a Washington fight"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51027595",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-25",
+      "days_seen": 32,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "what-s-new-in-ruby-4-1",
+      "name": "What's New in Ruby 4.1",
+      "aliases": [
+        "What's New in Ruby 4.1"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51045612",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "tell-hn-merry-christmas",
+      "name": "Tell HN: Merry Christmas",
+      "aliases": [
+        "Tell HN: Merry Christmas"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 0.308,
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-25",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bbc-tv-schedule-christmas-day",
+      "name": "bbc tv schedule christmas day",
+      "aliases": [
+        "bbc tv schedule christmas day"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.esquire.com/uk/culture/tv/a74759270/bbc-christmas-2026/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "getting-started-with-open-models",
+      "name": "Getting Started with Open Models",
+      "aliases": [
+        "Getting Started with Open Models"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=50991550",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-25",
+      "days_seen": 21,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": false
+    },
+    {
+      "id": "papa-lea-o-xiv-missa-do-galo",
+      "name": "papa leão xiv missa do galo",
+      "aliases": [
+        "papa leão xiv missa do galo"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-further-mis-adventures-of-cliff-booth",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "florence-pugh",
+      "name": "florence pugh",
+      "aliases": [
+        "florence pugh"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx-return-of-xander-cage",
+      "name": "XXX: Return of Xander Cage",
+      "aliases": [
+        "XXX: Return of Xander Cage"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/XXX%3A_Return_of_Xander_Cage",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-25",
+      "days_seen": 8,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
       "needs_research": false
     },
     {
@@ -34,7 +341,7 @@
       "aliases": [
         "A sonnet for another machine"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -54,7 +361,7 @@
       "aliases": [
         "warriors"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -69,37 +376,13 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-24",
-      "days_seen": 20,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.627,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
-      "researched_at": "2026-12-18T07:35:21.606Z",
-      "needs_research": false
-    },
-    {
       "id": "the-legend-of-zelda-official-trailer",
       "name": "The Legend of Zelda – Official Trailer",
       "aliases": [
         "The Legend of Zelda – Official Trailer",
         "The Legend of Zelda (film)"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "days_seen": 2,
@@ -120,7 +403,7 @@
       "aliases": [
         "clippers vs warriors"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -141,7 +424,7 @@
       "aliases": [
         "We are entering the software singularity"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -161,7 +444,7 @@
       "aliases": [
         "asda"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -181,7 +464,7 @@
       "aliases": [
         "Shellvetica"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -201,7 +484,7 @@
       "aliases": [
         "taiwan index"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-24",
       "days_seen": 3,
@@ -216,33 +499,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-24",
-      "days_seen": 31,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "22k-gold-rate-december-24",
       "name": "22k gold rate december 24",
       "aliases": [
         "22k gold rate december 24"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -262,7 +524,7 @@
       "aliases": [
         "Scott Eastwood"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -282,7 +544,7 @@
       "aliases": [
         "Sondra Locke"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -302,7 +564,7 @@
       "aliases": [
         "Francesca Eastwood"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -322,7 +584,7 @@
       "aliases": [
         "Frances Fisher"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -342,7 +604,7 @@
       "aliases": [
         "Kyle Eastwood"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -475,26 +737,6 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "fading",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
-      "days_seen": 7,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
-      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
-      "researched_at": "2026-12-20T07:35:35.057Z",
       "needs_research": false
     },
     {
@@ -636,26 +878,6 @@
       ],
       "signal": 0.114,
       "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx-return-of-xander-cage",
-      "name": "XXX: Return of Xander Cage",
-      "aliases": [
-        "XXX: Return of Xander Cage"
-      ],
-      "phase": "fading",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/XXX%3A_Return_of_Xander_Cage",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -930,7 +1152,7 @@
       "aliases": [
         "Goodbye, Anthropic"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "days_seen": 1,
@@ -951,7 +1173,7 @@
         "OpenPilot 1.0",
         "\"There's no place like 127.0.0.1\""
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-21",
       "days_seen": 2,
@@ -973,7 +1195,7 @@
       "aliases": [
         "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "days_seen": 1,
@@ -993,7 +1215,7 @@
       "aliases": [
         "EY study: 58% employees say checking the output of AI agents takes more effort"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "days_seen": 1,
@@ -1013,7 +1235,7 @@
       "aliases": [
         "Going postal"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
       "days_seen": 2,
@@ -1033,7 +1255,7 @@
       "aliases": [
         "sean dyche"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "days_seen": 1,
@@ -1053,7 +1275,7 @@
       "aliases": [
         "Luigi Mangione"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
       "days_seen": 3,
@@ -1073,7 +1295,7 @@
       "aliases": [
         "Tabby Stoecker"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
       "days_seen": 2,
@@ -2188,26 +2410,6 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "aliases": [
@@ -2412,190 +2614,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "bills-nfl-standings",
-      "name": "bills nfl standings",
-      "aliases": [
-        "bills nfl standings"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "young-viewers-are-losing-interest-in-ai-made-content",
-      "name": "Young viewers are losing interest in AI-made content",
-      "aliases": [
-        "Young viewers are losing interest in AI-made content"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "is-instagram-down",
-      "name": "is instagram down",
-      "aliases": [
-        "is instagram down",
-        "instagram"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.667,
-      "url": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "doom-vs-magneto-fight-scene-avengers-doomsday-2026-movie-cli",
-      "name": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-      "aliases": [
-        "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.463,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cve-2026-146431-dropbear-ssh-timing-leak-allows-extraction-o",
-      "name": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "aliases": [
-        "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50883369",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "i-m-leaving-canonical-and-planning-to-support-open-source-so",
-      "name": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "aliases": [
-        "I’m leaving Canonical and planning to support open source software in Namibia"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50882876",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ufc-335",
-      "name": "UFC 335",
-      "aliases": [
-        "UFC 335"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/UFC_335",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "whatsapp-fora-do-ar",
-      "name": "whatsapp fora do ar",
-      "aliases": [
-        "whatsapp fora do ar"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://letsgobahia.com.br/noticia/mundo/whatsapp-e-instagram-apresentam-instabilidade-na-madrugada-desta-segunda-feira-14",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "diego-lopes-fighter",
-      "name": "Diego Lopes (fighter)",
-      "aliases": [
-        "Diego Lopes (fighter)"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "roblox",
+    "open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "xxx",
+    "what-s-new-in-ruby-4-1"
+  ]
 }

@@ -8,9 +8,9 @@
     "Personal life of Clint Eastwood"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
-  "days_seen": 2,
-  "phase": "climbing",
+  "last_seen": "2026-12-25",
+  "days_seen": 3,
+  "phase": "holding",
   "sources_seen": [
     "bluesky",
     "hackernews",
@@ -78,6 +78,29 @@
           "url": "https://lemmy.world/post/56091167",
           "rank": 10,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.9142857142857144,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Clint Eastwood",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "rank": 1,
+          "movement": "holding"
+        },
+        {
+          "source": "wikipedia",
+          "title": "Clint Eastwood filmography",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+          "rank": 7,
+          "movement": "falling"
         }
       ]
     }

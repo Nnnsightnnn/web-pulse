@@ -1,0 +1,60 @@
+{
+  "id": "tell-hn-merry-christmas",
+  "name": "Tell HN: Merry Christmas",
+  "aliases": [
+    "Tell HN: Merry Christmas"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "bluesky",
+    "hackernews",
+    "mastodon-trending"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "sources": [
+        "bluesky",
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 0.30790133779264217,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "rank": 8,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "Merry Christmas Minneapolis.",
+          "url": "https://bsky.app/profile/silverzed.bsky.social/post/3n5hdr6bj422q",
+          "rank": 13,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "merry Christmas Eve look at this fucking donut I just got",
+          "url": "https://bsky.app/profile/nessathewriter.bsky.social/post/3n5gfrbfc6s2m",
+          "rank": 23,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "Merry Christmas San Francisco",
+          "url": "https://sfba.social/@SutroTower/117845039985820614",
+          "rank": 16,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
