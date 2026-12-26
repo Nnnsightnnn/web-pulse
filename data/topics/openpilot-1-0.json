@@ -130,5 +130,9 @@
       "engine": "ai"
     }
   ],
-  "needs_research": true
+  "needs_research": false,
+  "research_skipped": {
+    "at": "2026-12-26T07:35:37.593Z",
+    "reason": "Matched wrongly: today's item is Freenet 1.0, an unrelated project, so an explainer here would mislabel it."
+  }
 }

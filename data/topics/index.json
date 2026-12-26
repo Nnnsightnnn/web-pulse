@@ -44,7 +44,7 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "king-2026-film",
@@ -61,10 +61,10 @@
       ],
       "signal": 0.8,
       "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
     },
     {
       "id": "openpilot-1-0",
@@ -88,27 +88,7 @@
       "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, where a single end-to-end model controls steering, gas and brakes.",
       "why_now": "comma has just published the 1.0 release, which arrives ten years after the project's 0.1 alpha. Tonight's feed items under this topic, a programming meme and a small Hugging Face model, do not appear to be about it.",
       "researched_at": "2026-12-21T07:35:37.614Z",
-      "needs_research": true
-    },
-    {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "needs_research": false
     },
     {
       "id": "ask-hn-what-fiction-books-have-you-been-reading-in-2026",
@@ -128,6 +108,26 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
       "needs_research": false
     },
     {
@@ -175,6 +175,26 @@
       "needs_research": false
     },
     {
+      "id": "anya-taylor-joy",
+      "name": "anya taylor-joy",
+      "aliases": [
+        "anya taylor-joy"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "xxx",
       "name": ".xxx",
       "aliases": [
@@ -190,26 +210,6 @@
       ],
       "signal": 0.2,
       "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "anya-taylor-joy",
-      "name": "anya taylor-joy",
-      "aliases": [
-        "anya taylor-joy"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2573,10 +2573,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "tell-hn-merry-christmas",
-    "king-2026-film",
-    "openpilot-1-0",
-    "harry-potter-tv-series"
-  ]
+  "research_queue": []
 }

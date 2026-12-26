@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+    "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+    "background": [
+      "Dominic McLaughlin plays Harry, Arabella Stanton plays Hermione and Alastair Stout plays Ron. The adult cast includes John Lithgow as Dumbledore, Janet McTeer as McGonagall, Paapa Essiedu as Snape and Nick Frost as Hagrid.",
+      "Reviews are generally favorable but not uniform. Wikipedia's article, read on December 26, lists 83 percent approval from 24 critics on Rotten Tomatoes and 69 out of 100 on Metacritic. Critics praised McLaughlin and the production design, and faulted the pacing and the similarity to the films.",
+      "Today.com reports that some viewers are boycotting the show over Rowling's views on transgender people. The plan is to give each of the seven books at least one season. According to Wikipedia, a second season based on Chamber of Secrets was ordered in May 2026 and was filming by September."
+    ],
+    "sources": [
+      {
+        "url": "https://www.today.com/popculture/tv/harry-potter-hbo-series-release-time-cast-reviews-what-know-rcna616280",
+        "title": "Everything We Know About HBO's New Harry Potter Series (Today.com)",
+        "fetched_at": "2026-12-26T07:35:22Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "title": "Harry Potter (TV series) (Wikipedia)",
+        "fetched_at": "2026-12-26T07:35:22Z"
+      }
+    ],
+    "researched_at": "2026-12-26T07:35:48.852Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
