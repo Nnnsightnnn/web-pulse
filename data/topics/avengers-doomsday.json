@@ -6,9 +6,9 @@
     "Avengers: Doomsday | In Theaters December 18"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-25",
-  "days_seen": 21,
-  "phase": "holding",
+  "last_seen": "2026-12-26",
+  "days_seen": 22,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends",
     "polymarket",
@@ -547,6 +547,22 @@
           "title": "Avengers: Doomsday",
           "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
           "rank": 4,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "rank": 3,
           "movement": "holding"
         }
       ]

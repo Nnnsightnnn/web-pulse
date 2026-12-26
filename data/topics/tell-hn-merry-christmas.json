@@ -2,12 +2,13 @@
   "id": "tell-hn-merry-christmas",
   "name": "Tell HN: Merry Christmas",
   "aliases": [
-    "Tell HN: Merry Christmas"
+    "Tell HN: Merry Christmas",
+    "Merry Christmas to all! 🎄"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-26",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
     "bluesky",
     "hackernews",
@@ -52,9 +53,40 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "bluesky",
+        "mastodon-trending"
+      ],
+      "signal": 1.3095238095238095,
+      "items": [
+        {
+          "source": "bluesky",
+          "title": "Merry Christmas to all! 🎄",
+          "url": "https://bsky.app/profile/duckworth.senate.gov/post/3n5isz2tlds2p",
+          "rank": 1,
+          "movement": "new"
+        },
+        {
+          "source": "bluesky",
+          "title": "Merry Christmas to my peeps in the medical field who are working today.     🌟🎁🎄",
+          "url": "https://bsky.app/profile/fooyoo2.bsky.social/post/3n5iq7h5es22b",
+          "rank": 7,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "merry christmas 🎀",
+          "url": "https://hachyderm.io/@molly0xfff/117850347909233383",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

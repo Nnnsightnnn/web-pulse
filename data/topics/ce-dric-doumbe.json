@@ -1,0 +1,35 @@
+{
+  "id": "ce-dric-doumbe",
+  "name": "Cédric Doumbé",
+  "aliases": [
+    "Cédric Doumbé"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Cédric Doumbé",
+          "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+          "rank": 8,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,7 +1,220 @@
 {
-  "generated_at": "2026-12-25T06:15:36.111Z",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T06:15:33.565Z",
+  "date": "2026-12-26",
   "topics": [
+    {
+      "id": "warriors-x-nuggets",
+      "name": "warriors x nuggets",
+      "aliases": [
+        "warriors x nuggets"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 1.356,
+      "url": "https://www.espn.com.br/nba/artigo/_/id/17670003/nba-denver-nuggets-x-golden-state-warriors-onde-assistir-ao-vivo-horario-palpite-encontro-jokic-x-curry",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tell-hn-merry-christmas",
+      "name": "Tell HN: Merry Christmas",
+      "aliases": [
+        "Tell HN: Merry Christmas",
+        "Merry Christmas to all! 🎄"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "days_seen": 2,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 1.31,
+      "url": "https://bsky.app/profile/duckworth.senate.gov/post/3n5isz2tlds2p",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "openpilot-1-0",
+      "name": "OpenPilot 1.0",
+      "aliases": [
+        "OpenPilot 1.0",
+        "\"There's no place like 127.0.0.1\"",
+        "Freenet 1.0"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "days_seen": 3,
+      "sources_seen": [
+        "hackernews",
+        "huggingface",
+        "lemmy"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51052051",
+      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, where a single end-to-end model controls steering, gas and brakes.",
+      "why_now": "comma has just published the 1.0 release, which arrives ten years after the project's 0.1 alpha. Tonight's feed items under this topic, a programming meme and a small Hugging Face model, do not appear to be about it.",
+      "researched_at": "2026-12-21T07:35:37.614Z",
+      "needs_research": true
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "ask-hn-what-fiction-books-have-you-been-reading-in-2026",
+      "name": "Ask HN: What fiction books have you been reading in 2026?",
+      "aliases": [
+        "Ask HN: What fiction books have you been reading in 2026?"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-26",
+      "days_seen": 22,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": false
+    },
+    {
+      "id": "thin-nbp-wires-outperform-copper-in-computer-chips",
+      "name": "Thin NbP wires outperform copper in computer chips",
+      "aliases": [
+        "Thin NbP wires outperform copper in computer chips"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51055742",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-26",
+      "days_seen": 33,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "anya-taylor-joy",
+      "name": "anya taylor-joy",
+      "aliases": [
+        "anya taylor-joy"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "clint-eastwood-the-gorillaz-song",
       "name": "clint eastwood? the gorillaz song?",
@@ -13,19 +226,119 @@
       ],
       "phase": "holding",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
-      "days_seen": 3,
+      "last_seen": "2026-12-26",
+      "days_seen": 4,
       "sources_seen": [
         "bluesky",
         "hackernews",
         "lemmy",
         "wikipedia"
       ],
-      "signal": 0.914,
+      "signal": 0.16,
       "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
       "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
       "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
       "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
+    },
+    {
+      "id": "saturday-night-special",
+      "name": "Saturday night special",
+      "aliases": [
+        "Saturday night special"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ce-dric-doumbe",
+      "name": "Cédric Doumbé",
+      "aliases": [
+        "Cédric Doumbé"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-further-mis-adventures-of-cliff-booth",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "george-michael",
+      "name": "George Michael",
+      "aliases": [
+        "George Michael"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/George_Michael",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -34,7 +347,7 @@
       "aliases": [
         "Open-source AI backers are organizing for a Washington fight"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -54,7 +367,7 @@
       "aliases": [
         "roblox"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -74,7 +387,7 @@
       "aliases": [
         "What's New in Ruby 4.1"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -89,55 +402,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-25",
-      "days_seen": 32,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "tell-hn-merry-christmas",
-      "name": "Tell HN: Merry Christmas",
-      "aliases": [
-        "Tell HN: Merry Christmas"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "mastodon-trending"
-      ],
-      "signal": 0.308,
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "bbc-tv-schedule-christmas-day",
       "name": "bbc tv schedule christmas day",
       "aliases": [
         "bbc tv schedule christmas day"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -157,7 +427,7 @@
       "aliases": [
         "Getting Started with Open Models"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -172,56 +442,12 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-25",
-      "days_seen": 21,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
-      "researched_at": "2026-12-18T07:35:21.606Z",
-      "needs_research": false
-    },
-    {
       "id": "papa-lea-o-xiv-missa-do-galo",
       "name": "papa leão xiv missa do galo",
       "aliases": [
         "papa leão xiv missa do galo"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -241,7 +467,7 @@
       "aliases": [
         "florence pugh"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -256,32 +482,12 @@
       "needs_research": false
     },
     {
-      "id": "the-further-mis-adventures-of-cliff-booth",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "aliases": [
-        "The Further Mis-Adventures of Cliff Booth"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "xxx-return-of-xander-cage",
       "name": "XXX: Return of Xander Cage",
       "aliases": [
         "XXX: Return of Xander Cage"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-25",
       "days_seen": 2,
@@ -296,32 +502,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "dune-part-three",
       "name": "Dune: Part Three",
       "aliases": [
         "Dune: Part Three"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-25",
       "days_seen": 8,
@@ -909,7 +1095,7 @@
       "aliases": [
         "australian cricket team"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -929,7 +1115,7 @@
       "aliases": [
         "\"I can't give you that tokenizer\""
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -949,7 +1135,7 @@
       "aliases": [
         "brad bird"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -969,7 +1155,7 @@
       "aliases": [
         "DeepSeek prices may be causing Anthropic to influence government regulations"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -989,7 +1175,7 @@
       "aliases": [
         "broncos schedule"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -1009,7 +1195,7 @@
       "aliases": [
         "Kimi K3.2 Flash"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -1030,7 +1216,7 @@
         "lance henriksen",
         "Lance Henriksen"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
       "days_seen": 2,
@@ -1051,7 +1237,7 @@
       "aliases": [
         "steelers schedule"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -1071,7 +1257,7 @@
       "aliases": [
         "Avengers: Secret Wars"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
       "days_seen": 6,
@@ -1091,7 +1277,7 @@
       "aliases": [
         "Killing of JonBenét Ramsey"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-22",
       "days_seen": 12,
@@ -1111,7 +1297,7 @@
       "aliases": [
         "Nick Cannon"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -1131,7 +1317,7 @@
       "aliases": [
         "Winter solstice"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "days_seen": 1,
@@ -1164,29 +1350,6 @@
       "summary": "A personal blog post dated December 20, 2026 in which a long-time paying Anthropic customer announces they are cancelling their Claude subscriptions and deleting the app.",
       "why_now": "The post reached the top of Hacker News, where the thread (over 1,100 points and 570 comments when read) turned into a debate about Anthropic's reported decision to restrict access to its most capable internal models.",
       "researched_at": "2026-12-21T07:35:37.558Z",
-      "needs_research": false
-    },
-    {
-      "id": "openpilot-1-0",
-      "name": "OpenPilot 1.0",
-      "aliases": [
-        "OpenPilot 1.0",
-        "\"There's no place like 127.0.0.1\""
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
-      "days_seen": 2,
-      "sources_seen": [
-        "hackernews",
-        "huggingface",
-        "lemmy"
-      ],
-      "signal": 0.542,
-      "url": "https://lemmy.world/post/55950746",
-      "summary": "openpilot 1.0 is the first major release of comma.ai's open-source driver-assistance software, where a single end-to-end model controls steering, gas and brakes.",
-      "why_now": "comma has just published the 1.0 release, which arrives ten years after the project's 0.1 alpha. Tonight's feed items under this topic, a programming meme and a small Hugging Face model, do not appear to be about it.",
-      "researched_at": "2026-12-21T07:35:37.614Z",
       "needs_research": false
     },
     {
@@ -2408,213 +2571,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "aliases": [
-        "GPT-6.3 Astra",
-        "GPT-6.3 Astra is a beast at video creation and 3D modeling"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15",
-      "days_seen": 2,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "summary": "GPT-6.3 Astra is OpenAI's new flagship model, rolling out in ChatGPT and Codex for paid plans and available in the API as gpt-6.3-astra.",
-      "why_now": "Early users are sharing 3D, animation and game demos built with it, and a Hacker News post on Simon Willison's write-up reached the top of the front page.",
-      "researched_at": "2026-12-15T07:35:30.378Z",
-      "needs_research": false
-    },
-    {
-      "id": "lakers-vs-pelicans",
-      "name": "lakers vs pelicans",
-      "aliases": [
-        "lakers vs pelicans"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-injury-report-211838642.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "morre-irma-o-do-cantor-bruno",
-      "name": "morre irmão do cantor bruno",
-      "aliases": [
-        "morre irmão do cantor bruno"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/14/morre-irmao-do-cantor-bruno-da-dupla-com-marrone.ghtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "skydive",
-      "name": "Skydive",
-      "aliases": [
-        "Skydive"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50895017",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "harry-brook-psl-offer",
-      "name": "harry brook psl offer",
-      "aliases": [
-        "harry brook psl offer"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-doomsday-magneto-vs-incursion-trailer-2026-marvel",
-      "name": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
-      "aliases": [
-        "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
-        "marvel avengers doomsday"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.2,
-      "url": "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "coherelabs-cohere-transcribe-2-0",
-      "name": "CohereLabs/cohere-transcribe-2.0",
-      "aliases": [
-        "CohereLabs/cohere-transcribe-2.0"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-15",
-      "days_seen": 4,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.163,
-      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "deen-castronovo",
-      "name": "Deen Castronovo",
-      "aliases": [
-        "Deen Castronovo"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "fifa-u-17",
-      "name": "fifa u-17ワールドカップ",
-      "aliases": [
-        "fifa u-17ワールドカップ"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://news.yahoo.co.jp/articles/bf8ab3ecb44d04d93b5c05aad91df416b0607929",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dick-van-dyke",
-      "name": "Dick Van Dyke",
-      "aliases": [
-        "Dick Van Dyke"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "tell-hn-merry-christmas",
+    "king-2026-film",
+    "openpilot-1-0",
+    "harry-potter-tv-series"
+  ]
 }

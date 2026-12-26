@@ -1,0 +1,35 @@
+{
+  "id": "harry-potter-tv-series",
+  "name": "Harry Potter (TV series)",
+  "aliases": [
+    "Harry Potter (TV series)"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Harry Potter (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

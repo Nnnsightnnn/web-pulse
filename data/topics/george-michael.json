@@ -1,0 +1,35 @@
+{
+  "id": "george-michael",
+  "name": "George Michael",
+  "aliases": [
+    "George Michael"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "George Michael",
+          "url": "https://en.wikipedia.org/wiki/George_Michael",
+          "rank": 10,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

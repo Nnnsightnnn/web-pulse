@@ -1,0 +1,51 @@
+{
+  "id": "warriors-x-nuggets",
+  "name": "warriors x nuggets",
+  "aliases": [
+    "warriors x nuggets"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 1.3555555555555556,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "warriors x nuggets",
+          "url": "https://www.espn.com.br/nba/artigo/_/id/17670003/nba-denver-nuggets-x-golden-state-warriors-onde-assistir-ao-vivo-horario-palpite-encontro-jokic-x-curry",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "google-trends",
+          "title": "warriors vs nuggets",
+          "url": "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
+          "rank": 18,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Nuggets vs. Warriors",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-25",
+          "rank": 1,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

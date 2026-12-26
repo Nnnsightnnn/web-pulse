@@ -1,0 +1,35 @@
+{
+  "id": "saturday-night-special",
+  "name": "Saturday night special",
+  "aliases": [
+    "Saturday night special"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Saturday night special",
+          "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

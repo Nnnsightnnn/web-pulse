@@ -1,51 +1,57 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T06:15:36.111Z",
-  "lede": "New today: a backdoor reported in the upstream code of anacron, a Linux tool that runs scheduled jobs, said to have been there since December 2025. It has 452 points on Hacker News and is trending on Mastodon too. Clint Eastwood, who died on December 22 at 96, is Wikipedia's most-read article for a second day, with 892,220 views. Christmas greetings are the one thing that surfaced on three feeds at once.",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:15:33.565Z",
+  "lede": "King (2026 film) climbed from third to first on Wikipedia with 617,898 views, while searchers in India looked up what the movie has collected. New today, Nuggets against Warriors turned up in two feeds at once: a top search in Brazil and the busiest market on Polymarket, with about $2.4 million traded in 24 hours. Christmas greetings carried into a second day on the social feeds, and Freenet 1.0 debuted at the top of Hacker News with 921 points.",
   "throughlines": [
     {
-      "title": "Tell HN: Merry Christmas",
-      "gist": "New today: holiday greetings showed up on Hacker News, Bluesky and Mastodon together, with the Hacker News thread at 1,152 points and 360 comments.",
+      "title": "Merry Christmas to all! 🎄",
+      "gist": "Holiday greetings are in their second day on the feeds, led by Senator Tammy Duckworth's Bluesky post with 11,507 likes, a sign of a quiet, seasonal news day rather than a single breaking story.",
       "sources": [
         "bluesky",
-        "hackernews",
         "mastodon-trending"
       ],
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "url": "https://bsky.app/profile/duckworth.senate.gov/post/3n5isz2tlds2p",
       "kind": "cluster",
       "topic_id": "tell-hn-merry-christmas",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "climbing",
+      "days_seen": 2,
       "first_seen": "2026-12-25",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#tell-hn-merry-christmas"
     },
     {
-      "title": "Clint Eastwood",
-      "gist": "The actor and Oscar-winning director died on December 22 at age 96, and on the third day of the story his page is still Wikipedia's most read, with 892,220 views.",
+      "title": "warriors x nuggets",
+      "gist": "New today, the Christmas night NBA game drew searches in Brazil, where ESPN Brasil billed it as Jokic against Curry, and Polymarket had the Nuggets at 99.95% when the feeds were read.",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "url": "https://www.espn.com.br/nba/artigo/_/id/17670003/nba-denver-nuggets-x-golden-state-warriors-onde-assistir-ao-vivo-horario-palpite-encontro-jokic-x-curry",
+      "kind": "cluster",
+      "topic_id": "warriors-x-nuggets",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-26",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#warriors-x-nuggets"
+    },
+    {
+      "title": "King (2026 film)",
+      "gist": "On its third day in the feeds, the film moved up from third to first on Wikipedia with 617,898 views, about 172,000 more than the Harry Potter TV series in second.",
       "sources": [
         "wikipedia"
       ],
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "kind": "single",
-      "topic_id": "clint-eastwood-the-gorillaz-song",
-      "phase": "holding",
+      "topic_id": "king-2026-film",
+      "phase": "climbing",
       "days_seen": 3,
-      "first_seen": "2026-12-23",
-      "why": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clint-eastwood-the-gorillaz-song"
-    },
-    {
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "gist": "An AI skill that supplies design guidance for building app interfaces across platforms, it climbed from 14th to first on GitHub trending with 1,251 stars today, its third day on the list.",
-      "sources": [
-        "github"
-      ],
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "kind": "single"
+      "first_seen": "2026-12-16",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#king-2026-film"
     }
   ],
-  "strength": 57,
+  "strength": 54,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
