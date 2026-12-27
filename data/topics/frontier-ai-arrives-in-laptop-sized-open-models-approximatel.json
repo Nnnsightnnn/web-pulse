@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "An Epoch AI analysis estimating that open-weight models small enough to run on a high-end laptop match the capabilities of the best AI models about 11 months after those first appear.",
+    "why_now": "Epoch published the analysis on December 22, and it reached the top of Hacker News, where commenters are arguing over whether a combined benchmark score reflects how small models perform in real work.",
+    "background": [
+      "Epoch defines laptop-sized as under 40 billion parameters, able to fit on a 48GB MacBook Pro. On its Epoch Capabilities Index, such models took 11.2 months on average to match the frontier, with a 90% confidence interval of 9.8 to 12.2 months.",
+      "The average hides a widening gap: Epoch puts the lag at 6.3 months in January 2024 and 16.2 months in December 2026. It also varies by skill. Small open models trail by about 5 to 7 months on some agentic coding and STEM tests, but by 28.5 months on a test of factual recall, and Epoch says some of the shorter figures are lower bounds because scores are missing.",
+      "The top Hacker News comment disputes the index's rough equivalence between GPT-5 and a 27-billion-parameter Qwen model. Other users report that local models are weaker on long, complex tasks, while some defend the approach of combining many benchmarks."
+    ],
+    "sources": [
+      {
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later (Epoch AI)",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51062875",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      }
+    ],
+    "researched_at": "2026-12-27T07:35:55.907Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

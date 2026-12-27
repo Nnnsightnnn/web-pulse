@@ -24,6 +24,26 @@
       "needs_research": false
     },
     {
+      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
+      "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "aliases": [
+        "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "summary": "An Epoch AI analysis estimating that open-weight models small enough to run on a high-end laptop match the capabilities of the best AI models about 11 months after those first appear.",
+      "why_now": "Epoch published the analysis on December 22, and it reached the top of Hacker News, where commenters are arguing over whether a combined benchmark score reflects how small models perform in real work.",
+      "researched_at": "2026-12-27T07:35:55.907Z",
+      "needs_research": false
+    },
+    {
       "id": "king-2026-film",
       "name": "King (2026 film)",
       "aliases": [
@@ -44,26 +64,6 @@
       "needs_research": false
     },
     {
-      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
-      "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "aliases": [
-        "Frontier AI arrives in laptop-sized open models approximately 11 months later"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51062875",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "avengers-doomsday",
       "name": "Avengers: Doomsday",
       "aliases": [
@@ -82,10 +82,10 @@
       ],
       "signal": 0.507,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
-      "researched_at": "2026-12-18T07:35:21.606Z",
-      "needs_research": true
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
+      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
+      "researched_at": "2026-12-27T07:35:55.833Z",
+      "needs_research": false
     },
     {
       "id": "clippers-x-grizzlies",
@@ -123,10 +123,10 @@
       ],
       "signal": 0.4,
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A one-hour Christmas episode of the BBC comedy detective series Ludwig, starring David Mitchell and Anna Maxwell Martin, with former Poirot star David Suchet as a guest suspect.",
+      "why_now": "The special aired on BBC One at 9pm on December 26 and was due on BritBox on December 27. Critical coverage has praised Suchet while finding the mystery itself rushed.",
+      "researched_at": "2026-12-27T07:35:55.871Z",
+      "needs_research": false
     },
     {
       "id": "osai-defense-ai-you-control-not-ai-that-controls-you",
@@ -143,27 +143,26 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=51070257",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "OSAI Defense is a US advocacy group that campaigns to protect open-weight AI models and open-source software from restrictive regulation. Its president is Eric S. Raymond, a past president of the Open Source Initiative.",
+      "why_now": "The group's website was posted to Hacker News, where it prompted a debate over whether publishing AI model weights is protected speech and whether the government could restrict it.",
+      "researched_at": "2026-12-27T07:35:55.944Z",
+      "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
+      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo",
+      "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "aliases": [
-        ".xxx",
-        "XXX (film series)"
+        "Filling arbitrary shapes with non-overlapping procedural floral patterns"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
+      "phase": "new",
+      "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "days_seen": 34,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "hackernews"
       ],
       "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "url": "https://news.ycombinator.com/item?id=51065904",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -190,40 +189,21 @@
       "needs_research": false
     },
     {
-      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo",
-      "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "id": "xxx",
+      "name": ".xxx",
       "aliases": [
-        "Filling arbitrary shapes with non-overlapping procedural floral patterns"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=51065904",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
+        ".xxx",
+        "XXX (film series)"
       ],
       "phase": "climbing",
-      "first_seen": "2026-12-25",
+      "first_seen": "2026-11-15",
       "last_seen": "2026-12-27",
-      "days_seen": 3,
+      "days_seen": 34,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -244,6 +224,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2491,10 +2491,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
-    "avengers-doomsday",
-    "david-suchet-ludwig-christmas-special",
-    "osai-defense-ai-you-control-not-ai-that-controls-you"
-  ]
+  "research_queue": []
 }

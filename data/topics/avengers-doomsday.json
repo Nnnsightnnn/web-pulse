@@ -593,25 +593,54 @@
     }
   ],
   "explainer": {
-    "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-    "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+    "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
+    "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
     "background": [
-      "The story follows a collapsing multiverse in which universes are destroyed in incursion events, with heroes from the Avengers, Fantastic Four and X-Men uniting against Doctor Doom. Stephen McFeely and Michael Waldron wrote the screenplay, and the film runs 150 minutes.",
-      "It began as Avengers: The Kang Dynasty, announced in July 2022, and was reworked after Jonathan Majors left the project. Downey's casting as Doom was announced in July 2024. Filming ran from April to September 2025, mainly at Pinewood Studios in England.",
-      "Wikipedia, the only page read tonight, gives a budget estimate of 400 to 500 million dollars and says the US IMAX release was delayed for at least three weeks because of Dune: Part Three."
+      "The film opened to $365.3 million domestically, which Wikipedia lists as a record opening weekend for the US and Canada. The story brings together the Avengers, the Fantastic Four and the X-Men as the multiverse collapses.",
+      "Christmas Day sales were put at about $38.6 million, second only to Star Wars: The Force Awakens in 2015. The projected weekend would rank as the fourth-best second weekend, behind The Force Awakens, Endgame and Spider-Man: Brand New Day. These weekend figures are projections, not final counts.",
+      "Reviews have been mostly negative, with critics calling the film messy and overstuffed while praising Downey. Wikipedia lists it as the third-highest-grossing film of 2026. A sequel, Avengers: Secret Wars, is scheduled for December 17, 2027."
     ],
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
         "title": "Avengers: Doomsday (Wikipedia)",
-        "fetched_at": "2026-12-18T07:35:21Z"
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-second-weekend-drop-revealed-heres-what-it-means-for-the-mcu-movies-box-office-a231704",
+        "title": "Avengers: Doomsday's Second Weekend Drop Revealed (ComicBookMovie.com)",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://comicbook.com/movies/news/doomsday-just-tied-bvs-for-a-box-office-milestone-nobody-wants-but-posts-impressive-christmas-day-sales/",
+        "title": "Doomsday Just Tied BvS For a Box Office Milestone (ComicBook.com)",
+        "fetched_at": "2026-12-27T07:35:55Z"
       }
     ],
-    "researched_at": "2026-12-18T07:35:21.606Z",
+    "researched_at": "2026-12-27T07:35:55.833Z",
     "phase_at_research": "climbing",
     "engine": "ai"
   },
   "explainer_history": [
+    {
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "background": [
+        "The story follows a collapsing multiverse in which universes are destroyed in incursion events, with heroes from the Avengers, Fantastic Four and X-Men uniting against Doctor Doom. Stephen McFeely and Michael Waldron wrote the screenplay, and the film runs 150 minutes.",
+        "It began as Avengers: The Kang Dynasty, announced in July 2022, and was reworked after Jonathan Majors left the project. Downey's casting as Doom was announced in July 2024. Filming ran from April to September 2025, mainly at Pinewood Studios in England.",
+        "Wikipedia, the only page read tonight, gives a budget estimate of 400 to 500 million dollars and says the US IMAX release was delayed for at least three weeks because of Dune: Part Three."
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+          "title": "Avengers: Doomsday (Wikipedia)",
+          "fetched_at": "2026-12-18T07:35:21Z"
+        }
+      ],
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "phase_at_research": "climbing",
+      "engine": "ai"
+    },
     {
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom. It opens in the US on 18 December 2026.",
       "why_now": "The world premiere was held on 14 December 2026 in Los Angeles, days before release, and opening-weekend forecasts are drawing attention.",
@@ -631,5 +660,5 @@
       "engine": "ai"
     }
   ],
-  "needs_research": true
+  "needs_research": false
 }

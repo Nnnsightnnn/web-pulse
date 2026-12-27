@@ -29,7 +29,40 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "OSAI Defense is a US advocacy group that campaigns to protect open-weight AI models and open-source software from restrictive regulation. Its president is Eric S. Raymond, a past president of the Open Source Initiative.",
+    "why_now": "The group's website was posted to Hacker News, where it prompted a debate over whether publishing AI model weights is protected speech and whether the government could restrict it.",
+    "background": [
+      "The group says AI should not be controlled by a few companies, and argues that only open source can prevent AI from spying on or misleading its users. That is the group's own position.",
+      "Its policy tracker lists it as opposed to the TRACE Act, H.R. 11301, and it runs campaigns asking people to tell Congress 'No ID Checks for Open Models' and 'Keep AI Open'. Its advisors include Rocky Linux founder Gregory Kurtzer and digital rights activist Brittany Kaiser. The pages reviewed did not state its legal status or funding.",
+      "On Hacker News, one commenter argued that model weights are speech, citing the publication of PGP encryption source code as a book. Another countered that speech can be restricted for compelling national security reasons. A commenter also said the site looked unfinished, and another replied that it is new."
+    ],
+    "sources": [
+      {
+        "url": "https://osaidefense.org/",
+        "title": "OSAI Defense home page",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://osaidefense.org/about/",
+        "title": "About OSAI Defense",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://osaidefense.org/who-we-are/",
+        "title": "Who We Are (OSAI Defense)",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51070257",
+        "title": "Hacker News discussion",
+        "fetched_at": "2026-12-27T07:35:55Z"
+      }
+    ],
+    "researched_at": "2026-12-27T07:35:55.944Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
