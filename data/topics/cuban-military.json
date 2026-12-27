@@ -1,0 +1,35 @@
+{
+  "id": "cuban-military",
+  "name": "cuban military",
+  "aliases": [
+    "cuban military"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "cuban military",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

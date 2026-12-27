@@ -5,9 +5,9 @@
     "The Further Mis-Adventures of Cliff Booth"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "days_seen": 2,
-  "phase": "holding",
+  "last_seen": "2026-12-27",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -41,6 +41,22 @@
           "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
           "rank": 9,
           "movement": "falling"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+          "rank": 7,
+          "movement": "climbing"
         }
       ]
     }

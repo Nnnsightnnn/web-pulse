@@ -5,10 +5,11 @@
     "Harry Potter (TV series)"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-27",
+  "days_seen": 2,
+  "phase": "climbing",
   "sources_seen": [
+    "lemmy",
     "wikipedia"
   ],
   "timeline": [
@@ -24,6 +25,30 @@
           "title": "Harry Potter (TV series)",
           "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
           "rank": 2,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 1.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Harry Potter (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "rank": 2,
+          "movement": "holding"
+        },
+        {
+          "source": "lemmy",
+          "title": "There is no ethical consumption of HBO’s Harry Potter series",
+          "url": "https://lemmy.world/post/56217377",
+          "rank": 5,
           "movement": "new"
         }
       ]

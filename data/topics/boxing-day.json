@@ -1,0 +1,35 @@
+{
+  "id": "boxing-day",
+  "name": "Boxing Day",
+  "aliases": [
+    "Boxing Day"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Boxing Day",
+          "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

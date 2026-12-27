@@ -1,0 +1,35 @@
+{
+  "id": "osai-defense-ai-you-control-not-ai-that-controls-you",
+  "name": "OSAI Defense: AI You Control, Not AI That Controls You",
+  "aliases": [
+    "OSAI Defense: AI You Control, Not AI That Controls You"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,44 @@
+{
+  "id": "clippers-x-grizzlies",
+  "name": "clippers x grizzlies",
+  "aliases": [
+    "clippers x grizzlies"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.5,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "clippers x grizzlies",
+          "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
+          "rank": 10,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Grizzlies vs. Clippers",
+          "url": "https://polymarket.com/event/nba-mem-lac-2026-12-26",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

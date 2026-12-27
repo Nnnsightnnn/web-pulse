@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-27T06:15:32.731Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Grizzlies vs. Clippers",
+      "url": "https://polymarket.com/event/nba-mem-lac-2026-12-26",
+      "volume_24h": 1526335.733329,
+      "volume_total": 1532742.301315,
+      "liquidity": 485848.31344,
+      "yes_price": 0.9995,
+      "leader": {
+        "name": "Grizzlies",
+        "price": 0.9995
+      },
+      "end_date": "2026-12-27T03:30:00Z",
+      "outcomes": [
+        "Grizzlies",
+        "Clippers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "US strike on Cuba by December 31?",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+      "volume_24h": 987460.979687,
+      "volume_total": 7751432.547894,
+      "liquidity": 140606.408437227,
+      "yes_price": 0.154,
+      "leader": {
+        "name": "No",
+        "price": 0.846
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 2,
+      "movement": "holding"
+    },
+    {
+      "rank": 3,
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "volume_24h": 848501.423497,
+      "volume_total": 6122414.681101,
+      "liquidity": 254409.910883462,
+      "yes_price": 0.0625,
+      "leader": {
+        "name": "No",
+        "price": 0.9375
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 4,
+      "movement": "holding"
+    },
+    {
+      "rank": 4,
+      "title": "Will John McEntee win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 376390.707852,
+      "volume_total": 1376578.041392,
+      "liquidity": 285199.22536105,
+      "yes_price": 0.0415,
+      "leader": {
+        "name": "No",
+        "price": 0.9585
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 5,
+      "title": "Putin out as President of Russia by December 31, 2026?",
+      "url": "https://polymarket.com/event/putin-out-before-2027",
+      "volume_24h": 322294.87125,
+      "volume_total": 30947644.125323,
+      "liquidity": 266226.881915,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Israel x Iran ceasefire continues through December 28?",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume_24h": 274130.067499,
+      "volume_total": 619303.693986,
+      "liquidity": 26200.44618104,
+      "yes_price": 0.976,
+      "leader": {
+        "name": "Yes",
+        "price": 0.976
+      },
+      "end_date": "2026-12-29T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 12,
+      "movement": "climbing"
+    },
+    {
+      "rank": 7,
+      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume_24h": 223959.112451,
+      "volume_total": 6926605.937652,
+      "liquidity": 110681.024719142,
+      "yes_price": 0.004,
+      "leader": {
+        "name": "No",
+        "price": 0.996
+      },
+      "end_date": "2027-01-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 8,
+      "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 199010.57,
+      "volume_total": 49707405.616236,
+      "liquidity": 1741393.81372,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 172240.89923,
+      "volume_total": 24337702.710946,
+      "liquidity": 167076.807893036,
+      "yes_price": 0.0085,
+      "leader": {
+        "name": "No",
+        "price": 0.9915
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 3,
+      "movement": "falling"
+    },
+    {
+      "rank": 10,
+      "title": "Spread: Panthers (-2.5)",
+      "url": "https://polymarket.com/event/nfl-car-pit-2026-12-27",
+      "volume_24h": 162739.743169,
+      "volume_total": 170797.304955,
+      "liquidity": 508811.51499897,
+      "yes_price": 0.545,
+      "leader": {
+        "name": "Panthers",
+        "price": 0.545
+      },
+      "end_date": "2026-12-27T18:00:00Z",
+      "outcomes": [
+        "Panthers",
+        "Steelers"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "Will Chelsea FC win on 2026-12-27?",
+      "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
+      "volume_24h": 159176.222074,
+      "volume_total": 164244.824485,
+      "liquidity": 483227.18031459,
+      "yes_price": 0.585,
+      "leader": {
+        "name": "Yes",
+        "price": 0.585
+      },
+      "end_date": "2026-12-27T14:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Will the Iranian regime fall before 2027?",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume_24h": 150931.264449,
+      "volume_total": 35029910.813517,
+      "liquidity": 820005.858490002,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 6,
+      "movement": "falling"
+    },
+    {
+      "rank": 13,
+      "title": "Will John McEntee win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume_24h": 130151.851725,
+      "volume_total": 3175481.87355,
+      "liquidity": 631945.588232579,
+      "yes_price": 0.0845,
+      "leader": {
+        "name": "No",
+        "price": 0.9155
+      },
+      "end_date": "2028-11-07T00:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 19,
+      "movement": "climbing"
+    },
+    {
+      "rank": 14,
+      "title": "W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli",
+      "url": "https://polymarket.com/event/itf-milova2-yamala1-2026-12-27",
+      "volume_24h": 122164.058566,
+      "volume_total": 122164.058566,
+      "liquidity": 124263.3465,
+      "yes_price": 0.48,
+      "leader": {
+        "name": "Sahaja Yamalapalli",
+        "price": 0.52
+      },
+      "end_date": "2027-01-03T04:30:00Z",
+      "outcomes": [
+        "Victoria Milovanova",
+        "Sahaja Yamalapalli"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Cuban regime falls by December 31, 2026?",
+      "url": "https://polymarket.com/event/cuban-regime-falls-in-2026",
+      "volume_24h": 116845.947401,
+      "volume_total": 2498556.278764,
+      "liquidity": 147471.702118349,
+      "yes_price": 0.0245,
+      "leader": {
+        "name": "No",
+        "price": 0.9755
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 14,
+      "movement": "holding"
+    },
+    {
+      "rank": 16,
+      "title": "Will the U.S. invade Iran before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_24h": 112998.060084,
+      "volume_total": 85429436.87047,
+      "liquidity": 338236.65457403,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 15,
+      "movement": "holding"
+    },
+    {
+      "rank": 17,
+      "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
+      "volume_24h": 111889.74721,
+      "volume_total": 27352688.72454,
+      "liquidity": 214901.385687582,
+      "yes_price": 0.0045,
+      "leader": {
+        "name": "No",
+        "price": 0.9955
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 18,
+      "title": "Will Google have the best AI model at the end of December 2026?",
+      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+      "volume_24h": 108603.285454,
+      "volume_total": 2000023.025907,
+      "liquidity": 67805.166526176,
+      "yes_price": 0.0755,
+      "leader": {
+        "name": "No",
+        "price": 0.9245
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 19,
+      "title": "Thunder vs. Rockets",
+      "url": "https://polymarket.com/event/nba-okc-hou-2026-12-27",
+      "volume_24h": 107559.144238,
+      "volume_total": 109217.997208,
+      "liquidity": 200116.27831565,
+      "yes_price": 0.115,
+      "leader": {
+        "name": "Rockets",
+        "price": 0.885
+      },
+      "end_date": "2026-12-27T20:30:00Z",
+      "outcomes": [
+        "Thunder",
+        "Rockets"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "Real Madrid CF vs. Getafe CF: Getafe CF O/U 3.5 Corners",
+      "url": "https://polymarket.com/event/lal-rea-get-2027-01-03-total-corners",
+      "volume_24h": 100602.651111,
+      "volume_total": 100602.651111,
+      "liquidity": 144625.7661884,
+      "yes_price": 0.42,
+      "leader": {
+        "name": "Under",
+        "price": 0.58
+      },
+      "end_date": "2027-01-03T15:15:00Z",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
+      "url": "https://polymarket.com/event/epl-2027-champion-20260701200428749",
+      "volume_24h": 98912.511776,
+      "volume_total": 2019208.230938,
+      "liquidity": 352368.31165499,
+      "yes_price": 0.0085,
+      "leader": {
+        "name": "No",
+        "price": 0.9915
+      },
+      "end_date": "2027-05-30T23:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 22,
+      "title": "Will Xavier Bertrand win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 94261.18,
+      "volume_total": 7895388.834331,
+      "liquidity": 410017.38083,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 90235.672747,
+      "volume_total": 5718134.437185,
+      "liquidity": 1147478.34743779,
+      "yes_price": 0.105,
+      "leader": {
+        "name": "No",
+        "price": 0.895
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 24,
+      "title": "Will Variational launch a token by December 31, 2026?",
+      "url": "https://polymarket.com/event/will-variational-launch-a-token-in-2025",
+      "volume_24h": 89907.913026,
+      "volume_total": 3243744.219609,
+      "liquidity": 174355.055786764,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 6,
+      "prior_rank": 16,
+      "movement": "falling"
+    },
+    {
+      "rank": 25,
+      "title": "Spread: Jets (-2.5)",
+      "url": "https://polymarket.com/event/nfl-ne-nyj-2026-12-27",
+      "volume_24h": 86942.525452,
+      "volume_total": 128862.298599,
+      "liquidity": 388098.12313116,
+      "yes_price": 0.525,
+      "leader": {
+        "name": "Jets",
+        "price": 0.525
+      },
+      "end_date": "2026-12-27T18:00:00Z",
+      "outcomes": [
+        "Jets",
+        "Patriots"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

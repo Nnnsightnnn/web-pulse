@@ -1,14 +1,367 @@
 {
-  "generated_at": "2026-12-26T06:15:33.565Z",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-27T06:15:33.566Z",
+  "date": "2026-12-27",
   "topics": [
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "days_seen": 2,
+      "sources_seen": [
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 1.1,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-27",
+      "days_seen": 4,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
+      "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "aliases": [
+        "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-27",
+      "days_seen": 23,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.507,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
+      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
+      "researched_at": "2026-12-18T07:35:21.606Z",
+      "needs_research": true
+    },
+    {
+      "id": "clippers-x-grizzlies",
+      "name": "clippers x grizzlies",
+      "aliases": [
+        "clippers x grizzlies"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.5,
+      "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "david-suchet-ludwig-christmas-special",
+      "name": "david suchet ludwig christmas special",
+      "aliases": [
+        "david suchet ludwig christmas special"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "osai-defense-ai-you-control-not-ai-that-controls-you",
+      "name": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "aliases": [
+        "OSAI Defense: AI You Control, Not AI That Controls You"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51070257",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-27",
+      "days_seen": 34,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "powerball-winning-numbers",
+      "name": "powerball winning numbers",
+      "aliases": [
+        "powerball winning numbers"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-045052250.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo",
+      "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "aliases": [
+        "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51065904",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cuban-military",
+      "name": "cuban military",
+      "aliases": [
+        "cuban military"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "clint-eastwood-the-gorillaz-song",
+      "name": "clint eastwood? the gorillaz song?",
+      "aliases": [
+        "clint eastwood? the gorillaz song?",
+        "Clint Eastwood",
+        "Clint Eastwood filmography",
+        "Personal life of Clint Eastwood"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-27",
+      "days_seen": 5,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
+      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
+      "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
+    },
+    {
+      "id": "the-further-mis-adventures-of-cliff-booth",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "bel-powley",
+      "name": "Bel Powley",
+      "aliases": [
+        "Bel Powley"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "days_seen": 9,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
+      "needs_research": false
+    },
+    {
+      "id": "boxing-day",
+      "name": "Boxing Day",
+      "aliases": [
+        "Boxing Day"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "warriors-x-nuggets",
       "name": "warriors x nuggets",
       "aliases": [
         "warriors x nuggets"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -30,7 +383,7 @@
         "Tell HN: Merry Christmas",
         "Merry Christmas to all! 🎄"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
       "days_seen": 2,
@@ -47,26 +400,6 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
-      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
-      "researched_at": "2026-12-26T07:35:37.513Z",
-      "needs_research": false
-    },
-    {
       "id": "openpilot-1-0",
       "name": "OpenPilot 1.0",
       "aliases": [
@@ -74,7 +407,7 @@
         "\"There's no place like 127.0.0.1\"",
         "Freenet 1.0"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-26",
       "days_seen": 3,
@@ -96,7 +429,7 @@
       "aliases": [
         "Ask HN: What fiction books have you been reading in 2026?"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -111,56 +444,12 @@
       "needs_research": false
     },
     {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
-      "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-26",
-      "days_seen": 22,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "why_now": "The film opens in US cinemas today, 18 December 2026, after a world premiere in Los Angeles on 14 December and a UK opening on 16 December.",
-      "researched_at": "2026-12-18T07:35:21.606Z",
-      "needs_research": false
-    },
-    {
       "id": "thin-nbp-wires-outperform-copper-in-computer-chips",
       "name": "Thin NbP wires outperform copper in computer chips",
       "aliases": [
         "Thin NbP wires outperform copper in computer chips"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -180,7 +469,7 @@
       "aliases": [
         "anya taylor-joy"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -195,59 +484,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-26",
-      "days_seen": 33,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "clint-eastwood-the-gorillaz-song",
-      "name": "clint eastwood? the gorillaz song?",
-      "aliases": [
-        "clint eastwood? the gorillaz song?",
-        "Clint Eastwood",
-        "Clint Eastwood filmography",
-        "Personal life of Clint Eastwood"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
-      "days_seen": 4,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "lemmy",
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
-      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
-      "researched_at": "2026-12-24T07:35:53.335Z",
-      "needs_research": false
-    },
-    {
       "id": "saturday-night-special",
       "name": "Saturday night special",
       "aliases": [
         "Saturday night special"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -262,32 +504,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "ce-dric-doumbe",
       "name": "Cédric Doumbé",
       "aliases": [
         "Cédric Doumbé"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -302,32 +524,12 @@
       "needs_research": false
     },
     {
-      "id": "the-further-mis-adventures-of-cliff-booth",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "aliases": [
-        "The Further Mis-Adventures of Cliff Booth"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "george-michael",
       "name": "George Michael",
       "aliases": [
         "George Michael"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -499,26 +701,6 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "fading",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-25",
-      "days_seen": 8,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
-      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
-      "researched_at": "2026-12-20T07:35:35.057Z",
       "needs_research": false
     },
     {
@@ -810,7 +992,7 @@
       "aliases": [
         "patrick stewart"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -830,7 +1012,7 @@
       "aliases": [
         "Starship Caught"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -850,7 +1032,7 @@
       "aliases": [
         "warriors vs mavericks"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -871,7 +1053,7 @@
       "aliases": [
         "bam margera"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -891,7 +1073,7 @@
       "aliases": [
         "Tommy DeVito (American football)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-23",
       "days_seen": 2,
@@ -911,7 +1093,7 @@
       "aliases": [
         "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -931,7 +1113,7 @@
       "aliases": [
         "san antonio weather"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -951,7 +1133,7 @@
       "aliases": [
         "Tell HN: Upvote interesting stories on /newest"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -971,7 +1153,7 @@
       "aliases": [
         "Hollow Knight: Silksong - Steelslayer Teaser"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -993,7 +1175,7 @@
       "aliases": [
         "morrisons"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -1014,7 +1196,7 @@
         "frankie valli",
         "Frankie Valli"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
       "days_seen": 3,
@@ -1035,7 +1217,7 @@
       "aliases": [
         "rick"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -1055,7 +1237,7 @@
       "aliases": [
         "Richard Portnow"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "days_seen": 1,
@@ -1075,7 +1257,7 @@
       "aliases": [
         "XXXX (beer)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-23",
       "days_seen": 4,
@@ -2307,271 +2489,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr",
-      "name": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-      "aliases": [
-        "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-        "The Lord of the Rings: The Hunt for Gollum"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 1.022,
-      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-      "summary": "The Hunt for Gollum is an upcoming Lord of the Rings film directed by Andy Serkis, who also plays Gollum, scheduled for a US release on 17 December 2027.",
-      "why_now": "Per Wikipedia, its first trailer was released in December 2026, alongside news that Nitin Sawhney will replace Howard Shore as composer.",
-      "researched_at": "2026-12-15T07:35:30.415Z",
-      "needs_research": false
-    },
-    {
-      "id": "harry-and-meghan-christmas-card",
-      "name": "harry and meghan christmas card",
-      "aliases": [
-        "harry and meghan christmas card"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "rtings-discovers-tv-firmware-mentioning-their-name-used-to-c",
-      "name": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "aliases": [
-        "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50912948",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "trail-blazers-x-nuggets",
-      "name": "trail blazers x nuggets",
-      "aliases": [
-        "trail blazers x nuggets"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "polymarket"
-      ],
-      "signal": 0.525,
-      "url": "https://russellstreetreport.com/2026/12/15/sports-betting/thescore-bet-promo-code-russell-get-1000-bonus-for-nuggets-trail-blazers/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "name": "AI attack tools are making margin calls on tech debt",
-      "aliases": [
-        "AI attack tools are making margin calls on tech debt"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "mastodon-trending"
-      ],
-      "signal": 0.5,
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "summary": "A Krebs on Security article argues that cheap AI attack tools let small groups exploit long-neglected weaknesses, such as unpatched systems and leaked keys, at a scale once needing large teams.",
-      "why_now": "Brian Krebs published the piece this week, and it drew attention on Hacker News and Mastodon.",
-      "researched_at": "2026-12-16T07:35:18.716Z",
-      "needs_research": false
-    },
-    {
-      "id": "jornada-de-trabalho",
-      "name": "jornada de trabalho",
-      "aliases": [
-        "jornada de trabalho"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "researcher-releases-ios-zero-day-after-no-response-from-appl",
-      "name": "Researcher releases iOS zero-day after no response from Apple",
-      "aliases": [
-        "Researcher releases iOS zero-day after no response from Apple"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50906571",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "darts-results",
-      "name": "darts results",
-      "aliases": [
-        "darts results"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "carlos-alberto-sbt",
-      "name": "carlos alberto sbt",
-      "aliases": [
-        "carlos alberto sbt"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-dispensa-todo-o-elenco-de-a-praca-e-nossa-exceto-humorista-que-e-jurada-do-ratinho.shtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "gov",
-      "name": "gov",
-      "aliases": [
-        "gov"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/15/video-trump-tenta-encerrar-reuniao-do-g20-mas-lula-pede-a-palavra.ghtml",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jacky-jie-cai-liang",
-      "name": "Killing of Jacky Jie Cai Liang",
-      "aliases": [
-        "Killing of Jacky Jie Cai Liang"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "days_seen": 8,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lee-majors",
-      "name": "Lee Majors",
-      "aliases": [
-        "Lee Majors"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "g20",
-      "name": "G20",
-      "aliases": [
-        "G20"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/G20",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
+    "avengers-doomsday",
+    "david-suchet-ludwig-christmas-special",
+    "osai-defense-ai-you-control-not-ai-that-controls-you"
+  ]
 }
