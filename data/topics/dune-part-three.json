@@ -5,9 +5,9 @@
     "Dune: Part Three"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27",
-  "days_seen": 9,
-  "phase": "climbing",
+  "last_seen": "2026-12-28",
+  "days_seen": 10,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -153,6 +153,22 @@
           "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
           "rank": 9,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Dune: Part Three",
+          "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+          "rank": 8,
+          "movement": "holding"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "id": "irandu-vaanam",
+  "name": "Irandu Vaanam",
+  "aliases": [
+    "Irandu Vaanam"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Irandu Vaanam",
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+          "rank": 10,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -8,8 +8,8 @@
     "Personal life of Clint Eastwood"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27",
-  "days_seen": 5,
+  "last_seen": "2026-12-28",
+  "days_seen": 6,
   "phase": "holding",
   "sources_seen": [
     "bluesky",
@@ -122,6 +122,22 @@
     },
     {
       "date": "2026-12-27",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Clint Eastwood",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "rank": 6,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
       "sources": [
         "wikipedia"
       ],

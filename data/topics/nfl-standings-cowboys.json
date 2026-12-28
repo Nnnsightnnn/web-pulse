@@ -1,0 +1,35 @@
+{
+  "id": "nfl-standings-cowboys",
+  "name": "nfl standings cowboys",
+  "aliases": [
+    "nfl standings cowboys"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "nfl standings cowboys",
+          "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

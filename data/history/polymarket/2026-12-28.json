@@ -1,0 +1,532 @@
+{
+  "source": "polymarket",
+  "label": "Polymarket — top 24h volume",
+  "fetched_at": "2026-12-28T06:15:33.556Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Will Karim Bouamrane win the 2027 French presidential election?",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume_24h": 1391096.23,
+      "volume_total": 2726506.379283,
+      "liquidity": 138042.5223,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-04-19T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 2,
+      "title": "US strike on Cuba by December 31?",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+      "volume_24h": 712933.676681,
+      "volume_total": 8464366.224575,
+      "liquidity": 268218.986520013,
+      "yes_price": 0.1185,
+      "leader": {
+        "name": "No",
+        "price": 0.8815
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 5,
+      "prior_rank": 2,
+      "movement": "holding"
+    },
+    {
+      "rank": 3,
+      "title": "Will Wuthering Heights be the top grossing movie of 2026?",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume_24h": 582298.684,
+      "volume_total": 2901572.633591,
+      "liquidity": 40259.177156,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "volume_24h": 506482.846305,
+      "volume_total": 6628897.527406,
+      "liquidity": 190552.254839405,
+      "yes_price": 0.0585,
+      "leader": {
+        "name": "No",
+        "price": 0.9415
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 3,
+      "movement": "holding"
+    },
+    {
+      "rank": 5,
+      "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume_24h": 470962.719393,
+      "volume_total": 7572592.779848,
+      "liquidity": 1131850.56984208,
+      "yes_price": 0.895,
+      "leader": {
+        "name": "Yes",
+        "price": 0.895
+      },
+      "end_date": "2027-01-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 6,
+      "title": "Will 10 Fed rate cuts happen in 2026?",
+      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
+      "volume_24h": 438695.64,
+      "volume_total": 5432790.559516,
+      "liquidity": 91628.98755,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_24h": 371545.700131,
+      "volume_total": 24709248.411077,
+      "liquidity": 251258.23258802,
+      "yes_price": 0.005,
+      "leader": {
+        "name": "No",
+        "price": 0.995
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 9,
+      "movement": "climbing"
+    },
+    {
+      "rank": 8,
+      "title": "Will the U.S. invade Iran before 2027?",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_24h": 351921.539751,
+      "volume_total": 85781358.410221,
+      "liquidity": 429782.852264033,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 16,
+      "movement": "climbing"
+    },
+    {
+      "rank": 9,
+      "title": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume_24h": 304781.886458,
+      "volume_total": 16052640.795479,
+      "liquidity": 510780.952636278,
+      "yes_price": 0.2705,
+      "leader": {
+        "name": "No",
+        "price": 0.7295
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "Trump out as President before 2027?",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+      "volume_24h": 255969.60917,
+      "volume_total": 20337714.933284,
+      "liquidity": 471572.187364017,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 11,
+      "title": "Dota 2: Pandilo Brothers vs Troll Division - Game 1 Winner",
+      "url": "https://polymarket.com/event/dota2-pandil-trolld-2026-12-27",
+      "volume_24h": 225187.448671,
+      "volume_total": 225207.448671,
+      "liquidity": 16060.90684,
+      "yes_price": 0.135,
+      "leader": {
+        "name": "Troll Division",
+        "price": 0.865
+      },
+      "end_date": "2026-12-27T21:15:00Z",
+      "outcomes": [
+        "Pandilo Brothers",
+        "Troll Division"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "Will Trump veto the chip export bill?",
+      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+      "volume_24h": 186300.373481,
+      "volume_total": 346505.471043,
+      "liquidity": 60283.167971506,
+      "yes_price": 0.0685,
+      "leader": {
+        "name": "No",
+        "price": 0.9315
+      },
+      "end_date": "2027-04-01T03:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "Putin out as President of Russia by December 31, 2026?",
+      "url": "https://polymarket.com/event/putin-out-before-2027",
+      "volume_24h": 174914.524733,
+      "volume_total": 31122558.650056,
+      "liquidity": 250466.674038725,
+      "yes_price": 0.0025,
+      "leader": {
+        "name": "No",
+        "price": 0.9975
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 2,
+      "prior_rank": 5,
+      "movement": "falling"
+    },
+    {
+      "rank": 14,
+      "title": "Will Jon Ossoff win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume_24h": 164924.414337,
+      "volume_total": 7740093.745056,
+      "liquidity": 209380.174260344,
+      "yes_price": 0.1665,
+      "leader": {
+        "name": "No",
+        "price": 0.8335
+      },
+      "end_date": "2028-11-08T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "Houthis capture Taiz city by December 31?",
+      "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle",
+      "volume_24h": 154915.298562,
+      "volume_total": 643329.670896,
+      "liquidity": 30229.085705295,
+      "yes_price": 0.2435,
+      "leader": {
+        "name": "No",
+        "price": 0.7565
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "Will the Iranian regime fall before 2027?",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume_24h": 150964.405074,
+      "volume_total": 35180875.218591,
+      "liquidity": 731868.554537003,
+      "yes_price": 0.0015,
+      "leader": {
+        "name": "No",
+        "price": 0.9985
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 4,
+      "prior_rank": 12,
+      "movement": "falling"
+    },
+    {
+      "rank": 17,
+      "title": "Israel x Iran ceasefire continues through December 31?",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume_24h": 128533.367396,
+      "volume_total": 6176773.393951,
+      "liquidity": 134632.88235232,
+      "yes_price": 0.945,
+      "leader": {
+        "name": "Yes",
+        "price": 0.945
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 18,
+      "title": "Cuban regime falls by December 31, 2026?",
+      "url": "https://polymarket.com/event/cuban-regime-falls-in-2026",
+      "volume_24h": 123889.029341,
+      "volume_total": 2622445.308105,
+      "liquidity": 170450.737032069,
+      "yes_price": 0.0145,
+      "leader": {
+        "name": "No",
+        "price": 0.9855
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 3,
+      "prior_rank": 15,
+      "movement": "falling"
+    },
+    {
+      "rank": 19,
+      "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+      "volume_24h": 121460.300628,
+      "volume_total": 843079.527132,
+      "liquidity": 20742.27295705,
+      "yes_price": 0.895,
+      "leader": {
+        "name": "Yes",
+        "price": 0.895
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 20,
+      "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "url": "https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-17",
+      "volume_24h": 115190.496374,
+      "volume_total": 265017.436883,
+      "liquidity": 50625.38938749,
+      "yes_price": 0.355,
+      "leader": {
+        "name": "No",
+        "price": 0.645
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume_24h": 107699.248445,
+      "volume_total": 9176608.268691,
+      "liquidity": 116619.514690088,
+      "yes_price": 0.0355,
+      "leader": {
+        "name": "No",
+        "price": 0.9645
+      },
+      "end_date": "2027-01-01T05:00:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 22,
+      "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
+      "url": "https://polymarket.com/event/serbia-presidential-election-first-round-turnout-lower-strikes",
+      "volume_24h": 105465.082418,
+      "volume_total": 141555.548106,
+      "liquidity": 40120.20807004,
+      "yes_price": 0.9935,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9935
+      },
+      "end_date": "2026-12-28T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "Will OpenAI have the best AI model at the end of December 2026?",
+      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+      "volume_24h": 89554.591711,
+      "volume_total": 1544279.895311,
+      "liquidity": 22065.97496627,
+      "yes_price": 0.9125,
+      "leader": {
+        "name": "Yes",
+        "price": 0.9125
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    },
+    {
+      "rank": 24,
+      "title": "Will China invade Taiwan by December 31, 2027?",
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+      "volume_24h": 86041.735008,
+      "volume_total": 4593349.940802,
+      "liquidity": 381353.30500534,
+      "yes_price": 0.075,
+      "leader": {
+        "name": "No",
+        "price": 0.925
+      },
+      "end_date": "2028-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+      "volume_24h": 85113.924302,
+      "volume_total": 3694527.543994,
+      "liquidity": 163945.244666418,
+      "yes_price": 0.0055,
+      "leader": {
+        "name": "No",
+        "price": 0.9945
+      },
+      "end_date": "2027-01-01T04:59:00Z",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "returning"
+    }
+  ]
+}

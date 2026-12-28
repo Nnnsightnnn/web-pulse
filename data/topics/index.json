@@ -1,46 +1,88 @@
 {
-  "generated_at": "2026-12-27T06:15:33.566Z",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T06:15:34.295Z",
+  "date": "2026-12-28",
   "topics": [
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-28",
+      "days_seen": 35,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "nfl-standings-cowboys",
+      "name": "nfl standings cowboys",
+      "aliases": [
+        "nfl standings cowboys"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "m4-max-on-linux-up-to-2-8-the-battery-life",
+      "name": "M4 Max on Linux: up to 2.8× the battery life",
+      "aliases": [
+        "M4 Max on Linux: up to 2.8× the battery life"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51080048",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
     {
       "id": "harry-potter-tv-series",
       "name": "Harry Potter (TV series)",
       "aliases": [
         "Harry Potter (TV series)"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "days_seen": 2,
+      "last_seen": "2026-12-28",
+      "days_seen": 3,
       "sources_seen": [
+        "google-trends",
         "lemmy",
         "wikipedia"
       ],
-      "signal": 1.1,
+      "signal": 0.575,
       "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
       "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
       "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
       "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
-      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
-      "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "aliases": [
-        "Frontier AI arrives in laptop-sized open models approximately 11 months later"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51062875",
-      "summary": "An Epoch AI analysis estimating that open-weight models small enough to run on a high-end laptop match the capabilities of the best AI models about 11 months after those first appear.",
-      "why_now": "Epoch published the analysis on December 22, and it reached the top of Hacker News, where commenters are arguing over whether a combined benchmark score reflects how small models perform in real work.",
-      "researched_at": "2026-12-27T07:35:55.907Z",
       "needs_research": false
     },
     {
@@ -51,16 +93,56 @@
       ],
       "phase": "holding",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
-      "days_seen": 4,
+      "last_seen": "2026-12-28",
+      "days_seen": 5,
       "sources_seen": [
         "wikipedia"
       ],
-      "signal": 0.8,
+      "signal": 0.4,
       "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
       "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
       "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
       "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "zdf-vulkanherzen",
+      "name": "zdf vulkanherzen",
+      "aliases": [
+        "zdf vulkanherzen"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.prisma.de/news/tv/Vulkanherzen-Sebastian-Stroebel-erlebt-im-ZDF-eine-boese-Ueberraschung,58596328",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "writing-leads-to-thinking",
+      "name": "Writing Leads to Thinking",
+      "aliases": [
+        "Writing Leads to Thinking"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51081074",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
       "needs_research": false
     },
     {
@@ -70,17 +152,17 @@
         "Avengers: Doomsday",
         "Avengers: Doomsday | In Theaters December 18"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-27",
-      "days_seen": 23,
+      "last_seen": "2026-12-28",
+      "days_seen": 24,
       "sources_seen": [
         "google-trends",
         "polymarket",
         "wikipedia",
         "youtube"
       ],
-      "signal": 0.507,
+      "signal": 0.267,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
       "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
@@ -88,142 +170,60 @@
       "needs_research": false
     },
     {
-      "id": "clippers-x-grizzlies",
-      "name": "clippers x grizzlies",
+      "id": "australia-vs-new-zealand",
+      "name": "australia vs new zealand",
       "aliases": [
-        "clippers x grizzlies"
+        "australia vs new zealand"
       ],
       "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
       "days_seen": 1,
       "sources_seen": [
-        "google-trends",
-        "polymarket"
+        "google-trends"
       ],
-      "signal": 0.5,
-      "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
+      "signal": 0.267,
+      "url": "https://www.bbc.co.uk/sport/cricket/live/cxm2m6y04mrpt",
       "summary": null,
       "why_now": null,
       "researched_at": null,
       "needs_research": false
     },
     {
-      "id": "david-suchet-ludwig-christmas-special",
-      "name": "david suchet ludwig christmas special",
+      "id": "pulling-up-the-ladder-locking-down-the-future",
+      "name": "Pulling up the ladder, locking down the future",
       "aliases": [
-        "david suchet ludwig christmas special"
+        "Pulling up the ladder, locking down the future"
       ],
       "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
-      "summary": "A one-hour Christmas episode of the BBC comedy detective series Ludwig, starring David Mitchell and Anna Maxwell Martin, with former Poirot star David Suchet as a guest suspect.",
-      "why_now": "The special aired on BBC One at 9pm on December 26 and was due on BritBox on December 27. Critical coverage has praised Suchet while finding the mystery itself rushed.",
-      "researched_at": "2026-12-27T07:35:55.871Z",
-      "needs_research": false
-    },
-    {
-      "id": "osai-defense-ai-you-control-not-ai-that-controls-you",
-      "name": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "aliases": [
-        "OSAI Defense: AI You Control, Not AI That Controls You"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=51070257",
-      "summary": "OSAI Defense is a US advocacy group that campaigns to protect open-weight AI models and open-source software from restrictive regulation. Its president is Eric S. Raymond, a past president of the Open Source Initiative.",
-      "why_now": "The group's website was posted to Hacker News, where it prompted a debate over whether publishing AI model weights is protected speech and whether the government could restrict it.",
-      "researched_at": "2026-12-27T07:35:55.944Z",
-      "needs_research": false
-    },
-    {
-      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo",
-      "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "aliases": [
-        "Filling arbitrary shapes with non-overlapping procedural floral patterns"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
       "days_seen": 1,
       "sources_seen": [
         "hackernews"
       ],
       "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=51065904",
+      "url": "https://news.ycombinator.com/item?id=51074546",
       "summary": null,
       "why_now": null,
       "researched_at": null,
       "needs_research": false
     },
     {
-      "id": "powerball-winning-numbers",
-      "name": "powerball winning numbers",
+      "id": "mauricio-pochettino",
+      "name": "mauricio pochettino",
       "aliases": [
-        "powerball winning numbers"
+        "mauricio pochettino"
       ],
       "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
       "days_seen": 1,
       "sources_seen": [
         "google-trends"
       ],
-      "signal": 0.267,
-      "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-045052250.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-27",
-      "days_seen": 34,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "cuban-military",
-      "name": "cuban military",
-      "aliases": [
-        "cuban military"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "signal": 0.2,
+      "url": "https://www.espn.in/football/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -235,10 +235,10 @@
       "aliases": [
         "Werwulf"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "days_seen": 3,
+      "last_seen": "2026-12-28",
+      "days_seen": 4,
       "sources_seen": [
         "wikipedia"
       ],
@@ -260,8 +260,8 @@
       ],
       "phase": "holding",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
-      "days_seen": 5,
+      "last_seen": "2026-12-28",
+      "days_seen": 6,
       "sources_seen": [
         "bluesky",
         "hackernews",
@@ -281,10 +281,10 @@
       "aliases": [
         "The Further Mis-Adventures of Cliff Booth"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "days_seen": 3,
+      "last_seen": "2026-12-28",
+      "days_seen": 4,
       "sources_seen": [
         "wikipedia"
       ],
@@ -296,12 +296,213 @@
       "needs_research": false
     },
     {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
+      "days_seen": 10,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
+      "needs_research": false
+    },
+    {
+      "id": "aakasamlo-oka-tara",
+      "name": "Aakasamlo Oka Tara",
+      "aliases": [
+        "Aakasamlo Oka Tara"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "irandu-vaanam",
+      "name": "Irandu Vaanam",
+      "aliases": [
+        "Irandu Vaanam"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
+      "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "aliases": [
+        "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "summary": "An Epoch AI analysis estimating that open-weight models small enough to run on a high-end laptop match the capabilities of the best AI models about 11 months after those first appear.",
+      "why_now": "Epoch published the analysis on December 22, and it reached the top of Hacker News, where commenters are arguing over whether a combined benchmark score reflects how small models perform in real work.",
+      "researched_at": "2026-12-27T07:35:55.907Z",
+      "needs_research": false
+    },
+    {
+      "id": "clippers-x-grizzlies",
+      "name": "clippers x grizzlies",
+      "aliases": [
+        "clippers x grizzlies"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.5,
+      "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "david-suchet-ludwig-christmas-special",
+      "name": "david suchet ludwig christmas special",
+      "aliases": [
+        "david suchet ludwig christmas special"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+      "summary": "A one-hour Christmas episode of the BBC comedy detective series Ludwig, starring David Mitchell and Anna Maxwell Martin, with former Poirot star David Suchet as a guest suspect.",
+      "why_now": "The special aired on BBC One at 9pm on December 26 and was due on BritBox on December 27. Critical coverage has praised Suchet while finding the mystery itself rushed.",
+      "researched_at": "2026-12-27T07:35:55.871Z",
+      "needs_research": false
+    },
+    {
+      "id": "osai-defense-ai-you-control-not-ai-that-controls-you",
+      "name": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "aliases": [
+        "OSAI Defense: AI You Control, Not AI That Controls You"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51070257",
+      "summary": "OSAI Defense is a US advocacy group that campaigns to protect open-weight AI models and open-source software from restrictive regulation. Its president is Eric S. Raymond, a past president of the Open Source Initiative.",
+      "why_now": "The group's website was posted to Hacker News, where it prompted a debate over whether publishing AI model weights is protected speech and whether the government could restrict it.",
+      "researched_at": "2026-12-27T07:35:55.944Z",
+      "needs_research": false
+    },
+    {
+      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo",
+      "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "aliases": [
+        "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51065904",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "powerball-winning-numbers",
+      "name": "powerball winning numbers",
+      "aliases": [
+        "powerball winning numbers"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-045052250.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cuban-military",
+      "name": "cuban military",
+      "aliases": [
+        "cuban military"
+      ],
+      "phase": "fading",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
       "id": "bel-powley",
       "name": "Bel Powley",
       "aliases": [
         "Bel Powley"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -316,32 +517,12 @@
       "needs_research": false
     },
     {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
-      "days_seen": 9,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
-      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
-      "researched_at": "2026-12-20T07:35:35.057Z",
-      "needs_research": false
-    },
-    {
       "id": "boxing-day",
       "name": "Boxing Day",
       "aliases": [
         "Boxing Day"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -709,7 +890,7 @@
       "aliases": [
         "A sonnet for another machine"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -729,7 +910,7 @@
       "aliases": [
         "warriors"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -750,7 +931,7 @@
         "The Legend of Zelda – Official Trailer",
         "The Legend of Zelda (film)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "days_seen": 2,
@@ -771,7 +952,7 @@
       "aliases": [
         "clippers vs warriors"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -792,7 +973,7 @@
       "aliases": [
         "We are entering the software singularity"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -812,7 +993,7 @@
       "aliases": [
         "asda"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -832,7 +1013,7 @@
       "aliases": [
         "Shellvetica"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -852,7 +1033,7 @@
       "aliases": [
         "taiwan index"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-24",
       "days_seen": 3,
@@ -872,7 +1053,7 @@
       "aliases": [
         "22k gold rate december 24"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -892,7 +1073,7 @@
       "aliases": [
         "Scott Eastwood"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -912,7 +1093,7 @@
       "aliases": [
         "Sondra Locke"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -932,7 +1113,7 @@
       "aliases": [
         "Francesca Eastwood"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -952,7 +1133,7 @@
       "aliases": [
         "Frances Fisher"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -972,7 +1153,7 @@
       "aliases": [
         "Kyle Eastwood"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "days_seen": 1,
@@ -2306,190 +2487,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "shiloh-jolie",
-      "name": "shiloh jolie",
-      "aliases": [
-        "shiloh jolie"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://people.com/angelina-jolie-and-brad-pitt-daughter-shiloh-first-public-comments-plea-for-privacy-12386589",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
-      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "aliases": [
-        "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "Bill C-22, the Lawful Access Act, 2026, received royal assent in Canada on December 16, 2026. It expands police and intelligence access to user data held by service providers.",
-      "why_now": "The bill completed passage this week, which prompted a Hacker News post claiming companies are leaving Canada. Windscribe is reported there as leaving, and other firms had earlier warned they might.",
-      "researched_at": "2026-12-17T07:35:19.922Z",
-      "needs_research": false
-    },
-    {
-      "id": "internet-friends",
-      "name": "Internet Friends",
-      "aliases": [
-        "Internet Friends"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "bluesky",
-        "lemmy"
-      ],
-      "signal": 0.506,
-      "url": "https://lemmy.world/post/55780337",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "condemn-alpo-ge-and-anthropic-s-anti-scientific-behavior",
-      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "aliases": [
-        "Condemn Alpöge and Anthropic's anti-scientific behavior"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50930674",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ny-islanders-vs-colorado-avalanche",
-      "name": "ny islanders vs colorado avalanche",
-      "aliases": [
-        "ny islanders vs colorado avalanche"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.espn.com/nhl/recap?gameId=401892943",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "julia-roberts",
-      "name": "julia roberts",
-      "aliases": [
-        "julia roberts"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "t-mobile-outage",
-      "name": "t mobile outage",
-      "aliases": [
-        "t mobile outage"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://mashable.com/tech/t-mobile-outage-down-december-2026",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dageno-ai-2-0",
-      "name": "Dageno AI 2.0",
-      "aliases": [
-        "Dageno AI 2.0",
-        "own.page 2.0"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
-      "days_seen": 3,
-      "sources_seen": [
-        "huggingface",
-        "product-hunt"
-      ],
-      "signal": 0.148,
-      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+web-pulse+%28ID%3A+282925%29",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "bucky-irving",
-      "name": "Bucky Irving",
-      "aliases": [
-        "Bucky Irving"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "xxx",
+    "nfl-standings-cowboys",
+    "m4-max-on-linux-up-to-2-8-the-battery-life",
+    "zdf-vulkanherzen"
+  ]
 }

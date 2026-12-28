@@ -1,58 +1,50 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T06:15:33.566Z",
-  "lede": "HBO's Harry Potter series, which premiered on Christmas Day, is the story climbing across feeds: 534,810 Wikipedia views, second on the list for a second day, and now a Lemmy thread arguing against watching it that has drawn 420 comments. King (2026 film) stayed just ahead on Wikipedia with 539,928 views. New on Hacker News, the top post, at 930 points, says frontier AI reaches laptop-sized open models about 11 months later.",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:15:34.295Z",
+  "lede": "A new Hacker News leader claims Linux on an M4 Max can deliver up to 2.8 times the battery life, and it has drawn 346 points and 184 comments. The only story on two feeds is HBO's Harry Potter series, now in its third day here: it slipped from second to fourth on Wikipedia with 382,687 views, even as it turned up in UK Google searches. Wikipedia's most-read page was .xxx, with 525,713 views and nothing in the other feeds to explain it.",
   "throughlines": [
     {
       "title": "Harry Potter (TV series)",
-      "gist": "Day two on the board, and the talk has moved from the premiere to whether to watch at all: a Lemmy post calling the series ethically off limits has 573 points, while Today.com reports some viewers are boycotting over J. K. Rowling's views on transgender people.",
+      "gist": "Three days into its run on these feeds, HBO's adaptation is easing on Wikipedia but newly trending in UK searches, where the BBC reports 2.7 million fans streamed it; the remaining six episodes of the season are scheduled weekly from January 3.",
       "sources": [
-        "lemmy",
+        "google-trends",
         "wikipedia"
       ],
       "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
       "kind": "cluster",
       "topic_id": "harry-potter-tv-series",
-      "phase": "climbing",
-      "days_seen": 2,
+      "phase": "holding",
+      "days_seen": 3,
       "first_seen": "2026-12-26",
       "why": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#harry-potter-tv-series"
     },
     {
-      "title": "clippers x grizzlies",
-      "gist": "New today: the Grizzlies and Clippers game topped Polymarket with about $1.5 million traded in 24 hours, and the market had the Grizzlies at 99.95 percent when this snapshot was taken.",
+      "title": "Thysrael/Horizon",
+      "gist": "A personal AI news radar that promises \"less noise, more signal\" holds the top of GitHub trending for a second day, adding 1,579 stars for a total of 21,577.",
       "sources": [
-        "google-trends",
-        "polymarket"
+        "github"
       ],
-      "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
-      "kind": "cluster",
-      "topic_id": "clippers-x-grizzlies",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-27",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#clippers-x-grizzlies"
+      "url": "https://github.com/Thysrael/Horizon",
+      "kind": "single"
     },
     {
-      "title": "Avengers: Doomsday",
-      "gist": "No newcomer, with 23 days on the board since November 24: nine days after its US opening it still drew 438,750 Wikipedia views, yet Polymarket gives it only a 0.4 percent chance of being 2026's top grossing movie.",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "gist": "New today at the top of Hacker News with 346 points and 184 comments, the post's headline claims up to 2.8 times the battery life for Linux on an M4 Max, which would matter to anyone running Linux on that chip.",
       "sources": [
-        "polymarket",
-        "wikipedia"
+        "hackernews"
       ],
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "kind": "cluster",
-      "topic_id": "avengers-doomsday",
-      "phase": "climbing",
-      "days_seen": 23,
-      "first_seen": "2026-11-24",
-      "why": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Doctor Doom.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#avengers-doomsday"
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "kind": "single",
+      "topic_id": "m4-max-on-linux-up-to-2-8-the-battery-life",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-28",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#m4-max-on-linux-up-to-2-8-the-battery-life"
     }
   ],
-  "strength": 66,
+  "strength": 30,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",
