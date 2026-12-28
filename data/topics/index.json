@@ -3,25 +3,24 @@
   "date": "2026-12-28",
   "topics": [
     {
-      "id": "xxx",
-      "name": ".xxx",
+      "id": "m4-max-on-linux-up-to-2-8-the-battery-life",
+      "name": "M4 Max on Linux: up to 2.8× the battery life",
       "aliases": [
-        ".xxx",
-        "XXX (film series)"
+        "M4 Max on Linux: up to 2.8× the battery life"
       ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
+      "phase": "new",
+      "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "days_seen": 35,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "hackernews"
       ],
       "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "url": "https://news.ycombinator.com/item?id=51080048",
+      "summary": "A developer's report on 18 battery fixes, plus graphics driver and desktop work, for running Linux on a 16-inch MacBook Pro with Apple's M4 Max chip. The 2.8x figure compares Linux before and after the changes, not Linux with macOS.",
+      "why_now": "The page, last updated early on December 28, drew more than 400 points and 200 comments on Hacker News, where readers debated both the gains and the headline.",
+      "researched_at": "2026-12-28T07:35:57.034Z",
+      "needs_research": false
     },
     {
       "id": "nfl-standings-cowboys",
@@ -38,30 +37,31 @@
       ],
       "signal": 0.8,
       "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A search for where the Dallas Cowboys stand in the NFL. The league lists them at 5-10 after Week 16, third in the NFC East and eliminated from the playoffs.",
+      "why_now": "The Cowboys lost 30-24 to the Jacksonville Jaguars on Sunday, December 27.",
+      "researched_at": "2026-12-28T07:35:57.004Z",
+      "needs_research": false
     },
     {
-      "id": "m4-max-on-linux-up-to-2-8-the-battery-life",
-      "name": "M4 Max on Linux: up to 2.8× the battery life",
+      "id": "xxx",
+      "name": ".xxx",
       "aliases": [
-        "M4 Max on Linux: up to 2.8× the battery life"
+        ".xxx",
+        "XXX (film series)"
       ],
-      "phase": "new",
-      "first_seen": "2026-12-28",
+      "phase": "climbing",
+      "first_seen": "2026-11-15",
       "last_seen": "2026-12-28",
-      "days_seen": 1,
+      "days_seen": 35,
       "sources_seen": [
-        "hackernews"
+        "wikipedia"
       ],
       "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51080048",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
+      "researched_at": "2026-12-28T07:35:56.973Z",
+      "needs_research": false
     },
     {
       "id": "harry-potter-tv-series",
@@ -106,26 +106,6 @@
       "needs_research": false
     },
     {
-      "id": "zdf-vulkanherzen",
-      "name": "zdf vulkanherzen",
-      "aliases": [
-        "zdf vulkanherzen"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.prisma.de/news/tv/Vulkanherzen-Sebastian-Stroebel-erlebt-im-ZDF-eine-boese-Ueberraschung,58596328",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "writing-leads-to-thinking",
       "name": "Writing Leads to Thinking",
       "aliases": [
@@ -140,6 +120,46 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=51081074",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "zdf-vulkanherzen",
+      "name": "zdf vulkanherzen",
+      "aliases": [
+        "zdf vulkanherzen"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.prisma.de/news/tv/Vulkanherzen-Sebastian-Stroebel-erlebt-im-ZDF-eine-boese-Ueberraschung,58596328",
+      "summary": "Vulkanherzen (\"Volcano Hearts\") is a German television film from the broadcaster ZDF, a romantic comedy adventure set on Tenerife and starring Sebastian Ströbel and Laura Osswald.",
+      "why_now": "It had its first television broadcast on ZDF on Sunday, December 27, at 8:15 PM German time. It had been on the ZDF streaming service since December 4.",
+      "researched_at": "2026-12-28T07:35:57.063Z",
+      "needs_research": false
+    },
+    {
+      "id": "australia-vs-new-zealand",
+      "name": "australia vs new zealand",
+      "aliases": [
+        "australia vs new zealand"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.bbc.co.uk/sport/cricket/live/cxm2m6y04mrpt",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -167,26 +187,6 @@
       "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
       "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
       "researched_at": "2026-12-27T07:35:55.833Z",
-      "needs_research": false
-    },
-    {
-      "id": "australia-vs-new-zealand",
-      "name": "australia vs new zealand",
-      "aliases": [
-        "australia vs new zealand"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.bbc.co.uk/sport/cricket/live/cxm2m6y04mrpt",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
       "needs_research": false
     },
     {
@@ -2489,10 +2489,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "xxx",
-    "nfl-standings-cowboys",
-    "m4-max-on-linux-up-to-2-8-the-battery-life",
-    "zdf-vulkanherzen"
-  ]
+  "research_queue": []
 }

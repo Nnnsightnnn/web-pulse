@@ -581,11 +581,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+    "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
+    "background": [
+      "A dataset of the most-read Wikipedia articles for January to October 2026 counts 56.4 million views of the English .xxx page. Only 1.2% came through the desktop version of the site, against 22% for the median English top-100 title. The authors flag it as suspected automation, and stress that the flag is their own heuristic, not proof or a Wikimedia finding.",
+      "A separate review of Wikipedia readership published in January 2026 left the page out as \"a known false positive\" and named it as an example of bot-driven traffic.",
+      "The domain is sponsored by the International Foundation for Online Responsibility. ICANN, which oversees domain names, had rejected earlier versions of the proposal before approving it."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/.xxx",
+        "title": ".xxx - Wikipedia",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      },
+      {
+        "url": "https://github.com/datasets/wikipedia-most-read-2026",
+        "title": "Most-Read Wikipedia Articles, 2026 (January-October)",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      },
+      {
+        "url": "https://www.not-ship.com/wikipedi/",
+        "title": "Wikipedia's most-read pages reveal our shared curiosities",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      }
+    ],
+    "researched_at": "2026-12-28T07:35:56.973Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true,
-  "research_skipped": {
-    "at": "2026-12-25T07:35:57.444Z",
-    "reason": "Recurring Wikipedia pageview entry; no fetched page explains why it is up now, and searches found nothing from 2026"
-  }
+  "needs_research": false
 }

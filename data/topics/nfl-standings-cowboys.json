@@ -29,7 +29,29 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A search for where the Dallas Cowboys stand in the NFL. The league lists them at 5-10 after Week 16, third in the NFC East and eliminated from the playoffs.",
+    "why_now": "The Cowboys lost 30-24 to the Jacksonville Jaguars on Sunday, December 27.",
+    "background": [
+      "Dallas fell behind 14-0, came back to lead in the third quarter, then gave up a touchdown and a 54-yard field goal in the fourth. Their last drive reached the Jacksonville 12-yard line and ended with an incomplete pass on fourth down.",
+      "In the NFC East, the New York Giants lead at 8-5-1, followed by the Washington Commanders at 7-7-1, the Cowboys at 5-10 and the Philadelphia Eagles at 4-11. The Eagles are also eliminated."
+    ],
+    "sources": [
+      {
+        "url": "https://www.nfl.com/standings/playoff-picture",
+        "title": "2026 NFL Playoff Picture",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      },
+      {
+        "url": "https://www.dallascowboys.com/news/game-recap-win-eludes-cowboys-30-24",
+        "title": "Game Recap: Win eludes Cowboys, 30-24",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      }
+    ],
+    "researched_at": "2026-12-28T07:35:57.004Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

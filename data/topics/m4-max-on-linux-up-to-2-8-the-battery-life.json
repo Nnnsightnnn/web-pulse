@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A developer's report on 18 battery fixes, plus graphics driver and desktop work, for running Linux on a 16-inch MacBook Pro with Apple's M4 Max chip. The 2.8x figure compares Linux before and after the changes, not Linux with macOS.",
+    "why_now": "The page, last updated early on December 28, drew more than 400 points and 200 comments on Hacker News, where readers debated both the gains and the headline.",
+    "background": [
+      "The 2.8x result is the best of five tests: windowed video playback, where power draw fell from 8.83 to 3.16 watts. The other tests improved by between 1.5 and 2.7 times.",
+      "The battery hours are calculated from short power readings on one laptop, not from running the battery down, and the screen was very dim. The author notes that higher brightness will shorten battery life.",
+      "Only idle use was compared with macOS, with Linux drawing 2.38 watts against 4.78. Several commenters doubted that this comparison reflects everyday use, while another said background activity in macOS could explain its higher figure."
+    ],
+    "sources": [
+      {
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51080048",
+        "title": "Hacker News discussion: M4 Max on Linux",
+        "fetched_at": "2026-12-28T07:35:56Z"
+      }
+    ],
+    "researched_at": "2026-12-28T07:35:57.034Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
