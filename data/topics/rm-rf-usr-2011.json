@@ -29,7 +29,34 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A 2011 GitHub bug report about Bumblebee, a third-party tool supporting Nvidia Optimus graphics on Linux. One stray space in its install script caused it to delete the whole /usr directory on Ubuntu machines.",
+    "why_now": "The old report was posted again on Hacker News, where readers swapped similar stories of accidental deletion and discussed how to guard against it. The site also discussed it in June 2011.",
+    "background": [
+      "The faulty line was meant to remove a single Nvidia folder inside /usr. The space split the path in two, so the command was also told to delete /usr itself. The user who reported it on May 24, 2011 said they had to reinstall Linux.",
+      "The maintainer committed a fix, called it a \"GIANT BUG\", apologised, and closed the report the same day. People have kept adding comments, mostly jokes and reactions, up to 2026."
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+        "title": "Bumblebee issue 123 on GitHub",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      },
+      {
+        "url": "https://www.virtualcuriosities.com/articles/4261/it-happened-bumblebee-does-the-rm-rf-usr-on-linux",
+        "title": "It Happened: Bumblebee does the rm -rf /usr on Linux",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51099356",
+        "title": "Hacker News discussion: rm -rf /usr (2011)",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      }
+    ],
+    "researched_at": "2026-12-29T07:35:50.491Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

@@ -3,6 +3,46 @@
   "date": "2026-12-29",
   "topics": [
     {
+      "id": "british-seniors-open-snooker-results",
+      "name": "british seniors open snooker results",
+      "aliases": [
+        "british seniors open snooker results"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.seniorssnooker.com/how-to-watch-the-2026-betgoodwin-british-seniors-snooker-open/",
+      "summary": "The British Seniors Open is a two-day snooker event at Vaillant Live in Derby, part of World Seniors Snooker. Joe Perry won the 2026 edition, beating Ronnie O'Sullivan 7-5 in the final.",
+      "why_now": "The tournament was played on 27 and 28 December, with the semi-finals and final on Monday. Perry kept the title he won a year earlier, and people are looking up the scores.",
+      "researched_at": "2026-12-29T07:35:50.369Z",
+      "needs_research": false
+    },
+    {
+      "id": "removing-a-fraud-prevention-test-from-claude",
+      "name": "Removing a fraud prevention test from Claude",
+      "aliases": [
+        "Removing a fraud prevention test from Claude"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "summary": "A support page from Anthropic says it has switched off and removed a fraud prevention test in its Claude Desktop app. The test collected device details, including hashed hardware serial numbers, from some users' computers.",
+      "why_now": "Anthropic posted the page after a researcher published findings about the hidden check, and it drew hundreds of comments on Hacker News, many of them critical of the disclosure and of the data collected.",
+      "researched_at": "2026-12-29T07:35:50.411Z",
+      "needs_research": false
+    },
+    {
       "id": "xxx",
       "name": ".xxx",
       "aliases": [
@@ -22,46 +62,6 @@
       "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
       "researched_at": "2026-12-28T07:35:56.973Z",
       "needs_research": false
-    },
-    {
-      "id": "british-seniors-open-snooker-results",
-      "name": "british seniors open snooker results",
-      "aliases": [
-        "british seniors open snooker results"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.seniorssnooker.com/how-to-watch-the-2026-betgoodwin-british-seniors-snooker-open/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "removing-a-fraud-prevention-test-from-claude",
-      "name": "Removing a fraud prevention test from Claude",
-      "aliases": [
-        "Removing a fraud prevention test from Claude"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
     },
     {
       "id": "harry-potter-tv-series",
@@ -84,6 +84,26 @@
       "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
       "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
       "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "annemarie-carpendale",
+      "name": "annemarie carpendale",
+      "aliases": [
+        "annemarie carpendale"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.joyn.de/bts/themen/stars/erstes-weihnachten-nach-der-trennung-annemarie-carpendale-feiert-mit-wayne-und-sohn-mads-238180",
+      "summary": "Annemarie Carpendale is a German television presenter who hosts the magazine show taff. She and the actor Wayne Carpendale announced in September 2026 that they had separated.",
+      "why_now": "She posted Instagram photos of the family's Christmas, the first since the separation, which she and Wayne Carpendale spent together with their son and relatives. German entertainment outlets covered the posts.",
+      "researched_at": "2026-12-29T07:35:50.452Z",
       "needs_research": false
     },
     {
@@ -111,26 +131,6 @@
       "needs_research": false
     },
     {
-      "id": "annemarie-carpendale",
-      "name": "annemarie carpendale",
-      "aliases": [
-        "annemarie carpendale"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.joyn.de/bts/themen/stars/erstes-weihnachten-nach-der-trennung-annemarie-carpendale-feiert-mit-wayne-und-sohn-mads-238180",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "rm-rf-usr-2011",
       "name": "rm -rf /usr (2011)",
       "aliases": [
@@ -145,10 +145,10 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=51099356",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "A 2011 GitHub bug report about Bumblebee, a third-party tool supporting Nvidia Optimus graphics on Linux. One stray space in its install script caused it to delete the whole /usr directory on Ubuntu machines.",
+      "why_now": "The old report was posted again on Hacker News, where readers swapped similar stories of accidental deletion and discussed how to guard against it. The site also discussed it in June 2011.",
+      "researched_at": "2026-12-29T07:35:50.491Z",
+      "needs_research": false
     },
     {
       "id": "linux-man-pages-project-is-no-longer-maintained-due-to-a-lac",
@@ -212,26 +212,6 @@
       "needs_research": false
     },
     {
-      "id": "cuba",
-      "name": "Cuba",
-      "aliases": [
-        "Cuba"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Cuba",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "betano",
       "name": "betano",
       "aliases": [
@@ -246,6 +226,26 @@
       ],
       "signal": 0.2,
       "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/por-que-o-flamengo-ainda-nao-fechou-um-novo-patrocinador-master-apos-proibicao-das-bets.ghtml",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "aliases": [
+        "Cuba"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Cuba",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2532,10 +2532,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "british-seniors-open-snooker-results",
-    "removing-a-fraud-prevention-test-from-claude",
-    "annemarie-carpendale",
-    "rm-rf-usr-2011"
-  ]
+  "research_queue": []
 }

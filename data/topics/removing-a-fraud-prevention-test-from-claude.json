@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A support page from Anthropic says it has switched off and removed a fraud prevention test in its Claude Desktop app. The test collected device details, including hashed hardware serial numbers, from some users' computers.",
+    "why_now": "Anthropic posted the page after a researcher published findings about the hidden check, and it drew hundreds of comments on Hacker News, many of them critical of the disclosure and of the data collected.",
+    "background": [
+      "Anthropic says the test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, and was aimed at bulk creation and resale of fake accounts. It says Team, Enterprise and API accounts and Claude Code in the terminal were not included.",
+      "By the company's account, the check gathered device identifiers, hardware details, security and network settings, region settings and signs of remote access, but not chats, documents or anything typed. A security blog says the researcher's analysis also found a counter of keyboard and mouse activity in Claude's window over five seconds.",
+      "Anthropic says the code was broader than the test needed and caused confusion about what was collected. It says the data is being deleted except where the law requires keeping it. Similar code in the iOS and Android apps is switched off and due to be removed in future updates."
+    ],
+    "sources": [
+      {
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "title": "Removing a fraud prevention test from Claude",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      },
+      {
+        "url": "https://blog.gridinsoft.com/umber-finch-claude-desktop/",
+        "title": "Umber Finch in Claude Desktop: What Anthropic Collected",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51097445",
+        "title": "Hacker News discussion: Removing a fraud prevention test from Claude",
+        "fetched_at": "2026-12-29T07:35:16Z"
+      }
+    ],
+    "researched_at": "2026-12-29T07:35:50.411Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
