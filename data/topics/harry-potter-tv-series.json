@@ -5,13 +5,14 @@
     "Harry Potter (TV series)"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-28",
-  "days_seen": 3,
+  "last_seen": "2026-12-29",
+  "days_seen": 4,
   "phase": "holding",
   "sources_seen": [
     "google-trends",
     "lemmy",
-    "wikipedia"
+    "wikipedia",
+    "youtube"
   ],
   "timeline": [
     {
@@ -73,6 +74,38 @@
           "source": "google-trends",
           "title": "harry potter series hbo max",
           "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+          "rank": 8,
+          "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "google-trends",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.5304545454545455,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Harry Potter (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "rank": 5,
+          "movement": "holding"
+        },
+        {
+          "source": "google-trends",
+          "title": "harry potter",
+          "url": "https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html",
+          "rank": 22,
+          "movement": "new"
+        },
+        {
+          "source": "youtube",
+          "title": "30 Things You Missed From The New Harry Potter Trailer",
+          "url": "https://www.youtube.com/watch?v=nPMTwdE39j4",
           "rank": 8,
           "movement": "new"
         }

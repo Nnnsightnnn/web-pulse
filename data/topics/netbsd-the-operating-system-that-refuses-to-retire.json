@@ -1,0 +1,35 @@
+{
+  "id": "netbsd-the-operating-system-that-refuses-to-retire",
+  "name": "NetBSD: The operating system that refuses to retire",
+  "aliases": [
+    "NetBSD: The operating system that refuses to retire"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "NetBSD: The operating system that refuses to retire",
+          "url": "https://news.ycombinator.com/item?id=51071582",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

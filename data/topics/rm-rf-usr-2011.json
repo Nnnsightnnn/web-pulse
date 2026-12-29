@@ -1,0 +1,35 @@
+{
+  "id": "rm-rf-usr-2011",
+  "name": "rm -rf /usr (2011)",
+  "aliases": [
+    "rm -rf /usr (2011)"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "rm -rf /usr (2011)",
+          "url": "https://news.ycombinator.com/item?id=51099356",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "unter-uns",
+  "name": "unter uns",
+  "aliases": [
+    "unter uns"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "unter uns",
+          "url": "https://www.rtl.de/unterhaltung/stars/lars-steinhoefel-ueberrascht-mit-plaenen-nach-dem-unter-uns-ende-so-geht-es-fuer-ihn-weiter-id31607837.html",
+          "rank": 5,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

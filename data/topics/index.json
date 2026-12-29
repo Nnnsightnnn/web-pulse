@@ -1,14 +1,431 @@
 {
-  "generated_at": "2026-12-28T06:15:34.295Z",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T06:15:40.666Z",
+  "date": "2026-12-29",
   "topics": [
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-29",
+      "days_seen": 36,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
+      "researched_at": "2026-12-28T07:35:56.973Z",
+      "needs_research": false
+    },
+    {
+      "id": "british-seniors-open-snooker-results",
+      "name": "british seniors open snooker results",
+      "aliases": [
+        "british seniors open snooker results"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://www.seniorssnooker.com/how-to-watch-the-2026-betgoodwin-british-seniors-snooker-open/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "removing-a-fraud-prevention-test-from-claude",
+      "name": "Removing a fraud prevention test from Claude",
+      "aliases": [
+        "Removing a fraud prevention test from Claude"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "days_seen": 4,
+      "sources_seen": [
+        "google-trends",
+        "lemmy",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.53,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-29",
+      "days_seen": 25,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
+      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
+      "researched_at": "2026-12-27T07:35:55.833Z",
+      "needs_research": false
+    },
+    {
+      "id": "annemarie-carpendale",
+      "name": "annemarie carpendale",
+      "aliases": [
+        "annemarie carpendale"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.joyn.de/bts/themen/stars/erstes-weihnachten-nach-der-trennung-annemarie-carpendale-feiert-mit-wayne-und-sohn-mads-238180",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "rm-rf-usr-2011",
+      "name": "rm -rf /usr (2011)",
+      "aliases": [
+        "rm -rf /usr (2011)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51099356",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "linux-man-pages-project-is-no-longer-maintained-due-to-a-lac",
+      "name": "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "aliases": [
+        "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 0.321,
+      "url": "https://news.ycombinator.com/item?id=51093501",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "netbsd-the-operating-system-that-refuses-to-retire",
+      "name": "NetBSD: The operating system that refuses to retire",
+      "aliases": [
+        "NetBSD: The operating system that refuses to retire"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51071582",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "aliases": [
+        "Cuba"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Cuba",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "betano",
+      "name": "betano",
+      "aliases": [
+        "betano"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/por-que-o-flamengo-ainda-nao-fechou-um-novo-patrocinador-master-apos-proibicao-das-bets.ghtml",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "unter-uns",
+      "name": "unter uns",
+      "aliases": [
+        "unter uns"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.rtl.de/unterhaltung/stars/lars-steinhoefel-ueberrascht-mit-plaenen-nach-dem-unter-uns-ende-so-geht-es-fuer-ihn-weiter-id31607837.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "miguel-di-az-canel",
+      "name": "Miguel Díaz-Canel",
+      "aliases": [
+        "Miguel Díaz-Canel"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.117,
+      "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "marco-rubio",
+      "name": "Marco Rubio",
+      "aliases": [
+        "Marco Rubio"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.115,
+      "url": "https://en.wikipedia.org/wiki/Marco_Rubio",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "2026-united-states-attack-on-cuba",
+      "name": "2026 United States attack on Cuba",
+      "aliases": [
+        "2026 United States attack on Cuba"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dune-part-three",
+      "name": "Dune: Part Three",
+      "aliases": [
+        "Dune: Part Three"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "days_seen": 11,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
+      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
+      "researched_at": "2026-12-20T07:35:35.057Z",
+      "needs_research": false
+    },
+    {
+      "id": "clint-eastwood-the-gorillaz-song",
+      "name": "clint eastwood? the gorillaz song?",
+      "aliases": [
+        "clint eastwood? the gorillaz song?",
+        "Clint Eastwood",
+        "Clint Eastwood filmography",
+        "Personal life of Clint Eastwood"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "days_seen": 7,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
+      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
+      "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
+    },
+    {
+      "id": "the-further-mis-adventures-of-cliff-booth",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "m4-max-on-linux-up-to-2-8-the-battery-life",
       "name": "M4 Max on Linux: up to 2.8× the battery life",
       "aliases": [
         "M4 Max on Linux: up to 2.8× the battery life"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -28,7 +445,7 @@
       "aliases": [
         "nfl standings cowboys"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -43,75 +460,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-28",
-      "days_seen": 35,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
-      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
-      "researched_at": "2026-12-28T07:35:56.973Z",
-      "needs_research": false
-    },
-    {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "days_seen": 3,
-      "sources_seen": [
-        "google-trends",
-        "lemmy",
-        "wikipedia"
-      ],
-      "signal": 0.575,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
-      "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
-      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
-      "researched_at": "2026-12-26T07:35:37.513Z",
-      "needs_research": false
-    },
-    {
       "id": "writing-leads-to-thinking",
       "name": "Writing Leads to Thinking",
       "aliases": [
         "Writing Leads to Thinking"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -131,7 +485,7 @@
       "aliases": [
         "zdf vulkanherzen"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -151,7 +505,7 @@
       "aliases": [
         "australia vs new zealand"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -166,36 +520,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-28",
-      "days_seen": 24,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
-      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
-      "researched_at": "2026-12-27T07:35:55.833Z",
-      "needs_research": false
-    },
-    {
       "id": "pulling-up-the-ladder-locking-down-the-future",
       "name": "Pulling up the ladder, locking down the future",
       "aliases": [
         "Pulling up the ladder, locking down the future"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -215,7 +545,7 @@
       "aliases": [
         "mauricio pochettino"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -230,98 +560,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "clint-eastwood-the-gorillaz-song",
-      "name": "clint eastwood? the gorillaz song?",
-      "aliases": [
-        "clint eastwood? the gorillaz song?",
-        "Clint Eastwood",
-        "Clint Eastwood filmography",
-        "Personal life of Clint Eastwood"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "days_seen": 6,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "lemmy",
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
-      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
-      "researched_at": "2026-12-24T07:35:53.335Z",
-      "needs_research": false
-    },
-    {
-      "id": "the-further-mis-adventures-of-cliff-booth",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "aliases": [
-        "The Further Mis-Adventures of Cliff Booth"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "dune-part-three",
-      "name": "Dune: Part Three",
-      "aliases": [
-        "Dune: Part Three"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
-      "days_seen": 10,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "summary": "Dune: Part Three is the final film in Denis Villeneuve's Dune trilogy, released in the US on December 18, 2026. Its mainland China release is now uncertain.",
-      "why_now": "Chinese theaters cancelled advance screenings planned for December 19 and 20, with no official explanation. Whether the film opens in China on December 31 is unclear.",
-      "researched_at": "2026-12-20T07:35:35.057Z",
-      "needs_research": false
-    },
-    {
       "id": "aakasamlo-oka-tara",
       "name": "Aakasamlo Oka Tara",
       "aliases": [
         "Aakasamlo Oka Tara"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -341,7 +585,7 @@
       "aliases": [
         "Irandu Vaanam"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "days_seen": 1,
@@ -730,7 +974,7 @@
       "aliases": [
         "Open-source AI backers are organizing for a Washington fight"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -750,7 +994,7 @@
       "aliases": [
         "roblox"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -770,7 +1014,7 @@
       "aliases": [
         "What's New in Ruby 4.1"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -790,7 +1034,7 @@
       "aliases": [
         "bbc tv schedule christmas day"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -810,7 +1054,7 @@
       "aliases": [
         "Getting Started with Open Models"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -830,7 +1074,7 @@
       "aliases": [
         "papa leão xiv missa do galo"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -850,7 +1094,7 @@
       "aliases": [
         "florence pugh"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "days_seen": 1,
@@ -870,7 +1114,7 @@
       "aliases": [
         "XXX: Return of Xander Cage"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-25",
       "days_seen": 2,
@@ -2286,208 +2530,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "the-hacker-news-community-in-your-city",
-      "name": "The Hacker News community in your city",
-      "aliases": [
-        "The Hacker News community in your city"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50947153",
-      "summary": "meet.hn is a site that maps Hacker News users by city so they can find others nearby, and a thread about it is on the Hacker News front page.",
-      "why_now": "The thread had 194 points and 49 comments when read, with users discussing in-person meetups and reporting that they are the only Hacker News member in their area.",
-      "researched_at": "2026-12-18T07:35:21.706Z",
-      "needs_research": false
-    },
-    {
-      "id": "weather",
-      "name": "weather",
-      "aliases": [
-        "weather"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "mistral-5-nano-and-flash",
-      "name": "Mistral 5 Nano and Flash",
-      "aliases": [
-        "Mistral 5 Nano and Flash"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "bill-c-22-s-passage-is-a-generational-mistake",
-      "name": "Bill C-22's passage is a generational mistake",
-      "aliases": [
-        "Bill C-22's passage is a generational mistake"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50936183",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "76ers-x-dallas-mavericks",
-      "name": "76ers x dallas mavericks",
-      "aliases": [
-        "76ers x dallas mavericks"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "nickeil-alexander-walker",
-      "name": "nickeil alexander-walker",
-      "aliases": [
-        "nickeil alexander-walker"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.espn.com/nba/recap?gameId=401910132",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "google-search-now-limits-results-if-you-aren-t-signed-in",
-      "name": "Google Search now limits results if you aren't signed in",
-      "aliases": [
-        "Google Search now limits results if you aren't signed in"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "lemmy"
-      ],
-      "signal": 0.136,
-      "url": "https://news.ycombinator.com/item?id=50928360",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "ah-meng",
-      "name": "Ah Meng",
-      "aliases": [
-        "Ah Meng"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "howard-lutnick",
-      "name": "Howard Lutnick",
-      "aliases": [
-        "Howard Lutnick"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "library-genesis",
-      "name": "Library Genesis",
-      "aliases": [
-        "Library Genesis"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Library_Genesis",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "british-seniors-open-snooker-results",
+    "removing-a-fraud-prevention-test-from-claude",
+    "annemarie-carpendale",
+    "rm-rf-usr-2011"
+  ]
 }

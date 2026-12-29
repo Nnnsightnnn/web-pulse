@@ -1,0 +1,44 @@
+{
+  "id": "miguel-di-az-canel",
+  "name": "Miguel Díaz-Canel",
+  "aliases": [
+    "Miguel Díaz-Canel"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "polymarket",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.11666666666666667,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Miguel Díaz-Canel",
+          "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "rank": 15,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+          "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+          "rank": 8,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

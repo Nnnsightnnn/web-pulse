@@ -1,0 +1,35 @@
+{
+  "id": "betano",
+  "name": "betano",
+  "aliases": [
+    "betano"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "betano",
+          "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/por-que-o-flamengo-ainda-nao-fechou-um-novo-patrocinador-master-apos-proibicao-das-bets.ghtml",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

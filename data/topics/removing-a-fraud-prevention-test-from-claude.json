@@ -1,0 +1,35 @@
+{
+  "id": "removing-a-fraud-prevention-test-from-claude",
+  "name": "Removing a fraud prevention test from Claude",
+  "aliases": [
+    "Removing a fraud prevention test from Claude"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://news.ycombinator.com/item?id=51097445",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

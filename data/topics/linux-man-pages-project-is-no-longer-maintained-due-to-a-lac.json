@@ -1,0 +1,44 @@
+{
+  "id": "linux-man-pages-project-is-no-longer-maintained-due-to-a-lac",
+  "name": "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "aliases": [
+    "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "mastodon-trending"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "hackernews",
+        "mastodon-trending"
+      ],
+      "signal": 0.3214285714285714,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "url": "https://news.ycombinator.com/item?id=51093501",
+          "rank": 14,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "url": "https://mastodon.social/@nixCraft/117867471676447957",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

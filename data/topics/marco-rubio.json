@@ -1,0 +1,51 @@
+{
+  "id": "marco-rubio",
+  "name": "Marco Rubio",
+  "aliases": [
+    "Marco Rubio"
+  ],
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "polymarket",
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "sources": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.11460317460317461,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Marco Rubio",
+          "url": "https://en.wikipedia.org/wiki/Marco_Rubio",
+          "rank": 18,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+          "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+          "rank": 10,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Will Marco Rubio win the 2028 US Presidential Election?",
+          "url": "https://polymarket.com/event/presidential-election-winner-2028",
+          "rank": 21,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
