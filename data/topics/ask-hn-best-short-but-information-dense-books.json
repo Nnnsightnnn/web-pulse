@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "A Hacker News discussion in which a reader asks for short, information-dense books that are not textbooks, and commenters reply with several hundred suggestions and opinions.",
+    "why_now": "The question drew about 500 points and more than 350 comments. The poster offered The Machinery of Life, on the workings of cells, as an example of a book with a high rate of \"eurekas per second\".",
+    "background": [
+      "Titles named by more than one commenter include The C Programming Language by Kernighan and Ritchie, QED by Richard Feynman, How to Lie with Statistics by Darrell Huff, Gödel's Proof by Nagel and Newman, and Wittgenstein's Tractatus. Oxford's Very Short Introductions series also drew wide support, though some individual volumes got mixed reviews.",
+      "Commenters disagreed about what dense means. One argued that frequent eurekas are a sign of low information density, while another replied that insight comes when a prepared reader meets densely presented material.",
+      "The Machinery of Life is by David S. Goodsell and uses illustrations to show the molecular structure of cells. It was first published in 1993, and a later second edition added full-color art and a chapter on life and death."
+    ],
+    "sources": [
+      {
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "title": "Ask HN: Best short but information dense books?",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      },
+      {
+        "url": "https://ccsb.scripps.edu/goodsell/?p=191",
+        "title": "David Goodsell, Scripps Research: The Machinery of Life",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      }
+    ],
+    "researched_at": "2026-12-30T07:36:29.984Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

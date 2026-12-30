@@ -77,7 +77,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The Taiwan index usually means the TAIEX, the main measure of shares listed on the Taiwan Stock Exchange, weighted by company size. It closed at 39,075.91 on December 30, 2026, up 0.78 percent.",
+    "why_now": "The index swung sharply in one of the last sessions of the year. It fell more than 400 points to 38,373.31 after declines in US markets, then recovered to finish 301.47 points higher and back above 39,000. The search trend does not say what prompted people to look it up.",
+    "background": [
+      "Taiwan's Central News Agency credited the recovery largely to TSMC, the chipmaker, which slipped to NT$2,130 early on and closed at NT$2,175, up 1.64 percent. Cybersecurity shares also jumped, which the agency linked to a faster US government move toward post-quantum cryptography and recent security incidents.",
+      "The index ended 2025 at 28,963.60, so the December 30 close leaves it about 35 percent higher for 2026 so far.",
+      "The TAIEX was first published in 1967 and uses 1966 as its base year, set at 100. It covers ordinary listed shares and leaves out preferred stocks and very recent listings."
+    ],
+    "sources": [
+      {
+        "url": "https://www.cna.com.tw/news/afe/202612300121.aspx",
+        "title": "Central News Agency: Taiwan stocks rise 301 points to 39,075 (in Chinese)",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      },
+      {
+        "url": "https://news.ttv.com.tw/news/11512300001200W",
+        "title": "TTV News: Taiwan stocks reverse early losses, TSMC up NT$35 (in Chinese)",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/TAIEX",
+        "title": "Wikipedia: TAIEX",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      }
+    ],
+    "researched_at": "2026-12-30T07:36:30.098Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

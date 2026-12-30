@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The National Payments Corporation of India (NPCI) runs the country's shared retail payment systems, including UPI, the instant payment network behind apps such as PhonePe and Google Pay, and the RuPay card scheme.",
+    "why_now": "An NPCI rule limiting any single third-party app to 30 percent of UPI transactions is due to take effect on December 31, 2026. Business Today reported on December 30 that the deadline is likely to move to the end of 2027, citing an unnamed source. NPCI had announced nothing. This is the likeliest reason for the interest, not a confirmed one.",
+    "background": [
+      "The cap was introduced in November 2020 to limit concentration and has been postponed before, most recently in December 2024. PhonePe held 44.93 percent of UPI transactions in November 2026 and Google Pay 31.41 percent, both above the limit. An app that reaches the cap must stop signing up new customers, while existing ones can keep using it.",
+      "The question is tied to a separate one about fees. A merchant charge on some UPI payments was due to start on October 15, 2026, but was deferred with no new date announced. Industry participants argue the revenue would help smaller apps compete.",
+      "NPCI was incorporated in December 2008 and was set up by the Reserve Bank of India and the Indian Banks' Association. UPI handled 24.72 billion transactions in November 2026, 21 percent more than a year earlier."
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/personal-finance/story/npci-likely-to-delay-upi-market-share-cap-to-2027-heres-what-phonepe-and-google-pay-users-should-know-576351-2026-12-30",
+        "title": "Business Today: NPCI likely to delay UPI market-share cap to 2027",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      },
+      {
+        "url": "https://bfsi.eletsonline.com/npci-upi-market-share-cap-deadline/",
+        "title": "Elets BFSI: NPCI's 30% UPI Market Share Cap Deadline Nears With No Word",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+        "title": "Wikipedia: National Payments Corporation of India",
+        "fetched_at": "2026-12-30T07:36:29Z"
+      }
+    ],
+    "researched_at": "2026-12-30T07:36:30.042Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

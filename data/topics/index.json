@@ -3,6 +3,26 @@
   "date": "2026-12-30",
   "topics": [
     {
+      "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
+      "name": "A 26-year-old glibc bug that gives you root without a password",
+      "aliases": [
+        "A 26-year-old glibc bug that gives you root without a password"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51109070",
+      "summary": "CVE-2026-136270 is a flaw in glibc, the C library used by most Linux systems, that can let someone who already has an account on a machine gain full root control without the root password. It was fixed on December 8, 2026.",
+      "why_now": "The security firm Wakefield's detailed write-up, dated December 29, reached the top of Hacker News. It describes getting a root shell on Debian 12 about two hours into the investigation. The page shows the attack but does not include the exploit script.",
+      "researched_at": "2026-12-30T07:36:29.922Z",
+      "needs_research": false
+    },
+    {
       "id": "xxx",
       "name": ".xxx",
       "aliases": [
@@ -24,26 +44,6 @@
       "needs_research": false
     },
     {
-      "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
-      "name": "A 26-year-old glibc bug that gives you root without a password",
-      "aliases": [
-        "A 26-year-old glibc bug that gives you root without a password"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51109070",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "lakers-vs-rockets",
       "name": "lakers vs rockets",
       "aliases": [
@@ -62,6 +62,26 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "ask-hn-best-short-but-information-dense-books",
+      "name": "Ask HN: Best short but information dense books?",
+      "aliases": [
+        "Ask HN: Best short but information dense books?"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "A Hacker News discussion in which a reader asks for short, information-dense books that are not textbooks, and commenters reply with several hundred suggestions and opinions.",
+      "why_now": "The question drew about 500 points and more than 350 comments. The poster offered The Machinery of Life, on the workings of cells, as an example of a book with a high rate of \"eurekas per second\".",
+      "researched_at": "2026-12-30T07:36:29.984Z",
       "needs_research": false
     },
     {
@@ -89,26 +109,6 @@
       "needs_research": false
     },
     {
-      "id": "ask-hn-best-short-but-information-dense-books",
-      "name": "Ask HN: Best short but information dense books?",
-      "aliases": [
-        "Ask HN: Best short but information dense books?"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "harry-potter-tv-series",
       "name": "Harry Potter (TV series)",
       "aliases": [
@@ -132,46 +132,6 @@
       "needs_research": false
     },
     {
-      "id": "taiwan-index",
-      "name": "taiwan index",
-      "aliases": [
-        "taiwan index"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
-      "days_seen": 4,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://m.economictimes.com/markets/us-stocks/news/japans-nikkei-rises-set-to-end-2026-with-over-20-annual-gain/articleshow/137158245.cms",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "national-payments-corporation-of-india",
-      "name": "National Payments Corporation of India",
-      "aliases": [
-        "National Payments Corporation of India"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "france-s-national-assembly-website-defaced",
       "name": "France's National Assembly website defaced",
       "aliases": [
@@ -189,6 +149,46 @@
       "summary": null,
       "why_now": null,
       "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "national-payments-corporation-of-india",
+      "name": "National Payments Corporation of India",
+      "aliases": [
+        "National Payments Corporation of India"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "summary": "The National Payments Corporation of India (NPCI) runs the country's shared retail payment systems, including UPI, the instant payment network behind apps such as PhonePe and Google Pay, and the RuPay card scheme.",
+      "why_now": "An NPCI rule limiting any single third-party app to 30 percent of UPI transactions is due to take effect on December 31, 2026. Business Today reported on December 30 that the deadline is likely to move to the end of 2027, citing an unnamed source. NPCI had announced nothing. This is the likeliest reason for the interest, not a confirmed one.",
+      "researched_at": "2026-12-30T07:36:30.042Z",
+      "needs_research": false
+    },
+    {
+      "id": "taiwan-index",
+      "name": "taiwan index",
+      "aliases": [
+        "taiwan index"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
+      "days_seen": 4,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://m.economictimes.com/markets/us-stocks/news/japans-nikkei-rises-set-to-end-2026-with-over-20-annual-gain/articleshow/137158245.cms",
+      "summary": "The Taiwan index usually means the TAIEX, the main measure of shares listed on the Taiwan Stock Exchange, weighted by company size. It closed at 39,075.91 on December 30, 2026, up 0.78 percent.",
+      "why_now": "The index swung sharply in one of the last sessions of the year. It fell more than 400 points to 38,373.31 after declines in US markets, then recovered to finish 301.47 points higher and back above 39,000. The search trend does not say what prompted people to look it up.",
+      "researched_at": "2026-12-30T07:36:30.098Z",
       "needs_research": false
     },
     {
@@ -212,26 +212,6 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "filme-vingadores-doutor-destino",
       "name": "filme vingadores doutor destino",
       "aliases": [
@@ -246,6 +226,26 @@
       ],
       "signal": 0.16,
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-ultrapassa-1-bilhao-e-meio-bilheteria-mundial",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-30",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2384,10 +2384,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
-    "ask-hn-best-short-but-information-dense-books",
-    "taiwan-index",
-    "national-payments-corporation-of-india"
-  ]
+  "research_queue": []
 }
