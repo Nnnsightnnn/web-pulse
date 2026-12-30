@@ -5,9 +5,9 @@
     "Miguel Díaz-Canel"
   ],
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-30",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "polymarket",
     "wikipedia"
@@ -34,6 +34,30 @@
           "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
           "rank": 8,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.07500000000000001,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Miguel Díaz-Canel",
+          "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "rank": 20,
+          "movement": "falling"
+        },
+        {
+          "source": "polymarket",
+          "title": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+          "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+          "rank": 16,
+          "movement": "falling"
         }
       ]
     }

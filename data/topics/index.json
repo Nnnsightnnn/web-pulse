@@ -1,14 +1,370 @@
 {
-  "generated_at": "2026-12-29T06:15:40.666Z",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T06:15:38.557Z",
+  "date": "2026-12-30",
   "topics": [
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-30",
+      "days_seen": 37,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
+      "researched_at": "2026-12-28T07:35:56.973Z",
+      "needs_research": false
+    },
+    {
+      "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
+      "name": "A 26-year-old glibc bug that gives you root without a password",
+      "aliases": [
+        "A 26-year-old glibc bug that gives you root without a password"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51109070",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "lakers-vs-rockets",
+      "name": "lakers vs rockets",
+      "aliases": [
+        "lakers vs rockets"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.467,
+      "url": "https://uk.sports.yahoo.com/news/luka-don-playing-vs-rockets-111558893.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-30",
+      "days_seen": 26,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
+      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
+      "researched_at": "2026-12-27T07:35:55.833Z",
+      "needs_research": false
+    },
+    {
+      "id": "ask-hn-best-short-but-information-dense-books",
+      "name": "Ask HN: Best short but information dense books?",
+      "aliases": [
+        "Ask HN: Best short but information dense books?"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "days_seen": 5,
+      "sources_seen": [
+        "google-trends",
+        "lemmy",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.371,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "taiwan-index",
+      "name": "taiwan index",
+      "aliases": [
+        "taiwan index"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
+      "days_seen": 4,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://m.economictimes.com/markets/us-stocks/news/japans-nikkei-rises-set-to-end-2026-with-over-20-annual-gain/articleshow/137158245.cms",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "national-payments-corporation-of-india",
+      "name": "National Payments Corporation of India",
+      "aliases": [
+        "National Payments Corporation of India"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "france-s-national-assembly-website-defaced",
+      "name": "France's National Assembly website defaced",
+      "aliases": [
+        "France's National Assembly website defaced"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51114179",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
+      "days_seen": 7,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-30",
+      "days_seen": 6,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "filme-vingadores-doutor-destino",
+      "name": "filme vingadores doutor destino",
+      "aliases": [
+        "filme vingadores doutor destino"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-ultrapassa-1-bilhao-e-meio-bilheteria-mundial",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "aliases": [
+        "Cuba"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Cuba",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "clint-eastwood-the-gorillaz-song",
+      "name": "clint eastwood? the gorillaz song?",
+      "aliases": [
+        "clint eastwood? the gorillaz song?",
+        "Clint Eastwood",
+        "Clint Eastwood filmography",
+        "Personal life of Clint Eastwood"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "days_seen": 8,
+      "sources_seen": [
+        "bluesky",
+        "hackernews",
+        "lemmy",
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
+      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
+      "researched_at": "2026-12-24T07:35:53.335Z",
+      "needs_research": false
+    },
+    {
+      "id": "2026-united-states-attack-on-cuba",
+      "name": "2026 United States attack on Cuba",
+      "aliases": [
+        "2026 United States attack on Cuba"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "irandu-vaanam",
+      "name": "Irandu Vaanam",
+      "aliases": [
+        "Irandu Vaanam"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "miguel-di-az-canel",
+      "name": "Miguel Díaz-Canel",
+      "aliases": [
+        "Miguel Díaz-Canel"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "days_seen": 2,
+      "sources_seen": [
+        "polymarket",
+        "wikipedia"
+      ],
+      "signal": 0.075,
+      "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "british-seniors-open-snooker-results",
       "name": "british seniors open snooker results",
       "aliases": [
         "british seniors open snooker results"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -28,7 +384,7 @@
       "aliases": [
         "Removing a fraud prevention test from Claude"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -43,56 +399,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-29",
-      "days_seen": 36,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
-      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
-      "researched_at": "2026-12-28T07:35:56.973Z",
-      "needs_research": false
-    },
-    {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "days_seen": 4,
-      "sources_seen": [
-        "google-trends",
-        "lemmy",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.53,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
-      "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
       "id": "annemarie-carpendale",
       "name": "annemarie carpendale",
       "aliases": [
         "annemarie carpendale"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -107,36 +419,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-29",
-      "days_seen": 25,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
-      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
-      "researched_at": "2026-12-27T07:35:55.833Z",
-      "needs_research": false
-    },
-    {
       "id": "rm-rf-usr-2011",
       "name": "rm -rf /usr (2011)",
       "aliases": [
         "rm -rf /usr (2011)"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -156,7 +444,7 @@
       "aliases": [
         "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -172,32 +460,12 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-29",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
-      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
-      "researched_at": "2026-12-26T07:35:37.513Z",
-      "needs_research": false
-    },
-    {
       "id": "netbsd-the-operating-system-that-refuses-to-retire",
       "name": "NetBSD: The operating system that refuses to retire",
       "aliases": [
         "NetBSD: The operating system that refuses to retire"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -217,7 +485,7 @@
       "aliases": [
         "betano"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -232,32 +500,12 @@
       "needs_research": false
     },
     {
-      "id": "cuba",
-      "name": "Cuba",
-      "aliases": [
-        "Cuba"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Cuba",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "unter-uns",
       "name": "unter uns",
       "aliases": [
         "unter uns"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -272,53 +520,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "days_seen": 5,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "miguel-di-az-canel",
-      "name": "Miguel Díaz-Canel",
-      "aliases": [
-        "Miguel Díaz-Canel"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "polymarket",
-        "wikipedia"
-      ],
-      "signal": 0.117,
-      "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "marco-rubio",
       "name": "Marco Rubio",
       "aliases": [
         "Marco Rubio"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -334,32 +541,12 @@
       "needs_research": false
     },
     {
-      "id": "2026-united-states-attack-on-cuba",
-      "name": "2026 United States attack on Cuba",
-      "aliases": [
-        "2026 United States attack on Cuba"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "dune-part-three",
       "name": "Dune: Part Three",
       "aliases": [
         "Dune: Part Three"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-29",
       "days_seen": 11,
@@ -374,38 +561,12 @@
       "needs_research": false
     },
     {
-      "id": "clint-eastwood-the-gorillaz-song",
-      "name": "clint eastwood? the gorillaz song?",
-      "aliases": [
-        "clint eastwood? the gorillaz song?",
-        "Clint Eastwood",
-        "Clint Eastwood filmography",
-        "Personal life of Clint Eastwood"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "days_seen": 7,
-      "sources_seen": [
-        "bluesky",
-        "hackernews",
-        "lemmy",
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-      "summary": "Clint Eastwood, the American actor and Oscar-winning director known for Dirty Harry, Unforgiven and Million Dollar Baby, died on December 22, 2026, at age 96.",
-      "why_now": "His representative said he died peacefully of natural causes at his ranch in Carmel, California. Readers have been looking up his life and films since the news broke on Tuesday evening.",
-      "researched_at": "2026-12-24T07:35:53.335Z",
-      "needs_research": false
-    },
-    {
       "id": "the-further-mis-adventures-of-cliff-booth",
       "name": "The Further Mis-Adventures of Cliff Booth",
       "aliases": [
         "The Further Mis-Adventures of Cliff Booth"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29",
       "days_seen": 5,
@@ -574,26 +735,6 @@
       ],
       "signal": 0.089,
       "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "irandu-vaanam",
-      "name": "Irandu Vaanam",
-      "aliases": [
-        "Irandu Vaanam"
-      ],
-      "phase": "fading",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -786,7 +927,7 @@
       "aliases": [
         "warriors x nuggets"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -808,7 +949,7 @@
         "Tell HN: Merry Christmas",
         "Merry Christmas to all! 🎄"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
       "days_seen": 2,
@@ -832,7 +973,7 @@
         "\"There's no place like 127.0.0.1\"",
         "Freenet 1.0"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-26",
       "days_seen": 3,
@@ -854,7 +995,7 @@
       "aliases": [
         "Ask HN: What fiction books have you been reading in 2026?"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -874,7 +1015,7 @@
       "aliases": [
         "Thin NbP wires outperform copper in computer chips"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -894,7 +1035,7 @@
       "aliases": [
         "anya taylor-joy"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -914,7 +1055,7 @@
       "aliases": [
         "Saturday night special"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -934,7 +1075,7 @@
       "aliases": [
         "Cédric Doumbé"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -954,7 +1095,7 @@
       "aliases": [
         "George Michael"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "days_seen": 1,
@@ -1266,26 +1407,6 @@
       ],
       "signal": 0.267,
       "url": "https://news.ycombinator.com/item?id=51025885",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "taiwan-index",
-      "name": "taiwan index",
-      "aliases": [
-        "taiwan index"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-24",
-      "days_seen": 3,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://finance.biggo.com/news/dd364479-52e6-4918-8a45-28175f7fc0aa",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2261,276 +2382,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "bournemouth-vs-coventry",
-      "name": "bournemouth vs coventry",
-      "aliases": [
-        "bournemouth vs coventry"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.skysports.com/football/live-blog/13610631/bournemouth-vs-coventry-live-premier-league-match-updates-news-and-score",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-wastefulness-of-tech",
-      "name": "The Wastefulness of Tech",
-      "aliases": [
-        "The Wastefulness of Tech"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50964784",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "city-x-hull-city",
-      "name": "city x hull city",
-      "aliases": [
-        "city x hull city",
-        "man city vs hull"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "polymarket"
-      ],
-      "signal": 0.664,
-      "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "muse-glimmer-1-5",
-      "name": "Muse Glimmer 1.5",
-      "aliases": [
-        "Muse Glimmer 1.5"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews",
-        "huggingface"
-      ],
-      "signal": 0.442,
-      "url": "https://news.ycombinator.com/item?id=50957517",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-no",
-      "name": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "aliases": [
-        "Wix refunded my com domain transfer, locked my account, and now claims ownership"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-end-of-anna-s-archive",
-      "name": "The end of Anna's Archive",
-      "aliases": [
-        "The end of Anna's Archive",
-        "Anna's Archive",
-        "Anna's Archive Torrent Swarm Triage"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "days_seen": 3,
-      "sources_seen": [
-        "hackernews",
-        "lemmy",
-        "mastodon-trending",
-        "wikipedia"
-      ],
-      "signal": 0.333,
-      "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-      "summary": "Anna's Archive, a search engine for shadow libraries of books and papers, announced on December 16, 2026 that it is probably shutting down after being locked out of its servers.",
-      "why_now": "The operators posted on the site that, due to what appears to be an enforcement action, they are locked out of their servers and data, and that this will likely be the end of the project. The announcement drew heavy discussion on Hacker News and other feeds.",
-      "researched_at": "2026-12-17T07:35:19.889Z",
-      "needs_research": false
-    },
-    {
-      "id": "leeds-vs-fulham",
-      "name": "leeds vs fulham",
-      "aliases": [
-        "leeds vs fulham"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "what-happened-to-3dfx",
-      "name": "What Happened to 3dfx",
-      "aliases": [
-        "What Happened to 3dfx"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50920154",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "leverkusen-vs-eintracht-frankfurt",
-      "name": "leverkusen vs eintracht frankfurt",
-      "aliases": [
-        "leverkusen vs eintracht frankfurt"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/das-wichtigste-zu-eintracht-bayer-als-aussenseiter-weiter-europa-luft-schnuppern-v1,angeberwissen-leverkusen-100.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "aiden-markram",
-      "name": "aiden markram",
-      "aliases": [
-        "aiden markram"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.cricbuzz.com/cricket-news/141342/ipl-auction-siddharth-joons-windfall-prashant-veers-fall-and-the-debate-over-ipls-auction-model",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "texas-vs-boise-state",
-      "name": "texas vs boise state",
-      "aliases": [
-        "texas vs boise state"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends",
-        "polymarket"
-      ],
-      "signal": 0.16,
-      "url": "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "harvest-now-decrypt-later",
-      "name": "Harvest now, decrypt later",
-      "aliases": [
-        "Harvest now, decrypt later"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.1,
-      "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "jeff-bezos",
-      "name": "Jeff Bezos",
-      "aliases": [
-        "Jeff Bezos"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "days_seen": 3,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
+    "ask-hn-best-short-but-information-dense-books",
+    "taiwan-index",
+    "national-payments-corporation-of-india"
+  ]
 }

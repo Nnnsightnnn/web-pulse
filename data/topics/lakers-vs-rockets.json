@@ -1,0 +1,44 @@
+{
+  "id": "lakers-vs-rockets",
+  "name": "lakers vs rockets",
+  "aliases": [
+    "lakers vs rockets"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends",
+    "polymarket"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "signal": 0.4666666666666667,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "lakers vs rockets",
+          "url": "https://uk.sports.yahoo.com/news/luka-don-playing-vs-rockets-111558893.html",
+          "rank": 15,
+          "movement": "new"
+        },
+        {
+          "source": "polymarket",
+          "title": "Rockets vs. Lakers",
+          "url": "https://polymarket.com/event/nba-hou-lal-2026-12-29",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

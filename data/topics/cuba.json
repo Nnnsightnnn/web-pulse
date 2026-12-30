@@ -5,9 +5,9 @@
     "Cuba"
   ],
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-30",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/Cuba",
           "rank": 4,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Cuba",
+          "url": "https://en.wikipedia.org/wiki/Cuba",
+          "rank": 7,
+          "movement": "falling"
         }
       ]
     }

@@ -5,8 +5,8 @@
     "Harry Potter (TV series)"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
-  "days_seen": 4,
+  "last_seen": "2026-12-30",
+  "days_seen": 5,
   "phase": "holding",
   "sources_seen": [
     "google-trends",
@@ -108,6 +108,30 @@
           "url": "https://www.youtube.com/watch?v=nPMTwdE39j4",
           "rank": 8,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.37142857142857144,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Harry Potter (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "rank": 6,
+          "movement": "holding"
+        },
+        {
+          "source": "youtube",
+          "title": "30 Things You Missed From The New Harry Potter Trailer",
+          "url": "https://www.youtube.com/watch?v=nPMTwdE39j4",
+          "rank": 14,
+          "movement": "falling"
         }
       ]
     }

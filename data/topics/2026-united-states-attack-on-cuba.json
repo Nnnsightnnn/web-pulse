@@ -5,9 +5,9 @@
     "2026 United States attack on Cuba"
   ],
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-30",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
           "rank": 7,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08888888888888889,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "2026 United States attack on Cuba",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+          "rank": 9,
+          "movement": "falling"
         }
       ]
     }

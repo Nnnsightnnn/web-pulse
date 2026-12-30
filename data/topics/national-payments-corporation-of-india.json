@@ -1,0 +1,35 @@
+{
+  "id": "national-payments-corporation-of-india",
+  "name": "National Payments Corporation of India",
+  "aliases": [
+    "National Payments Corporation of India"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "National Payments Corporation of India",
+          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+          "rank": 3,
+          "movement": "returning"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

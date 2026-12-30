@@ -1,0 +1,35 @@
+{
+  "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
+  "name": "A 26-year-old glibc bug that gives you root without a password",
+  "aliases": [
+    "A 26-year-old glibc bug that gives you root without a password"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://news.ycombinator.com/item?id=51109070",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

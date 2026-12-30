@@ -5,9 +5,9 @@
     "taiwan index"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-24",
-  "days_seen": 3,
-  "phase": "closed",
+  "last_seen": "2026-12-30",
+  "days_seen": 4,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -59,9 +59,25 @@
           "movement": "returning"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "taiwan index",
+          "url": "https://m.economictimes.com/markets/us-stocks/news/japans-nikkei-rises-set-to-end-2026-with-over-20-annual-gain/articleshow/137158245.cms",
+          "rank": 3,
+          "movement": "returning"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

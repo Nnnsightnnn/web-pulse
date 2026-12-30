@@ -1,29 +1,12 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T06:15:40.666Z",
-  "lede": "A United States attack on Cuba is the new story today, and it reached almost every conversational feed at once. Wikipedia's article on the attack drew 239,004 views on its first day in the list, the page for Cuba itself drew 288,592, and the top post on Lemmy, linking to the BBC's live coverage, has 1,107 comments. On Polymarket, the question of a US invasion of Cuba in 2026 sits at 3.75% yes, with the market closing as the year ends. Further down the page, the Linux manual pages have lost their maintenance funding.",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:15:38.557Z",
+  "lede": "A 26-year-old glibc bug, billed as giving root without a password, is new today at the top of Hacker News with 955 points and 392 comments. Rockets vs. Lakers is the strongest cross-feed story, first on Polymarket with about $2.49 million traded in 24 hours and also new on Google Trends. On Wikipedia, .xxx holds first place with 433,802 views, and nothing in the feeds explains why.",
   "throughlines": [
     {
-      "title": "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "gist": "New today on Hacker News and Mastodon: posts report that the Linux man-pages project, the reference manual behind the \"man\" command, is no longer maintained because the funding ran out.",
-      "sources": [
-        "hackernews",
-        "mastodon-trending"
-      ],
-      "url": "https://news.ycombinator.com/item?id=51093501",
-      "kind": "cluster",
-      "topic_id": "linux-man-pages-project-is-no-longer-maintained-due-to-a-lac",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-29",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#linux-man-pages-project-is-no-longer-maintained-due-to-a-lac"
-    },
-    {
       "title": "Harry Potter (TV series)",
-      "gist": "Four days in and holding: HBO's series premiered on December 25 with two episodes, the other six arrive on Sundays from January 3, and it is still fifth on Wikipedia with 280,379 views.",
+      "gist": "Five days on the feeds, HBO's series is holding at sixth on Wikipedia with 205,443 views after its December 25 premiere, with the remaining six episodes due weekly on Sundays from January 3.",
       "sources": [
-        "google-trends",
         "wikipedia",
         "youtube"
       ],
@@ -31,14 +14,30 @@
       "kind": "cluster",
       "topic_id": "harry-potter-tv-series",
       "phase": "holding",
-      "days_seen": 4,
+      "days_seen": 5,
       "first_seen": "2026-12-26",
       "why": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#harry-potter-tv-series"
     },
     {
+      "title": "lakers vs rockets",
+      "gist": "New today, the game is the most traded Polymarket contest of the past 24 hours, and this snapshot had the Lakers priced at 99.95%, about as close to settled as a market gets.",
+      "sources": [
+        "google-trends",
+        "polymarket"
+      ],
+      "url": "https://uk.sports.yahoo.com/news/luka-don-playing-vs-rockets-111558893.html",
+      "kind": "cluster",
+      "topic_id": "lakers-vs-rockets",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-30",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#lakers-vs-rockets"
+    },
+    {
       "title": "Miguel Díaz-Canel",
-      "gist": "New today alongside the Cuba story: readers are looking up the country's leader on Wikipedia, while Polymarket puts him at 3.3% to be out by December 31.",
+      "gist": "On its second day and slipping on both feeds, the Cuban leader's Wikipedia page drew 89,447 views, while Polymarket traders put the chance of him being out by December 31 at about 2%.",
       "sources": [
         "polymarket",
         "wikipedia"
@@ -46,14 +45,14 @@
       "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
       "kind": "cluster",
       "topic_id": "miguel-di-az-canel",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "holding",
+      "days_seen": 2,
       "first_seen": "2026-12-29",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#miguel-di-az-canel"
     }
   ],
-  "strength": 81,
+  "strength": 42,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

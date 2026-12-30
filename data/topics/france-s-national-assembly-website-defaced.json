@@ -1,0 +1,35 @@
+{
+  "id": "france-s-national-assembly-website-defaced",
+  "name": "France's National Assembly website defaced",
+  "aliases": [
+    "France's National Assembly website defaced"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.26666666666666666,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "France's National Assembly website defaced",
+          "url": "https://news.ycombinator.com/item?id=51114179",
+          "rank": 3,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
