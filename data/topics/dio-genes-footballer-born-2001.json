@@ -1,0 +1,35 @@
+{
+  "id": "dio-genes-footballer-born-2001",
+  "name": "Diógenes (footballer, born 2001)",
+  "aliases": [
+    "Diógenes (footballer, born 2001)"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Diógenes (footballer, born 2001)",
+          "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
+          "rank": 6,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

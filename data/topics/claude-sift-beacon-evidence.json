@@ -1,0 +1,35 @@
+{
+  "id": "claude-sift-beacon-evidence",
+  "name": "Claude Sift Beacon Evidence",
+  "aliases": [
+    "Claude Sift Beacon Evidence"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://news.ycombinator.com/item?id=51130170",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

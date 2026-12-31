@@ -1,0 +1,44 @@
+{
+  "id": "openbmb-minicpm-o-5-5",
+  "name": "openbmb/MiniCPM-o-5_5",
+  "aliases": [
+    "openbmb/MiniCPM-o-5_5"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "github",
+    "huggingface"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "github",
+        "huggingface"
+      ],
+      "signal": 0.5909090909090909,
+      "items": [
+        {
+          "source": "github",
+          "title": "OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "rank": 11,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "openbmb/MiniCPM-o-5_5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "rank": 2,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

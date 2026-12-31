@@ -1,0 +1,35 @@
+{
+  "id": "post-office",
+  "name": "post office",
+  "aliases": [
+    "post office"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "google-trends"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "post office",
+          "url": "https://www.10tv.com/article/news/nation-world/mail-delivered-new-years-eve-day-what-to-know/507-458421b1-4017-4535-bc70-ba4896929392",
+          "rank": 4,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

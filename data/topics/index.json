@@ -1,14 +1,447 @@
 {
-  "generated_at": "2026-12-30T06:15:38.557Z",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T14:41:14.606Z",
+  "date": "2026-12-31",
   "topics": [
+    {
+      "id": "i-just-stole-960-from-the-lemmy-1095-me-spambots",
+      "name": "I just stole $960 from the lemmy.1095.​me spambots",
+      "aliases": [
+        "I just stole $960 from the lemmy.1095.​me spambots"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "lemmy"
+      ],
+      "signal": 1.083,
+      "url": "https://news.ycombinator.com/item?id=51131263",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "xxx",
+      "name": ".xxx",
+      "aliases": [
+        ".xxx",
+        "XXX (film series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-31",
+      "days_seen": 38,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.8,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
+      "researched_at": "2026-12-28T07:35:56.973Z",
+      "needs_research": false
+    },
+    {
+      "id": "misia",
+      "name": "misia",
+      "aliases": [
+        "misia"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "url": "https://news.yahoo.co.jp/articles/3290fbb4639401e4be309c9c0c7815641ea1ecf2",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "claude-sift-beacon-evidence",
+      "name": "Claude Sift Beacon Evidence",
+      "aliases": [
+        "Claude Sift Beacon Evidence"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51130170",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "openbmb-minicpm-o-5-5",
+      "name": "openbmb/MiniCPM-o-5_5",
+      "aliases": [
+        "openbmb/MiniCPM-o-5_5"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "github",
+        "huggingface"
+      ],
+      "signal": 0.591,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "if-the-win32-color-picker-was-designed-today",
+      "name": "If the Win32 color picker was designed today",
+      "aliases": [
+        "If the Win32 color picker was designed today"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "lemmy",
+        "mastodon-trending"
+      ],
+      "signal": 0.563,
+      "url": "https://lemmy.world/post/56431828",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "aliases": [
+        "Avengers: Doomsday",
+        "Avengers: Doomsday | In Theaters December 18"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-31",
+      "days_seen": 27,
+      "sources_seen": [
+        "google-trends",
+        "polymarket",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.4,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
+      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
+      "researched_at": "2026-12-27T07:35:55.833Z",
+      "needs_research": false
+    },
+    {
+      "id": "9-502-programming-languages-in-one-self-reproducing-loop",
+      "name": "9,502 programming languages in one self-reproducing loop",
+      "aliases": [
+        "9,502 programming languages in one self-reproducing loop"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51132740",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "a-german-hacker-known-as-martha-root-dressed-as-a-pink-power",
+      "name": "A German hacker known as \"Martha Root\" dressed as a pink Power Ranger, wiped a voyeur site that sold secretly filmed …",
+      "aliases": [
+        "A German hacker known as \"Martha Root\" dressed as a pink Power Ranger, wiped a voyeur site that sold secretly filmed …"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "lemmy",
+        "mastodon-trending"
+      ],
+      "signal": 0.277,
+      "url": "https://lemmy.world/post/56433155",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "climbing",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "days_seen": 8,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.267,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "palisades-tahoe",
+      "name": "palisades tahoe",
+      "aliases": [
+        "palisades tahoe"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "tell-hn-happy-new-year",
+      "name": "Tell HN: Happy New Year",
+      "aliases": [
+        "Tell HN: Happy New Year"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "national-payments-corporation-of-india",
+      "name": "National Payments Corporation of India",
+      "aliases": [
+        "National Payments Corporation of India"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "summary": "The National Payments Corporation of India (NPCI) runs the country's shared retail payment systems, including UPI, the instant payment network behind apps such as PhonePe and Google Pay, and the RuPay card scheme.",
+      "why_now": "An NPCI rule limiting any single third-party app to 30 percent of UPI transactions is due to take effect on December 31, 2026. Business Today reported on December 30 that the deadline is likely to move to the end of 2027, citing an unnamed source. NPCI had announced nothing. This is the likeliest reason for the interest, not a confirmed one.",
+      "researched_at": "2026-12-30T07:36:30.042Z",
+      "needs_research": false
+    },
+    {
+      "id": "post-office",
+      "name": "post office",
+      "aliases": [
+        "post office"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.10tv.com/article/news/nation-world/mail-delivered-new-years-eve-day-what-to-know/507-458421b1-4017-4535-bc70-ba4896929392",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "inclusionai-ling-3-3-flash",
+      "name": "inclusionAI/Ling-3.3-flash",
+      "aliases": [
+        "inclusionAI/Ling-3.3-flash"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 0.192,
+      "url": "https://news.ycombinator.com/item?id=51132311",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-31",
+      "days_seen": 7,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "alias-rukmini-ott-release-date",
+      "name": "alias rukmini ott release date",
+      "aliases": [
+        "alias rukmini ott release date"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.16,
+      "url": "https://www.gqindia.com/content/friday-ott-releases-january-1-2027-4-new-movies-and-shows-on-netflix-and-more",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "dio-genes-footballer-born-2001",
+      "name": "Diógenes (footballer, born 2001)",
+      "aliases": [
+        "Diógenes (footballer, born 2001)"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-31",
+      "days_seen": 6,
+      "sources_seen": [
+        "google-trends",
+        "lemmy",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "irandu-vaanam",
+      "name": "Irandu Vaanam",
+      "aliases": [
+        "Irandu Vaanam"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "days_seen": 3,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "2027-pdc-world-darts-championship",
+      "name": "2027 PDC World Darts Championship",
+      "aliases": [
+        "2027 PDC World Darts Championship"
+      ],
+      "phase": "new",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
     {
       "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo",
       "name": "A 26-year-old glibc bug that gives you root without a password",
       "aliases": [
         "A 26-year-old glibc bug that gives you root without a password"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "days_seen": 1,
@@ -23,33 +456,12 @@
       "needs_research": false
     },
     {
-      "id": "xxx",
-      "name": ".xxx",
-      "aliases": [
-        ".xxx",
-        "XXX (film series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-30",
-      "days_seen": 37,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.8,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "summary": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
-      "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
-      "researched_at": "2026-12-28T07:35:56.973Z",
-      "needs_research": false
-    },
-    {
       "id": "lakers-vs-rockets",
       "name": "lakers vs rockets",
       "aliases": [
         "lakers vs rockets"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "days_seen": 1,
@@ -70,7 +482,7 @@
       "aliases": [
         "Ask HN: Best short but information dense books?"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "days_seen": 1,
@@ -85,59 +497,12 @@
       "needs_research": false
     },
     {
-      "id": "avengers-doomsday",
-      "name": "Avengers: Doomsday",
-      "aliases": [
-        "Avengers: Doomsday",
-        "Avengers: Doomsday | In Theaters December 18"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-30",
-      "days_seen": 26,
-      "sources_seen": [
-        "google-trends",
-        "polymarket",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.4,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "summary": "Avengers: Doomsday is Marvel Studios' 39th MCU film, a sequel to Avengers: Endgame directed by Anthony and Joe Russo, with Robert Downey Jr. as Victor von Doom. It opened in the US on December 18, 2026.",
-      "why_now": "The film is in its second weekend, with worldwide sales reported at about $1.3 billion. Projections reported on December 26 put the weekend at $120 million to $125 million in the US and Canada, a drop of roughly two thirds from its opening.",
-      "researched_at": "2026-12-27T07:35:55.833Z",
-      "needs_research": false
-    },
-    {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "days_seen": 5,
-      "sources_seen": [
-        "google-trends",
-        "lemmy",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.371,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
-      "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
       "id": "france-s-national-assembly-website-defaced",
       "name": "France's National Assembly website defaced",
       "aliases": [
         "France's National Assembly website defaced"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "days_seen": 1,
@@ -152,32 +517,12 @@
       "needs_research": false
     },
     {
-      "id": "national-payments-corporation-of-india",
-      "name": "National Payments Corporation of India",
-      "aliases": [
-        "National Payments Corporation of India"
-      ],
-      "phase": "new",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-      "summary": "The National Payments Corporation of India (NPCI) runs the country's shared retail payment systems, including UPI, the instant payment network behind apps such as PhonePe and Google Pay, and the RuPay card scheme.",
-      "why_now": "An NPCI rule limiting any single third-party app to 30 percent of UPI transactions is due to take effect on December 31, 2026. Business Today reported on December 30 that the deadline is likely to move to the end of 2027, citing an unnamed source. NPCI had announced nothing. This is the likeliest reason for the interest, not a confirmed one.",
-      "researched_at": "2026-12-30T07:36:30.042Z",
-      "needs_research": false
-    },
-    {
       "id": "taiwan-index",
       "name": "taiwan index",
       "aliases": [
         "taiwan index"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-30",
       "days_seen": 4,
@@ -192,32 +537,12 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
-      "days_seen": 7,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
-      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
-      "researched_at": "2026-12-26T07:35:37.513Z",
-      "needs_research": false
-    },
-    {
       "id": "filme-vingadores-doutor-destino",
       "name": "filme vingadores doutor destino",
       "aliases": [
         "filme vingadores doutor destino"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "days_seen": 1,
@@ -232,32 +557,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.16,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "cuba",
       "name": "Cuba",
       "aliases": [
         "Cuba"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "days_seen": 2,
@@ -280,7 +585,7 @@
         "Clint Eastwood filmography",
         "Personal life of Clint Eastwood"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-30",
       "days_seen": 8,
@@ -303,7 +608,7 @@
       "aliases": [
         "2026 United States attack on Cuba"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "days_seen": 2,
@@ -318,32 +623,12 @@
       "needs_research": false
     },
     {
-      "id": "irandu-vaanam",
-      "name": "Irandu Vaanam",
-      "aliases": [
-        "Irandu Vaanam"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
-      "days_seen": 2,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.08,
-      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "miguel-di-az-canel",
       "name": "Miguel Díaz-Canel",
       "aliases": [
         "Miguel Díaz-Canel"
       ],
-      "phase": "holding",
+      "phase": "fading",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "days_seen": 2,
@@ -746,7 +1031,7 @@
       "aliases": [
         "Frontier AI arrives in laptop-sized open models approximately 11 months later"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -766,7 +1051,7 @@
       "aliases": [
         "clippers x grizzlies"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -787,7 +1072,7 @@
       "aliases": [
         "david suchet ludwig christmas special"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -807,7 +1092,7 @@
       "aliases": [
         "OSAI Defense: AI You Control, Not AI That Controls You"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -827,7 +1112,7 @@
       "aliases": [
         "Filling arbitrary shapes with non-overlapping procedural floral patterns"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -847,7 +1132,7 @@
       "aliases": [
         "powerball winning numbers"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -867,7 +1152,7 @@
       "aliases": [
         "cuban military"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -887,7 +1172,7 @@
       "aliases": [
         "Bel Powley"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -907,7 +1192,7 @@
       "aliases": [
         "Boxing Day"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "days_seen": 1,
@@ -2199,190 +2484,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "deepseek-ai-deepseek-v4-1-flash-1214",
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "aliases": [
-        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "DeepSeek-v4.1-Flash-1214"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "days_seen": 2,
-      "sources_seen": [
-        "hackernews",
-        "huggingface"
-      ],
-      "signal": 2.192,
-      "url": "https://news.ycombinator.com/item?id=50972876",
-      "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded open-weights model from DeepSeek, licensed under MIT, with 763B parameters and a 1M-token context window.",
-      "why_now": "It is an update to the V4.1-Flash line that the model page says cuts tool-call round trips, and it has already drawn third-party hosted and modified variants, including an uncensored one discussed on Hacker News.",
-      "researched_at": "2026-12-20T07:35:35.001Z",
-      "needs_research": false
-    },
-    {
-      "id": "counter-strike-2",
-      "name": "Counter-Strike 2",
-      "aliases": [
-        "Counter-Strike 2"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
-      "days_seen": 6,
-      "sources_seen": [
-        "polymarket",
-        "steam"
-      ],
-      "signal": 1.158,
-      "url": "https://store.steampowered.com/app/730",
-      "summary": "Counter-Strike 2 is Valve's free-to-play tactical shooter, built on the Source 2 engine and offered as a free upgrade to CS:GO.",
-      "why_now": "It tops Steam's chart, and a Polymarket listing shows professional matches in the eXTREMESLAND Stage 2 Group A being played on 18 December 2026.",
-      "researched_at": "2026-12-18T07:35:21.662Z",
-      "needs_research": false
-    },
-    {
-      "id": "cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok",
-      "name": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "aliases": [
-        "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50972876",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "storm-diane-waves",
-      "name": "storm diane waves",
-      "aliases": [
-        "storm diane waves"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "snow-storm-weather-forecast",
-      "name": "snow storm weather forecast",
-      "aliases": [
-        "snow storm weather forecast"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-cod",
-      "name": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "aliases": [
-        "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "danny-ramirez",
-      "name": "danny ramirez",
-      "aliases": [
-        "danny ramirez"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "the-rank-conjecture-of-birch-and-swinnerton-dyer-for-ellipti",
-      "name": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "aliases": [
-        "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=50972208",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "smiths",
-      "name": "smiths",
-      "aliases": [
-        "smiths"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.16,
-      "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "i-just-stole-960-from-the-lemmy-1095-me-spambots",
+    "misia",
+    "claude-sift-beacon-evidence",
+    "openbmb-minicpm-o-5-5"
+  ]
 }

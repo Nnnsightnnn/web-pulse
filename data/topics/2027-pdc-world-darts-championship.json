@@ -1,0 +1,35 @@
+{
+  "id": "2027-pdc-world-darts-championship",
+  "name": "2027 PDC World Darts Championship",
+  "aliases": [
+    "2027 PDC World Darts Championship"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "2027 PDC World Darts Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+          "rank": 10,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

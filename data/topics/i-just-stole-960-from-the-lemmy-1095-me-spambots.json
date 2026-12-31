@@ -1,0 +1,44 @@
+{
+  "id": "i-just-stole-960-from-the-lemmy-1095-me-spambots",
+  "name": "I just stole $960 from the lemmy.1095.​me spambots",
+  "aliases": [
+    "I just stole $960 from the lemmy.1095.​me spambots"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "lemmy"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "hackernews",
+        "lemmy"
+      ],
+      "signal": 1.0833333333333333,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "I just stole $960 from the lemmy.1095.me spambots",
+          "url": "https://news.ycombinator.com/item?id=51131263",
+          "rank": 12,
+          "movement": "new"
+        },
+        {
+          "source": "lemmy",
+          "title": "I just stole $960 from the lemmy.1095.​me spambots",
+          "url": "https://lemmy.world/post/56421961",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

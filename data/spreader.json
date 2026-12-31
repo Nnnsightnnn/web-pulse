@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:15:38.557Z",
-  "lede": "A 26-year-old glibc bug, billed as giving root without a password, is new today at the top of Hacker News with 955 points and 392 comments. Rockets vs. Lakers is the strongest cross-feed story, first on Polymarket with about $2.49 million traded in 24 hours and also new on Google Trends. On Wikipedia, .xxx holds first place with 433,802 views, and nothing in the feeds explains why.",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:41:14.606Z",
+  "lede": "New today, and at the top of Lemmy with a score of 1,764: a user says they took $960 from a set of spambots, and the post has crossed over to Hacker News at number 12. The biggest single number belongs to Wikipedia, where the article on the .xxx domain drew 729,424 views, more than twice the runner-up, Avengers: Doomsday, at 314,008. That one is not fresh: it has been on the chart for 15 days and was number 1 yesterday too. Elsewhere the calendar is showing, with a Happy New Year thread at number 3 on Hacker News and year-end streams leading Twitch.",
   "throughlines": [
     {
-      "title": "Harry Potter (TV series)",
-      "gist": "Five days on the feeds, HBO's series is holding at sixth on Wikipedia with 205,443 views after its December 25 premiere, with the remaining six episodes due weekly on Sundays from January 3.",
+      "title": "I just stole $960 from the lemmy.1095.​me spambots",
+      "gist": "New today: a Lemmy user's account of taking $960 from a set of spambots is number 1 there with 241 comments, and it matters beyond Lemmy because Hacker News picked it up the same day.",
       "sources": [
-        "wikipedia",
-        "youtube"
+        "hackernews",
+        "lemmy"
       ],
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "url": "https://news.ycombinator.com/item?id=51131263",
       "kind": "cluster",
-      "topic_id": "harry-potter-tv-series",
-      "phase": "holding",
-      "days_seen": 5,
-      "first_seen": "2026-12-26",
-      "why": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#harry-potter-tv-series"
-    },
-    {
-      "title": "lakers vs rockets",
-      "gist": "New today, the game is the most traded Polymarket contest of the past 24 hours, and this snapshot had the Lakers priced at 99.95%, about as close to settled as a market gets.",
-      "sources": [
-        "google-trends",
-        "polymarket"
-      ],
-      "url": "https://uk.sports.yahoo.com/news/luka-don-playing-vs-rockets-111558893.html",
-      "kind": "cluster",
-      "topic_id": "lakers-vs-rockets",
+      "topic_id": "i-just-stole-960-from-the-lemmy-1095-me-spambots",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-30",
+      "first_seen": "2026-12-31",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#lakers-vs-rockets"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#i-just-stole-960-from-the-lemmy-1095-me-spambots"
     },
     {
-      "title": "Miguel Díaz-Canel",
-      "gist": "On its second day and slipping on both feeds, the Cuban leader's Wikipedia page drew 89,447 views, while Polymarket traders put the chance of him being out by December 31 at about 2%.",
+      "title": "openbmb/MiniCPM-o-5_5",
+      "gist": "An any-to-any AI model from OpenBMB climbed from number 15 to number 2 on Hugging Face while its code repository entered GitHub Trending at number 11, a sign that people are looking at the code as well as the model page.",
       "sources": [
-        "polymarket",
-        "wikipedia"
+        "github",
+        "huggingface"
       ],
-      "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
       "kind": "cluster",
-      "topic_id": "miguel-di-az-canel",
-      "phase": "holding",
-      "days_seen": 2,
-      "first_seen": "2026-12-29",
+      "topic_id": "openbmb-minicpm-o-5-5",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-31",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#miguel-di-az-canel"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openbmb-minicpm-o-5-5"
+    },
+    {
+      "title": "If the Win32 color picker was designed today",
+      "gist": "A joke redesign of the old Windows color picker, new today, is number 2 on Lemmy with a score of 908 and number 16 on Mastodon, where the post is tagged #enshittification: the gag is a complaint about modern software.",
+      "sources": [
+        "lemmy",
+        "mastodon-trending"
+      ],
+      "url": "https://lemmy.world/post/56431828",
+      "kind": "cluster",
+      "topic_id": "if-the-win32-color-picker-was-designed-today",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2026-12-31",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#if-the-win32-color-picker-was-designed-today"
     }
   ],
-  "strength": 42,
+  "strength": 78,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

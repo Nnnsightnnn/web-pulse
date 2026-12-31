@@ -5,9 +5,9 @@
     "National Payments Corporation of India"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2026-12-31",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "wikipedia"
   ],
@@ -25,6 +25,22 @@
           "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
           "rank": 3,
           "movement": "returning"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "National Payments Corporation of India",
+          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+          "rank": 4,
+          "movement": "holding"
         }
       ]
     }

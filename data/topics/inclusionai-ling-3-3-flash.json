@@ -1,0 +1,44 @@
+{
+  "id": "inclusionai-ling-3-3-flash",
+  "name": "inclusionAI/Ling-3.3-flash",
+  "aliases": [
+    "inclusionAI/Ling-3.3-flash"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews",
+    "huggingface"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "hackernews",
+        "huggingface"
+      ],
+      "signal": 0.19166666666666665,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Kimi 3.2 Flash (332B)",
+          "url": "https://news.ycombinator.com/item?id=51132311",
+          "rank": 15,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "inclusionAI/Ling-3.3-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "rank": 8,
+          "movement": "climbing"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

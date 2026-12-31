@@ -1,0 +1,44 @@
+{
+  "id": "if-the-win32-color-picker-was-designed-today",
+  "name": "If the Win32 color picker was designed today",
+  "aliases": [
+    "If the Win32 color picker was designed today"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "lemmy",
+    "mastodon-trending"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "sources": [
+        "lemmy",
+        "mastodon-trending"
+      ],
+      "signal": 0.5625,
+      "items": [
+        {
+          "source": "lemmy",
+          "title": "If the Win32 color picker was designed today",
+          "url": "https://lemmy.world/post/56431828",
+          "rank": 2,
+          "movement": "new"
+        },
+        {
+          "source": "mastodon-trending",
+          "title": "If the Windows color picker was designed today…#tech #BigTech #windows #enshittification #funny #memes",
+          "url": "https://graphics.social/@metin/117880024362302128",
+          "rank": 16,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}
