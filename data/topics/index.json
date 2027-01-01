@@ -3,6 +3,26 @@
   "date": "2027-01-01",
   "topics": [
     {
+      "id": "the-last-shelf-a-project-to-decentralize-anna-s-archive",
+      "name": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "aliases": [
+        "The Last Shelf – A Project to Decentralize Anna's Archive"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51137492",
+      "summary": "The Last Shelf is a free, open-source desktop app that lets volunteers search a catalog of shadow-library books and papers and lend disk space to keep the torrents that hold them available.",
+      "why_now": "The project reached Hacker News about two weeks after Anna's Archive, a large shadow-library search engine, went offline on 16 December 2026. Its operators said they were locked out of their servers by what appeared to be an enforcement action; when TorrentFreak reported it, no one had claimed responsibility.",
+      "researched_at": "2027-01-01T07:36:04.665Z",
+      "needs_research": false
+    },
+    {
       "id": "wetter",
       "name": "wetter",
       "aliases": [
@@ -17,10 +37,10 @@
       ],
       "signal": 0.8,
       "url": "https://www.wetteronline.de/wetterticker/wetterticker-das-neue-jahr-startet-mit-sturm-und-schnee--66a10610-868c-4212-800b-cba647f0b1fd",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Wetter is German for weather. Germany's national weather service, the DWD, is warning that a storm low will cross the country from west to east on New Year's Day, with gales in the south and heavy snow in the hills.",
+      "why_now": "The DWD's warning report for 1 January 2027 expects the storm to peak in the evening and the first half of the night, then ease during the night into Saturday.",
+      "researched_at": "2027-01-01T07:36:04.709Z",
+      "needs_research": false
     },
     {
       "id": "xxx",
@@ -44,26 +64,6 @@
       "needs_research": false
     },
     {
-      "id": "the-last-shelf-a-project-to-decentralize-anna-s-archive",
-      "name": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "aliases": [
-        "The Last Shelf – A Project to Decentralize Anna's Archive"
-      ],
-      "phase": "new",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51137492",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
       "id": "openbmb-minicpm-o-5-5",
       "name": "openbmb/MiniCPM-o-5_5",
       "aliases": [
@@ -79,10 +79,10 @@
       ],
       "signal": 0.591,
       "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "MiniCPM-o 5.5 is an open-weight AI model from the OpenBMB group that takes in live video and audio while it speaks, reasons and uses software tools. It is developed by THUNLP and the company ModelBest.",
+      "why_now": "The model's weights were released on 29 December 2026 under the Apache 2.0 license, six days after its API launched.",
+      "researched_at": "2027-01-01T07:36:04.587Z",
+      "needs_research": false
     },
     {
       "id": "avengers-doomsday",
@@ -123,10 +123,10 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=51136885",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "River-1-Base is an open-weight AI base model from the US company River AI, with 2.66 trillion parameters in total and 52.8 billion active for each token. It has not been tuned for chat and is meant as a starting point for further training.",
+      "why_now": "River AI released the model on 31 December 2026, and it drew a long Hacker News discussion covering its training cost, its benchmarks and its license terms.",
+      "researched_at": "2027-01-01T07:36:04.628Z",
+      "needs_research": false
     },
     {
       "id": "king-2026-film",
@@ -2508,10 +2508,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "wetter",
-    "the-last-shelf-a-project-to-decentralize-anna-s-archive",
-    "openbmb-minicpm-o-5-5",
-    "river-1-base-2-66t-parameter-open-weight-model"
-  ]
+  "research_queue": []
 }

@@ -62,7 +62,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "MiniCPM-o 5.5 is an open-weight AI model from the OpenBMB group that takes in live video and audio while it speaks, reasons and uses software tools. It is developed by THUNLP and the company ModelBest.",
+    "why_now": "The model's weights were released on 29 December 2026 under the Apache 2.0 license, six days after its API launched.",
+    "background": [
+      "It uses a mixture-of-experts design with about 36 billion parameters, of which about 3 billion are active for each token. It is built to keep perceiving and talking while tools run, and to adapt when a user interrupts.",
+      "OpenBMB reports leading scores among omni-modal models under 100 billion parameters. Those results are the developer's own, and one review found no independent leaderboard for the live-conversation benchmarks. It also noted that the comparison with GPT-Live-1 is audio-only.",
+      "OpenBMB also claims a large memory reduction and fast responses on an M4 iPad, but the same review said the test conditions were not published. The documented setup for live conversation with tool calls uses two Nvidia H100 80 GB cards."
+    ],
+    "sources": [
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "title": "openbmb/MiniCPM-o-5_5 model card",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "title": "OpenBMB/MiniCPM-o on GitHub",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://blog.brightcoding.dev/2026/12/30/minicpm-o-5-5-35b-omni-full-duplex-gpu-cost",
+        "title": "MiniCPM-o 5.5: 35B Parameters, 3B Active, and a Realtime Mode That Wants Two H100s",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      }
+    ],
+    "researched_at": "2027-01-01T07:36:04.587Z",
+    "phase_at_research": "holding",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

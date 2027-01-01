@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "River-1-Base is an open-weight AI base model from the US company River AI, with 2.66 trillion parameters in total and 52.8 billion active for each token. It has not been tuned for chat and is meant as a starting point for further training.",
+    "why_now": "River AI released the model on 31 December 2026, and it drew a long Hacker News discussion covering its training cost, its benchmarks and its license terms.",
+    "background": [
+      "The company says a team of four built it in about 60 days, training on 15.42 trillion tokens with 2,304 Nvidia GB300 GPUs. It estimates the compute cost at roughly $7.5 million, using an example market rate.",
+      "By River's own tests it beats DeepSeek-V4-Pro-Base on several coding, math and science benchmarks, but trails it on the factual recall tests SimpleQA and TriviaQA. Some Hacker News commenters were skeptical of the evaluation.",
+      "The license allows commercial use but requires distributed derivatives to carry River in their name. River AI, led by former xAI co-founder Igor Babuschkin, announced $1.1 billion in funding in August 2026 and sells a service for fine-tuning open-weight models."
+    ],
+    "sources": [
+      {
+        "url": "https://river.ai/river-1-base",
+        "title": "River-1-Base (River AI)",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights",
+        "title": "River AI raised $1.1bn to let companies train and keep their own models (TNW)",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "title": "Hacker News discussion: River-1-Base",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      }
+    ],
+    "researched_at": "2027-01-01T07:36:04.628Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

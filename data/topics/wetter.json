@@ -61,7 +61,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Wetter is German for weather. Germany's national weather service, the DWD, is warning that a storm low will cross the country from west to east on New Year's Day, with gales in the south and heavy snow in the hills.",
+    "why_now": "The DWD's warning report for 1 January 2027 expects the storm to peak in the evening and the first half of the night, then ease during the night into Saturday.",
+    "background": [
+      "The DWD expects gusts of 80 to 100 km/h across the southern half of the country, around 110 km/h in the southern uplands and from parts of Swabia to the Allgäu, and over 120 km/h in exposed places. Above 1,000 metres, gusts over 140 km/h are possible.",
+      "From midday, up to 10 cm of snow could fall within a few hours in the western, central and eastern uplands, with 15 to 25 cm possible locally. A little snow is not ruled out at low levels overnight.",
+      "A forecast carried by the dpa news agency on 30 December said the wind should ease over the weekend while showers continue, followed by colder days with highs mostly between 0 and 5 °C."
+    ],
+    "sources": [
+      {
+        "url": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html",
+        "title": "DWD Warnlagebericht, 1 January 2027",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101597416/neues-jahr-beginnt-mit-sturm-und-schnee.html",
+        "title": "Neues Jahr beginnt mit Sturm und Schnee (dpa, t-online)",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      }
+    ],
+    "researched_at": "2027-01-01T07:36:04.709Z",
+    "phase_at_research": "climbing",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

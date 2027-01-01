@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "The Last Shelf is a free, open-source desktop app that lets volunteers search a catalog of shadow-library books and papers and lend disk space to keep the torrents that hold them available.",
+    "why_now": "The project reached Hacker News about two weeks after Anna's Archive, a large shadow-library search engine, went offline on 16 December 2026. Its operators said they were locked out of their servers by what appeared to be an enforcement action; when TorrentFreak reported it, no one had claimed responsibility.",
+    "background": [
+      "The app's own servers hold only a catalog, which the project puts at 157 million books and papers. The files move between users over BitTorrent. The project says it is independent and does not speak for Anna's Archive, LibGen or Z-Library.",
+      "Anna's Archive faced more than $340 million in default judgments, including $322 million won by Spotify and record labels in April. Its operators said most of the data had been backed up by volunteers and a small number of companies, and warned that messages using its name without its signature are fraudulent.",
+      "The project notes that other users in a torrent can see a participant's IP address. In the Hacker News discussion, commenters raised the legal risk to people who take part."
+    ],
+    "sources": [
+      {
+        "url": "https://thelastshelf.org/",
+        "title": "The Last Shelf",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://www.torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "title": "Anna's Archive Shuts Down Following Apparent Enforcement Action (TorrentFreak)",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51137492",
+        "title": "Hacker News discussion: The Last Shelf",
+        "fetched_at": "2027-01-01T07:36:04Z"
+      }
+    ],
+    "researched_at": "2027-01-01T07:36:04.665Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }
