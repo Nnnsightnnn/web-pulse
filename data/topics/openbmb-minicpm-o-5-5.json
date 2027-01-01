@@ -5,9 +5,9 @@
     "openbmb/MiniCPM-o-5_5"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
-  "days_seen": 1,
-  "phase": "new",
+  "last_seen": "2027-01-01",
+  "days_seen": 2,
+  "phase": "holding",
   "sources_seen": [
     "github",
     "huggingface"
@@ -34,6 +34,30 @@
           "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
           "rank": 2,
           "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "github",
+        "huggingface"
+      ],
+      "signal": 0.5909090909090909,
+      "items": [
+        {
+          "source": "github",
+          "title": "OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "rank": 11,
+          "movement": "holding"
+        },
+        {
+          "source": "huggingface",
+          "title": "openbmb/MiniCPM-o-5_5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "rank": 2,
+          "movement": "holding"
         }
       ]
     }

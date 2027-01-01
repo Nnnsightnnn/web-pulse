@@ -5,9 +5,9 @@
     "wetter"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-12",
-  "days_seen": 2,
-  "phase": "closed",
+  "last_seen": "2027-01-01",
+  "days_seen": 3,
+  "phase": "climbing",
   "sources_seen": [
     "google-trends"
   ],
@@ -43,9 +43,25 @@
           "movement": "new"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "wetter",
+          "url": "https://www.wetteronline.de/wetterticker/wetterticker-das-neue-jahr-startet-mit-sturm-und-schnee--66a10610-868c-4212-800b-cba647f0b1fd",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
     }
   ],
   "explainer": null,
   "explainer_history": [],
-  "needs_research": false
+  "needs_research": true
 }

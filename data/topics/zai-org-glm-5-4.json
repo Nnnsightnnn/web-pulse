@@ -1,0 +1,44 @@
+{
+  "id": "zai-org-glm-5-4",
+  "name": "zai-org/GLM-5.4",
+  "aliases": [
+    "zai-org/GLM-5.4"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "huggingface",
+    "lemmy"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "huggingface",
+        "lemmy"
+      ],
+      "signal": 0.14761904761904762,
+      "items": [
+        {
+          "source": "lemmy",
+          "title": "5, 4, 3, ...",
+          "url": "https://lemmy.world/post/56469365",
+          "rank": 21,
+          "movement": "new"
+        },
+        {
+          "source": "huggingface",
+          "title": "zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "rank": 10,
+          "movement": "holding"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

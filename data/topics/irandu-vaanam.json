@@ -5,9 +5,9 @@
     "Irandu Vaanam"
   ],
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-31",
-  "days_seen": 3,
-  "phase": "holding",
+  "last_seen": "2027-01-01",
+  "days_seen": 4,
+  "phase": "climbing",
   "sources_seen": [
     "wikipedia"
   ],
@@ -56,6 +56,22 @@
           "title": "Irandu Vaanam",
           "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
           "rank": 8,
+          "movement": "climbing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.13333333333333333,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Irandu Vaanam",
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+          "rank": 6,
           "movement": "climbing"
         }
       ]

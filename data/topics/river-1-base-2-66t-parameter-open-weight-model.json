@@ -1,0 +1,35 @@
+{
+  "id": "river-1-base-2-66t-parameter-open-weight-model",
+  "name": "River-1-Base: 2.66T-parameter open-weight model",
+  "aliases": [
+    "River-1-Base: 2.66T-parameter open-weight model"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://news.ycombinator.com/item?id=51136885",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

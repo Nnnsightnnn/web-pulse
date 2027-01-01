@@ -1,27 +1,43 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:41:14.606Z",
-  "lede": "New today, and at the top of Lemmy with a score of 1,764: a user says they took $960 from a set of spambots, and the post has crossed over to Hacker News at number 12. The biggest single number belongs to Wikipedia, where the article on the .xxx domain drew 729,424 views, more than twice the runner-up, Avengers: Doomsday, at 314,008. That one is not fresh: it has been on the chart for 15 days and was number 1 yesterday too. Elsewhere the calendar is showing, with a Happy New Year thread at number 3 on Hacker News and year-end streams leading Twitch.",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:15:34.043Z",
+  "lede": "A new open-weight model, River-1-Base, listed at 2.66 trillion parameters, arrived today on both Hacker News (748 points, 181 comments) and Hugging Face. Elsewhere the web is turning the calendar: Auld Lang Syne is new to Wikipedia's most-read list with 73,504 views, and a New Year's stream by s0lne4nyy leads Twitch with 393,219 viewers. In Germany the top search is the weather, as WetterOnline reports the year starting with storm and snow.",
   "throughlines": [
     {
-      "title": "I just stole $960 from the lemmy.1095.​me spambots",
-      "gist": "New today: a Lemmy user's account of taking $960 from a set of spambots is number 1 there with 241 comments, and it matters beyond Lemmy because Hacker News picked it up the same day.",
+      "title": "zai-org/GLM-5.4",
+      "gist": "An open model from zai-org that takes images and text, on its ninth day on the Hugging Face list and holding at number 10. The Lemmy match looks like a coincidence: that post is titled \"5, 4, 3, ...\" and sits in a joke community, so treat this as a one-feed story.",
       "sources": [
-        "hackernews",
+        "huggingface",
         "lemmy"
       ],
-      "url": "https://news.ycombinator.com/item?id=51131263",
+      "url": "https://lemmy.world/post/56469365",
       "kind": "cluster",
-      "topic_id": "i-just-stole-960-from-the-lemmy-1095-me-spambots",
+      "topic_id": "zai-org-glm-5-4",
       "phase": "new",
       "days_seen": 1,
-      "first_seen": "2026-12-31",
+      "first_seen": "2027-01-01",
       "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#i-just-stole-960-from-the-lemmy-1095-me-spambots"
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#zai-org-glm-5-4"
+    },
+    {
+      "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
+      "gist": "New today and right on schedule: the New Year's song drew 73,504 views on Wikipedia while a lyric video by Rosemary Siemens stands at 389,167 on YouTube.",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+      "kind": "cluster",
+      "topic_id": "auld-lang-syne-with-lyrics-the-most-beautiful-new-year-s-son",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2027-01-01",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#auld-lang-syne-with-lyrics-the-most-beautiful-new-year-s-son"
     },
     {
       "title": "openbmb/MiniCPM-o-5_5",
-      "gist": "An any-to-any AI model from OpenBMB climbed from number 15 to number 2 on Hugging Face while its code repository entered GitHub Trending at number 11, a sign that people are looking at the code as well as the model page.",
+      "gist": "Day two across both feeds for an open model whose project page says it can \"see, listen, and speak while thinking and acting\": it holds at number 2 on Hugging Face, and its GitHub project added 213 stars today.",
       "sources": [
         "github",
         "huggingface"
@@ -29,30 +45,14 @@
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "kind": "cluster",
       "topic_id": "openbmb-minicpm-o-5-5",
-      "phase": "new",
-      "days_seen": 1,
+      "phase": "holding",
+      "days_seen": 2,
       "first_seen": "2026-12-31",
       "why": null,
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openbmb-minicpm-o-5-5"
-    },
-    {
-      "title": "If the Win32 color picker was designed today",
-      "gist": "A joke redesign of the old Windows color picker, new today, is number 2 on Lemmy with a score of 908 and number 16 on Mastodon, where the post is tagged #enshittification: the gag is a complaint about modern software.",
-      "sources": [
-        "lemmy",
-        "mastodon-trending"
-      ],
-      "url": "https://lemmy.world/post/56431828",
-      "kind": "cluster",
-      "topic_id": "if-the-win32-color-picker-was-designed-today",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2026-12-31",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#if-the-win32-color-picker-was-designed-today"
     }
   ],
-  "strength": 78,
+  "strength": 54,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

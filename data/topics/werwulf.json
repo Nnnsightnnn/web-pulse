@@ -5,8 +5,8 @@
     "Werwulf"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-31",
-  "days_seen": 7,
+  "last_seen": "2027-01-01",
+  "days_seen": 8,
   "phase": "holding",
   "sources_seen": [
     "wikipedia"
@@ -120,6 +120,22 @@
           "title": "Werwulf",
           "url": "https://en.wikipedia.org/wiki/Werwulf",
           "rank": 5,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Werwulf",
+          "url": "https://en.wikipedia.org/wiki/Werwulf",
+          "rank": 4,
           "movement": "holding"
         }
       ]
