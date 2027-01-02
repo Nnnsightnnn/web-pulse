@@ -1,0 +1,35 @@
+{
+  "id": "steve-perry",
+  "name": "Steve Perry",
+  "aliases": [
+    "Steve Perry"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Steve Perry",
+          "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+          "rank": 10,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

@@ -1,43 +1,11 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T06:15:34.043Z",
-  "lede": "A new open-weight model, River-1-Base, listed at 2.66 trillion parameters, arrived today on both Hacker News (748 points, 181 comments) and Hugging Face. Elsewhere the web is turning the calendar: Auld Lang Syne is new to Wikipedia's most-read list with 73,504 views, and a New Year's stream by s0lne4nyy leads Twitch with 393,219 viewers. In Germany the top search is the weather, as WetterOnline reports the year starting with storm and snow.",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:15:39.024Z",
+  "lede": "Stewart Brand has died, and the news is new today at the top of Hacker News, with 309 points and 51 comments. The only story on two feeds is MiniCPM-o 5.5, an open-weight AI model in its third day on the board: it climbed from 11th to 6th on GitHub's trending list while holding 2nd on Hugging Face. Wikipedia's most-read page is .xxx again, at 292,179 views, though analysts suspect much of that traffic is automated.",
   "throughlines": [
     {
-      "title": "zai-org/GLM-5.4",
-      "gist": "An open model from zai-org that takes images and text, on its ninth day on the Hugging Face list and holding at number 10. The Lemmy match looks like a coincidence: that post is titled \"5, 4, 3, ...\" and sits in a joke community, so treat this as a one-feed story.",
-      "sources": [
-        "huggingface",
-        "lemmy"
-      ],
-      "url": "https://lemmy.world/post/56469365",
-      "kind": "cluster",
-      "topic_id": "zai-org-glm-5-4",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2027-01-01",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#zai-org-glm-5-4"
-    },
-    {
-      "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
-      "gist": "New today and right on schedule: the New Year's song drew 73,504 views on Wikipedia while a lyric video by Rosemary Siemens stands at 389,167 on YouTube.",
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
-      "kind": "cluster",
-      "topic_id": "auld-lang-syne-with-lyrics-the-most-beautiful-new-year-s-son",
-      "phase": "new",
-      "days_seen": 1,
-      "first_seen": "2027-01-01",
-      "why": null,
-      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#auld-lang-syne-with-lyrics-the-most-beautiful-new-year-s-son"
-    },
-    {
       "title": "openbmb/MiniCPM-o-5_5",
-      "gist": "Day two across both feeds for an open model whose project page says it can \"see, listen, and speak while thinking and acting\": it holds at number 2 on Hugging Face, and its GitHub project added 213 stars today.",
+      "gist": "Three days in and still climbing on GitHub, this open-weight model takes in live video and audio while it speaks, reasons and uses software tools, which matters because it is built to keep listening and adjust when a user interrupts.",
       "sources": [
         "github",
         "huggingface"
@@ -46,13 +14,43 @@
       "kind": "cluster",
       "topic_id": "openbmb-minicpm-o-5-5",
       "phase": "holding",
-      "days_seen": 2,
+      "days_seen": 3,
       "first_seen": "2026-12-31",
-      "why": null,
+      "why": "MiniCPM-o 5.5 is an open-weight AI model from the OpenBMB group that takes in live video and audio while it speaks, reasons and uses software tools. It is developed by THUNLP and the company ModelBest.",
       "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#openbmb-minicpm-o-5-5"
+    },
+    {
+      "title": ".xxx",
+      "gist": "The article on the .xxx web domain led Wikipedia with 292,179 views, its 40th day on our board, but there is no sign of a news event behind it and analysts suspect, without proof, that much of the traffic is automated.",
+      "sources": [
+        "wikipedia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "kind": "single",
+      "topic_id": "xxx",
+      "phase": "holding",
+      "days_seen": 40,
+      "first_seen": "2026-11-15",
+      "why": ".xxx is an internet top-level domain, like .com or .org, set aside as a voluntary home for pornographic websites. It was approved in March 2011 and opened to general registration that December.",
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#xxx"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "gist": "New today: the New York Times report of Stewart Brand's death leads Hacker News with 309 points and 51 comments, and a second post about it also sits in the top five.",
+      "sources": [
+        "hackernews"
+      ],
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "kind": "single",
+      "topic_id": "stewart-brand-has-died",
+      "phase": "new",
+      "days_seen": 1,
+      "first_seen": "2027-01-02",
+      "why": null,
+      "explainer_url": "https://nnnsightnnn.github.io/web-pulse/topics.html#stewart-brand-has-died"
     }
   ],
-  "strength": 54,
+  "strength": 30,
   "live_sources": 16,
   "total_sources": 16,
   "dashboard_url": "https://nnnsightnnn.github.io/web-pulse/",

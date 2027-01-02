@@ -1,0 +1,35 @@
+{
+  "id": "starcraft-ghost-full-game-restored-mostly",
+  "name": "StarCraft Ghost Full Game Restored (Mostly)",
+  "aliases": [
+    "StarCraft Ghost Full Game Restored (Mostly)"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://news.ycombinator.com/item?id=51156201",
+          "rank": 2,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "journey-band",
+  "name": "Journey (band)",
+  "aliases": [
+    "Journey (band)"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "wikipedia"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1142857142857143,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Journey (band)",
+          "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+          "rank": 7,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": false
+}

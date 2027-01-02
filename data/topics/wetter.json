@@ -5,9 +5,9 @@
     "wetter"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2027-01-01",
-  "days_seen": 3,
-  "phase": "climbing",
+  "last_seen": "2027-01-02",
+  "days_seen": 4,
+  "phase": "holding",
   "sources_seen": [
     "google-trends"
   ],
@@ -57,6 +57,22 @@
           "url": "https://www.wetteronline.de/wetterticker/wetterticker-das-neue-jahr-startet-mit-sturm-und-schnee--66a10610-868c-4212-800b-cba647f0b1fd",
           "rank": 1,
           "movement": "new"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "google-trends"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "google-trends",
+          "title": "wetter",
+          "url": "https://www1.wdr.de/nrw/wetter/wetter-silvester-neujahr-104.html",
+          "rank": 1,
+          "movement": "holding"
         }
       ]
     }

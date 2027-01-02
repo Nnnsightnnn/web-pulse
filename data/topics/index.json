@@ -1,42 +1,22 @@
 {
-  "generated_at": "2027-01-01T06:15:34.043Z",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T06:15:39.024Z",
+  "date": "2027-01-02",
   "topics": [
-    {
-      "id": "the-last-shelf-a-project-to-decentralize-anna-s-archive",
-      "name": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "aliases": [
-        "The Last Shelf – A Project to Decentralize Anna's Archive"
-      ],
-      "phase": "new",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51137492",
-      "summary": "The Last Shelf is a free, open-source desktop app that lets volunteers search a catalog of shadow-library books and papers and lend disk space to keep the torrents that hold them available.",
-      "why_now": "The project reached Hacker News about two weeks after Anna's Archive, a large shadow-library search engine, went offline on 16 December 2026. Its operators said they were locked out of their servers by what appeared to be an enforcement action; when TorrentFreak reported it, no one had claimed responsibility.",
-      "researched_at": "2027-01-01T07:36:04.665Z",
-      "needs_research": false
-    },
     {
       "id": "wetter",
       "name": "wetter",
       "aliases": [
         "wetter"
       ],
-      "phase": "climbing",
+      "phase": "holding",
       "first_seen": "2026-11-20",
-      "last_seen": "2027-01-01",
-      "days_seen": 3,
+      "last_seen": "2027-01-02",
+      "days_seen": 4,
       "sources_seen": [
         "google-trends"
       ],
       "signal": 0.8,
-      "url": "https://www.wetteronline.de/wetterticker/wetterticker-das-neue-jahr-startet-mit-sturm-und-schnee--66a10610-868c-4212-800b-cba647f0b1fd",
+      "url": "https://www1.wdr.de/nrw/wetter/wetter-silvester-neujahr-104.html",
       "summary": "Wetter is German for weather. Germany's national weather service, the DWD, is warning that a storm low will cross the country from west to east on New Year's Day, with gales in the south and heavy snow in the hills.",
       "why_now": "The DWD's warning report for 1 January 2027 expects the storm to peak in the evening and the first half of the night, then ease during the night into Saturday.",
       "researched_at": "2027-01-01T07:36:04.709Z",
@@ -51,8 +31,8 @@
       ],
       "phase": "holding",
       "first_seen": "2026-11-15",
-      "last_seen": "2027-01-01",
-      "days_seen": 39,
+      "last_seen": "2027-01-02",
+      "days_seen": 40,
       "sources_seen": [
         "wikipedia"
       ],
@@ -64,6 +44,26 @@
       "needs_research": false
     },
     {
+      "id": "stewart-brand-has-died",
+      "name": "Stewart Brand has died",
+      "aliases": [
+        "Stewart Brand has died"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51155532",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
       "id": "openbmb-minicpm-o-5-5",
       "name": "openbmb/MiniCPM-o-5_5",
       "aliases": [
@@ -71,13 +71,13 @@
       ],
       "phase": "holding",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "days_seen": 2,
+      "last_seen": "2027-01-02",
+      "days_seen": 3,
       "sources_seen": [
         "github",
         "huggingface"
       ],
-      "signal": 0.591,
+      "signal": 0.667,
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "summary": "MiniCPM-o 5.5 is an open-weight AI model from the OpenBMB group that takes in live video and audio while it speaks, reasons and uses software tools. It is developed by THUNLP and the company ModelBest.",
       "why_now": "The model's weights were released on 29 December 2026 under the Apache 2.0 license, six days after its API launched.",
@@ -93,8 +93,8 @@
       ],
       "phase": "holding",
       "first_seen": "2026-11-24",
-      "last_seen": "2027-01-01",
-      "days_seen": 28,
+      "last_seen": "2027-01-02",
+      "days_seen": 29,
       "sources_seen": [
         "google-trends",
         "polymarket",
@@ -109,12 +109,275 @@
       "needs_research": false
     },
     {
+      "id": "skispringen",
+      "name": "skispringen",
+      "aliases": [
+        "skispringen"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.4,
+      "url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "starcraft-ghost-full-game-restored-mostly",
+      "name": "StarCraft Ghost Full Game Restored (Mostly)",
+      "aliases": [
+        "StarCraft Ghost Full Game Restored (Mostly)"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.4,
+      "url": "https://news.ycombinator.com/item?id=51156201",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "rosario-dawson",
+      "name": "rosario dawson",
+      "aliases": [
+        "rosario dawson"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.267,
+      "url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": true
+    },
+    {
+      "id": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
+      "name": "Ask HN: What tools are you using to avoid AI lock in?",
+      "aliases": [
+        "Ask HN: What tools are you using to avoid AI lock in?"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.267,
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "mary-bell",
+      "name": "Mary Bell",
+      "aliases": [
+        "Mary Bell"
+      ],
+      "phase": "climbing",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "are-banks-open-today",
+      "name": "are banks open today",
+      "aliases": [
+        "are banks open today"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "google-trends"
+      ],
+      "signal": 0.2,
+      "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "king-2026-film",
+      "name": "King (2026 film)",
+      "aliases": [
+        "King (2026 film)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "days_seen": 10,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.16,
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
+      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
+      "researched_at": "2026-12-26T07:35:37.513Z",
+      "needs_research": false
+    },
+    {
+      "id": "werwulf",
+      "name": "Werwulf",
+      "aliases": [
+        "Werwulf"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-02",
+      "days_seen": 9,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.133,
+      "url": "https://en.wikipedia.org/wiki/Werwulf",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "journey-band",
+      "name": "Journey (band)",
+      "aliases": [
+        "Journey (band)"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.114,
+      "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "harry-potter-tv-series",
+      "name": "Harry Potter (TV series)",
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "days_seen": 8,
+      "sources_seen": [
+        "google-trends",
+        "lemmy",
+        "wikipedia",
+        "youtube"
+      ],
+      "signal": 0.1,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
+      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
+      "researched_at": "2026-12-26T07:35:48.852Z",
+      "needs_research": false
+    },
+    {
+      "id": "irandu-vaanam",
+      "name": "Irandu Vaanam",
+      "aliases": [
+        "Irandu Vaanam"
+      ],
+      "phase": "holding",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "days_seen": 5,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.089,
+      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "steve-perry",
+      "name": "Steve Perry",
+      "aliases": [
+        "Steve Perry"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.08,
+      "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "the-last-shelf-a-project-to-decentralize-anna-s-archive",
+      "name": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "aliases": [
+        "The Last Shelf – A Project to Decentralize Anna's Archive"
+      ],
+      "phase": "fading",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51137492",
+      "summary": "The Last Shelf is a free, open-source desktop app that lets volunteers search a catalog of shadow-library books and papers and lend disk space to keep the torrents that hold them available.",
+      "why_now": "The project reached Hacker News about two weeks after Anna's Archive, a large shadow-library search engine, went offline on 16 December 2026. Its operators said they were locked out of their servers by what appeared to be an enforcement action; when TorrentFreak reported it, no one had claimed responsibility.",
+      "researched_at": "2027-01-01T07:36:04.665Z",
+      "needs_research": false
+    },
+    {
       "id": "river-1-base-2-66t-parameter-open-weight-model",
       "name": "River-1-Base: 2.66T-parameter open-weight model",
       "aliases": [
         "River-1-Base: 2.66T-parameter open-weight model"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "days_seen": 1,
@@ -129,32 +392,12 @@
       "needs_research": false
     },
     {
-      "id": "king-2026-film",
-      "name": "King (2026 film)",
-      "aliases": [
-        "King (2026 film)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-16",
-      "last_seen": "2027-01-01",
-      "days_seen": 9,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "summary": "King is a Hindi-language action thriller directed by Siddharth Anand and starring Shah Rukh Khan as an assassin who trains a young woman seeking revenge. It is also the theatrical debut of Suhana Khan.",
-      "why_now": "The film opened in theatres on December 24. Trade tracker Sacnilk's figures put its first day at about 99 crore rupees gross worldwide, which Outlook India ranks as Shah Rukh Khan's third-biggest domestic opening, behind Jawan and Pathaan.",
-      "researched_at": "2026-12-26T07:35:37.513Z",
-      "needs_research": false
-    },
-    {
       "id": "squid-reveal-a-different-evolutionary-route-to-complex-nervo",
       "name": "Squid reveal a different evolutionary route to complex nervous systems",
       "aliases": [
         "Squid reveal a different evolutionary route to complex nervous systems"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "days_seen": 1,
@@ -169,32 +412,12 @@
       "needs_research": false
     },
     {
-      "id": "werwulf",
-      "name": "Werwulf",
-      "aliases": [
-        "Werwulf"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
-      "days_seen": 8,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Werwulf",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "zai-org-glm-5-4",
       "name": "zai-org/GLM-5.4",
       "aliases": [
         "zai-org/GLM-5.4"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "days_seen": 1,
@@ -210,32 +433,12 @@
       "needs_research": false
     },
     {
-      "id": "irandu-vaanam",
-      "name": "Irandu Vaanam",
-      "aliases": [
-        "Irandu Vaanam"
-      ],
-      "phase": "climbing",
-      "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
-      "days_seen": 4,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "auld-lang-syne-with-lyrics-the-most-beautiful-new-year-s-son",
       "name": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
       "aliases": [
         "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "days_seen": 1,
@@ -251,35 +454,12 @@
       "needs_research": false
     },
     {
-      "id": "harry-potter-tv-series",
-      "name": "Harry Potter (TV series)",
-      "aliases": [
-        "Harry Potter (TV series)"
-      ],
-      "phase": "holding",
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "days_seen": 7,
-      "sources_seen": [
-        "google-trends",
-        "lemmy",
-        "wikipedia",
-        "youtube"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "summary": "Harry Potter is an HBO fantasy television series developed by Francesca Gardiner from J. K. Rowling's novels. Its eight-episode first season adapts the first book, Harry Potter and the Philosopher's Stone.",
-      "why_now": "The series premiered on December 25, with its first two episodes released together on HBO Max at 3 a.m. ET. The remaining six are scheduled weekly on Sundays from January 3.",
-      "researched_at": "2026-12-26T07:35:48.852Z",
-      "needs_research": false
-    },
-    {
       "id": "dune-part-three",
       "name": "Dune: Part Three",
       "aliases": [
         "Dune: Part Three"
       ],
-      "phase": "climbing",
+      "phase": "fading",
       "first_seen": "2026-12-17",
       "last_seen": "2027-01-01",
       "days_seen": 12,
@@ -294,32 +474,12 @@
       "needs_research": false
     },
     {
-      "id": "mary-bell",
-      "name": "Mary Bell",
-      "aliases": [
-        "Mary Bell"
-      ],
-      "phase": "new",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Mary_Bell",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
       "id": "new-year-s-eve",
       "name": "New Year's Eve",
       "aliases": [
         "New Year's Eve"
       ],
-      "phase": "new",
+      "phase": "fading",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "days_seen": 1,
@@ -831,7 +991,7 @@
       "aliases": [
         "british seniors open snooker results"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -851,7 +1011,7 @@
       "aliases": [
         "Removing a fraud prevention test from Claude"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -871,7 +1031,7 @@
       "aliases": [
         "annemarie carpendale"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -891,7 +1051,7 @@
       "aliases": [
         "rm -rf /usr (2011)"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -911,7 +1071,7 @@
       "aliases": [
         "Linux man pages project is no longer maintained due to a lack of funding https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -932,7 +1092,7 @@
       "aliases": [
         "NetBSD: The operating system that refuses to retire"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -952,7 +1112,7 @@
       "aliases": [
         "betano"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -972,7 +1132,7 @@
       "aliases": [
         "unter uns"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -992,7 +1152,7 @@
       "aliases": [
         "Marco Rubio"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "days_seen": 1,
@@ -1013,7 +1173,7 @@
       "aliases": [
         "The Further Mis-Adventures of Cliff Booth"
       ],
-      "phase": "fading",
+      "phase": "closed",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29",
       "days_seen": 5,
@@ -2263,250 +2423,12 @@
       "why_now": null,
       "researched_at": null,
       "needs_research": false
-    },
-    {
-      "id": "australian-cricket-team",
-      "name": "australian cricket team",
-      "aliases": [
-        "australian cricket team"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.8,
-      "url": "https://www.cricbuzz.com/cricket-news/141400/new-zealands-reluctant-rockstars-script-a-triumph-on-their-own-terms",
-      "summary": "Australia's men's cricket team is playing a four-match home Test series against New Zealand. It trails 1-0 after losing the second Test in Adelaide by 77 runs.",
-      "why_now": "New Zealand bowled Australia out on the final day in Adelaide, with five overs remaining, for its first Test win over Australia since December 2011.",
-      "researched_at": "2026-12-22T07:35:46.415Z",
-      "needs_research": false
-    },
-    {
-      "id": "i-can-t-give-you-that-tokenizer",
-      "name": "\"I can't give you that tokenizer\"",
-      "aliases": [
-        "\"I can't give you that tokenizer\""
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=50999227",
-      "summary": "A Hacker News post linking to a shared conversation with Anthropic's Claude. Its title refers to a refusal, and the discussion is about Anthropic's plan to block Claude from helping with some AI research.",
-      "why_now": "On December 18 Anthropic said its next Opus model will decline requests on the early stage of building large language models, including tokenizers. The Hacker News post had 1,747 points and 518 comments when read.",
-      "researched_at": "2026-12-22T07:35:46.700Z",
-      "needs_research": false
-    },
-    {
-      "id": "brad-bird",
-      "name": "brad bird",
-      "aliases": [
-        "brad bird"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.4,
-      "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
-      "summary": "Brad Bird is the director of The Iron Giant, The Incredibles and Ratatouille. His new film is Ray Gunn, an animated science fiction detective story for Netflix.",
-      "why_now": "Ray Gunn began streaming on Netflix on December 18, after opening in select theaters on December 4.",
-      "researched_at": "2026-12-22T07:35:46.539Z",
-      "needs_research": false
-    },
-    {
-      "id": "deepseek-prices-may-be-causing-anthropic-to-influence-govern",
-      "name": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "aliases": [
-        "DeepSeek prices may be causing Anthropic to influence government regulations"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.4,
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "summary": "An opinion post on the blog mutable.cc arguing that cheap open models such as DeepSeek's undercut Anthropic on price, and that Anthropic is backing AI regulation in response. The motive is the author's interpretation, not an established fact.",
-      "why_now": "The December 20 post reached Hacker News, where it had 484 points and 187 comments when read. It follows Anthropic's announcement that its next Opus model will block research on pretraining, the first stage of building large language models.",
-      "researched_at": "2026-12-22T07:35:46.620Z",
-      "needs_research": false
-    },
-    {
-      "id": "broncos-schedule",
-      "name": "broncos schedule",
-      "aliases": [
-        "broncos schedule"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.nfl.com/videos/devin-jason-mccourty-join-peyton-and-eli-manningcast",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "kimi-k3-2-flash",
-      "name": "Kimi K3.2 Flash",
-      "aliases": [
-        "Kimi K3.2 Flash"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.267,
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "lance-henriksen",
-      "name": "lance henriksen",
-      "aliases": [
-        "lance henriksen",
-        "Lance Henriksen"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days_seen": 2,
-      "sources_seen": [
-        "google-trends",
-        "wikipedia"
-      ],
-      "signal": 0.267,
-      "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "steelers-schedule",
-      "name": "steelers schedule",
-      "aliases": [
-        "steelers schedule"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.2,
-      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "avengers-secret-wars",
-      "name": "Avengers: Secret Wars",
-      "aliases": [
-        "Avengers: Secret Wars"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
-      "days_seen": 6,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.133,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "killing-of-jonbene-t-ramsey",
-      "name": "Killing of JonBenét Ramsey",
-      "aliases": [
-        "Killing of JonBenét Ramsey"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-22",
-      "days_seen": 12,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.114,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "nick-cannon",
-      "name": "Nick Cannon",
-      "aliases": [
-        "Nick Cannon"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "wikipedia"
-      ],
-      "signal": 0.089,
-      "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
-    },
-    {
-      "id": "winter-solstice",
-      "name": "Winter solstice",
-      "aliases": [
-        "Winter solstice"
-      ],
-      "phase": "closed",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days_seen": 1,
-      "sources_seen": [
-        "mastodon-trending",
-        "wikipedia"
-      ],
-      "signal": 0.087,
-      "url": "https://en.wikipedia.org/wiki/Winter_solstice",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": false
     }
   ],
-  "research_queue": []
+  "research_queue": [
+    "stewart-brand-has-died",
+    "skispringen",
+    "starcraft-ghost-full-game-restored-mostly",
+    "rosario-dawson"
+  ]
 }

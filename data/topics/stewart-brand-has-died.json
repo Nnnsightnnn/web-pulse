@@ -1,0 +1,35 @@
+{
+  "id": "stewart-brand-has-died",
+  "name": "Stewart Brand has died",
+  "aliases": [
+    "Stewart Brand has died"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "days_seen": 1,
+  "phase": "new",
+  "sources_seen": [
+    "hackernews"
+  ],
+  "timeline": [
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Stewart Brand has died",
+          "url": "https://news.ycombinator.com/item?id=51155532",
+          "rank": 1,
+          "movement": "new"
+        }
+      ]
+    }
+  ],
+  "explainer": null,
+  "explainer_history": [],
+  "needs_research": true
+}

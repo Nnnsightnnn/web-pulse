@@ -1,0 +1,365 @@
+{
+  "source": "google-trends",
+  "label": "Google Trends — trending searches",
+  "fetched_at": "2027-01-02T06:15:36.742Z",
+  "countries": [
+    "US",
+    "GB",
+    "IN",
+    "JP",
+    "BR",
+    "DE"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "wetter",
+      "geos": [
+        "DE"
+      ],
+      "traffic_estimate": 20000,
+      "news_title": "Schnee und Sturmböen im neuen Jahr: Winter meldet sich in NRW zurück",
+      "news_url": "https://www1.wdr.de/nrw/wetter/wetter-silvester-neujahr-104.html",
+      "news_source": "WDR",
+      "days_on": 2,
+      "prior_rank": 1,
+      "movement": "holding"
+    },
+    {
+      "rank": 2,
+      "title": "skispringen",
+      "geos": [
+        "DE"
+      ],
+      "traffic_estimate": 20000,
+      "news_title": "Vierschanzentournee: Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch",
+      "news_url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
+      "news_source": "sportschau.de",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 3,
+      "title": "rosario dawson",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "Star Wars: Ahsoka Season 2 - Final Trailer Revealed",
+      "news_url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+      "news_source": "StarWars.com",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 4,
+      "title": "are banks open today",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "Bank holiday today: Are banks open or closed on January 1?",
+      "news_url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+      "news_source": "The Hindu",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 5,
+      "title": "さんまのまんま",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "さんまと口論 女優が飲んでたワインを顔面にバシャッ…戦慄のスタジオで衝撃展開「さんまのまんま」過去の名場面を陣内智則が振り返る（デイリースポーツ）",
+      "news_url": "https://news.yahoo.co.jp/articles/967ce1840ce0ef0e0ac5c28e7c54d2f740d0b022",
+      "news_source": "Yahoo!ニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 6,
+      "title": "箱根 駅伝 メンバー 変更",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "Q.「箱根駅伝」で補欠だったエースが当日にメンバーに入っていて驚きました。ずるくないですか？ ライバルに作戦を隠すためでしょうか？（THE ANSWER）",
+      "news_url": "https://news.yahoo.co.jp/articles/979fa8edcc565c3b179fd82a7683654c4e25b6e4",
+      "news_source": "Yahoo!ニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 7,
+      "title": "dカード ポイント還元率",
+      "geos": [
+        "JP"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "ドコモの「dカード」、ポイント還元率が半減へ 1月4日から",
+      "news_url": "https://news.yahoo.co.jp/articles/b2df9989409671731576b6ab3aafb49753fd3607",
+      "news_source": "Yahoo!ニュース",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 8,
+      "title": "a noite estrelada",
+      "geos": [
+        "BR"
+      ],
+      "traffic_estimate": 2000,
+      "news_title": "Manifestante joga tinta sobre 'A Noite Estrelada', de Van Gogh, no MoMA; veja",
+      "news_url": "https://www1.folha.uol.com.br/ilustrada/2027/01/manifestante-joga-tinta-vermelha-sobre-a-noite-estrelada-de-van-gogh-no-moma-veja.shtml",
+      "news_source": "Folha de S.Paulo",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 9,
+      "title": "superbad",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
+      "news_url": "https://people.com/hilary-duff-reveals-most-emotional-part-of-her-year-ahead-of-new-years-rockin-eve-performance-exclusive-12391124",
+      "news_source": "People.com",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 10,
+      "title": "chris evans",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Chris Evans Shares the Biggest Way the Holidays Have Changed Since Welcoming Daughter Alma (Exclusive)",
+      "news_url": "https://people.com/chris-evans-holidays-changed-since-welcoming-daughter-alma-exclusive-12427372",
+      "news_source": "People.com",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 11,
+      "title": "fundraiser",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "The final prize: Christian Brothers Academy holds last Corvette raffle fundraiser after 36 years",
+      "news_url": "https://www.localsyr.com/news/local-news/final-cba-corvette-fundraiser-after-36-years/",
+      "news_source": "WSYR",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 12,
+      "title": "paul george",
+      "geos": [
+        "BR"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
+      "news_url": "http://africa.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight",
+      "news_source": "ESPN",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 13,
+      "title": "santi aldama",
+      "geos": [
+        "BR"
+      ],
+      "traffic_estimate": 1000,
+      "news_title": "Mavericks Face Rockets With Six Key Players Sidelined",
+      "news_url": "https://cwibc.co.id/en/mavericks-rockets-injury-report-january",
+      "news_source": "cwibc.co.id",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 14,
+      "title": "in a world full of zombies i'm the only one who doesn't get attacked",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "The Winter 2027 Anime Preview Guide - I am the only one who is not attacked in the world filled with zombies - 18+",
+      "news_url": "https://www.animenewsnetwork.com/preview-guide/2027/winter/i-am-the-only-one-who-is-not-attacked-in-the-world-filled-with-zombies-18/.244935",
+      "news_source": "Anime News Network",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 15,
+      "title": "phoenix weather",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Massive California storm heads toward Arizona",
+      "news_url": "https://www.fox10phoenix.com/video/fmc-8lyp1571zezows1s",
+      "news_source": "FOX 10 Phoenix",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 16,
+      "title": "heath ledger",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Heath Ledger Signed His Will at 24 and Left Everything to His Parents and Sisters. His Daughter Was Born Two Years Later, and He Never Changed It",
+      "news_url": "https://finance.yahoo.com/small-business/articles/heath-ledger-signed-24-left-102812649.html",
+      "news_source": "Yahoo Finance",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 17,
+      "title": "holger rune",
+      "geos": [
+        "US"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Exclusive: Holger Rune Is the Face of Fila’s Tennis Comeback",
+      "news_url": "https://www.hard-court.com/p/holger-rune-fila",
+      "news_source": "Hard Court | Jessica Schiffer",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 18,
+      "title": "news headlines",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Five-day blackouts in power grid crisis plan",
+      "news_url": "https://www.telegraph.co.uk/politics/2026/12/31/five-day-blackouts-in-power-grid-crisis-plan/",
+      "news_source": "The Telegraph",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 19,
+      "title": "jazz vs celtics",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Boston Celtics vs Utah Jazz Prediction, Picks & Odds | NBA Friday",
+      "news_url": "https://www.sportsgambler.com/betting-tips/basketball/boston-celtics-vs-utah-jazz-prediction-odds-6020084/",
+      "news_source": "Sportsgambler",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 20,
+      "title": "blue light card cyber attack",
+      "geos": [
+        "GB"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Swindon hospital and Bath clinic hit by cyber incident",
+      "news_url": "https://www.bbc.co.uk/news/articles/c6rmm38eek9wo",
+      "news_source": "BBC",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 21,
+      "title": "കലണ്ടര്",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "‘ഇഎംഎസിന്റെ ജന്മദിനം കലണ്ടറിലില്ലേ? ഹിന്ദുക്കളുടെ വിശേഷദിനം ഉൾപ്പെടുത്തുന്നതിൽ CPM ഭ്രാന്തുപിടിക്കുന്നതെന്തിന്?’ | സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: നിലപാട് വ്യക്തമാക്കി ബിജ",
+      "news_url": "https://www.mathrubhumi.com/news/kerala/bjp-defends-ayodhya-pran-pratishtha-government-calendar-yewp7735",
+      "news_source": "Mathrubhumi",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 22,
+      "title": "ராசி பலன்",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "மீனம் - இன்றைய ராசி பலன் (02.01.2027)",
+      "news_url": "https://www.dinamani.com/astrology/daily-predictions/2027/Jan/01/daily-predictions-4513",
+      "news_source": "DinaMani",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 23,
+      "title": "केन्द्रीय अन्वेषण ब्यूरो",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "",
+      "news_url": "",
+      "news_source": "",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 24,
+      "title": "बॉर्डर-गावस्कर ट्रॉफी",
+      "geos": [
+        "IN"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "'AUS को हराने के लिए क्या लगेगा... याद है न', BGT से पहले टीम इंडिया को 'कोच' गावस्कर की 'क्लास', गंभीर कहां 'गायब'?",
+      "news_url": "https://www.aajtak.in/sports/cricket/story/team-india-bgt-preparation-sunil-gavaskar-coaching-class-gautam-gambhir-bmsp-dskc-2735497-2026-12-31",
+      "news_source": "AajTak",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    },
+    {
+      "rank": 25,
+      "title": "marcus sasser",
+      "geos": [
+        "BR"
+      ],
+      "traffic_estimate": 500,
+      "news_title": "Is more Myron Gardner needed in the Heat’s rotation? ‘He can be the heart and soul of a unit’",
+      "news_url": "https://www.miamiherald.com/sports/nba/miami-heat/article318807960.html",
+      "news_source": "Miami Herald",
+      "days_on": 1,
+      "prior_rank": null,
+      "movement": "new"
+    }
+  ]
+}

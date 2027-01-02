@@ -5,8 +5,8 @@
     "Harry Potter (TV series)"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2027-01-01",
-  "days_seen": 7,
+  "last_seen": "2027-01-02",
+  "days_seen": 8,
   "phase": "holding",
   "sources_seen": [
     "google-trends",
@@ -163,6 +163,22 @@
           "title": "Harry Potter (TV series)",
           "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
           "rank": 7,
+          "movement": "holding"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "sources": [
+        "wikipedia"
+      ],
+      "signal": 0.1,
+      "items": [
+        {
+          "source": "wikipedia",
+          "title": "Harry Potter (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "rank": 8,
           "movement": "holding"
         }
       ]
