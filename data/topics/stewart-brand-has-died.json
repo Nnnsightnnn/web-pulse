@@ -29,7 +29,30 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Stewart Brand, the creator of the Whole Earth Catalog and a figure behind the early online community The WELL, has died in Petaluma, California, at age 88.",
+    "why_now": "The Los Angeles Times reported that he died on Friday, January 1. His wife told the New York Times that the cause was idiopathic pulmonary fibrosis, a lung disease. The New York Times obituary went to the top of Hacker News.",
+    "background": [
+      "Brand was born on December 14, 1938, in Rockford, Illinois. He studied biology at Stanford and then served in the Army, where he trained as a photographer.",
+      "The Whole Earth Catalog opened with the line \"We are as gods and might as well get good at it.\" It won the National Book Award in 1971 and stopped regular publication in 1972.",
+      "His later projects included the Long Now Foundation, which is building a 10,000-year clock inside a mountain in Texas with $42 million from Jeff Bezos, and Revive & Restore, a nonprofit that works on bringing back lost species."
+    ],
+    "sources": [
+      {
+        "url": "https://dnyuz.com/2027/01/02/stewart-brand-visionary-futurist-whose-whole-earth-catalog-inspired-a-generation-dies/",
+        "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies (Los Angeles Times, via DNYUZ)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51155532",
+        "title": "Stewart Brand has died (Hacker News discussion)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      }
+    ],
+    "researched_at": "2027-01-02T07:35:47.395Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

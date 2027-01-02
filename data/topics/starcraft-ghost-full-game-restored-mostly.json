@@ -29,7 +29,40 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "StarCraft: Ghost Restored is a fan project that makes Blizzard's cancelled stealth shooter playable in a web browser. It is partly a reconstruction, not a recovered finished game.",
+    "why_now": "The project was published on January 2 and reached the Hacker News front page. It runs from title screen to credits, combining seven levels that survived in a leaked 2004 Xbox development build with 33 lost levels rebuilt from fragments, each marked as known or guessed.",
+    "background": [
+      "The author says Anthropic's Claude wrote most of the code and the captions that fill gaps in the story, while the art, music, sound and voices come from the 2004 build. Known problems include some dark rooms and cameras that get stuck.",
+      "Blizzard announced StarCraft: Ghost in September 2002 with Nihilistic Software as co-developer. After repeated delays it was postponed indefinitely in March 2006, and Blizzard's president confirmed the cancellation in 2014. Development build files leaked in February 2020.",
+      "Neither Blizzard nor Microsoft had commented on the restoration when VGTimes covered it, and how long it will stay available is unclear."
+    ],
+    "sources": [
+      {
+        "url": "https://vgtimes.com/gaming-news/179228-starcraft-ghost-fan-restoration-playable-in-browser-33-rebuilt-levels.html",
+        "title": "StarCraft: Ghost Fan Restoration Is Now Playable in Your Browser With 33 Rebuilt Levels",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://ghost.hack.build",
+        "title": "StarCraft: Ghost, May 2004 build (project page)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51156201",
+        "title": "StarCraft Ghost Full Game Restored (Mostly) (Hacker News discussion)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/StarCraft:_Ghost",
+        "title": "StarCraft: Ghost (Wikipedia)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      }
+    ],
+    "researched_at": "2027-01-02T07:35:47.481Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

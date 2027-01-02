@@ -29,7 +29,35 @@
       ]
     }
   ],
-  "explainer": null,
+  "explainer": {
+    "summary": "Skispringen is German for ski jumping. Interest centers on the Four Hills Tournament (Vierschanzentournee), a four-stop event in Germany and Austria decided by total points.",
+    "why_now": "Gregor Deschwanden of Switzerland won the New Year's Day event in Garmisch-Partenkirchen, ahead of Jan Hörl of Austria and Marius Lindvik of Norway. Strong, shifting wind and a worsening forecast led the jury to stop after one round, and that round stood as the final result.",
+    "background": [
+      "Lindvik leads the men's standings after two of four events with 455.5 points, ahead of Deschwanden on 429.4 and Stephan Embacher of Austria on 426.7. Domen Prevc of Slovenia was caught by the wind, finished 25th and dropped to fourth overall.",
+      "Andreas Wellinger was the best German in seventh. Luca Roth was 12th and Lasse Deimel 13th on his World Cup debut.",
+      "This is the 75th men's edition, and the first season in which women have a full tournament on the same four hills. The men jump next in Innsbruck on January 3 and finish in Bischofshofen on January 6."
+    ],
+    "sources": [
+      {
+        "url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
+        "title": "Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch (Sportschau)",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://www.skispringen.com/gesamtwertung/vierschanzentournee-20262027-maenner/",
+        "title": "Gesamtwertung Vierschanzentournee 2026/2027: aktueller Stand der Männer",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      },
+      {
+        "url": "https://wannistskispringen.de/vierschanzentournee/",
+        "title": "Vierschanzentournee 2026/27: Termine, Ergebnisse, TV",
+        "fetched_at": "2027-01-02T07:35:47Z"
+      }
+    ],
+    "researched_at": "2027-01-02T07:35:47.439Z",
+    "phase_at_research": "new",
+    "engine": "ai"
+  },
   "explainer_history": [],
-  "needs_research": true
+  "needs_research": false
 }

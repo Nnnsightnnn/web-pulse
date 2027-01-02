@@ -3,6 +3,26 @@
   "date": "2027-01-02",
   "topics": [
     {
+      "id": "stewart-brand-has-died",
+      "name": "Stewart Brand has died",
+      "aliases": [
+        "Stewart Brand has died"
+      ],
+      "phase": "new",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "days_seen": 1,
+      "sources_seen": [
+        "hackernews"
+      ],
+      "signal": 0.8,
+      "url": "https://news.ycombinator.com/item?id=51155532",
+      "summary": "Stewart Brand, the creator of the Whole Earth Catalog and a figure behind the early online community The WELL, has died in Petaluma, California, at age 88.",
+      "why_now": "The Los Angeles Times reported that he died on Friday, January 1. His wife told the New York Times that the cause was idiopathic pulmonary fibrosis, a lung disease. The New York Times obituary went to the top of Hacker News.",
+      "researched_at": "2027-01-02T07:35:47.395Z",
+      "needs_research": false
+    },
+    {
       "id": "wetter",
       "name": "wetter",
       "aliases": [
@@ -42,26 +62,6 @@
       "why_now": "There is no sign of a news event behind it. The page has been a fixture of the most-read lists all year, and analysts who study Wikipedia traffic suspect much of that is automated rather than human reading, though this has not been proven.",
       "researched_at": "2026-12-28T07:35:56.973Z",
       "needs_research": false
-    },
-    {
-      "id": "stewart-brand-has-died",
-      "name": "Stewart Brand has died",
-      "aliases": [
-        "Stewart Brand has died"
-      ],
-      "phase": "new",
-      "first_seen": "2027-01-02",
-      "last_seen": "2027-01-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "hackernews"
-      ],
-      "signal": 0.8,
-      "url": "https://news.ycombinator.com/item?id=51155532",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
     },
     {
       "id": "openbmb-minicpm-o-5-5",
@@ -123,10 +123,10 @@
       ],
       "signal": 0.4,
       "url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "Skispringen is German for ski jumping. Interest centers on the Four Hills Tournament (Vierschanzentournee), a four-stop event in Germany and Austria decided by total points.",
+      "why_now": "Gregor Deschwanden of Switzerland won the New Year's Day event in Garmisch-Partenkirchen, ahead of Jan Hörl of Austria and Marius Lindvik of Norway. Strong, shifting wind and a worsening forecast led the jury to stop after one round, and that round stood as the final result.",
+      "researched_at": "2027-01-02T07:35:47.439Z",
+      "needs_research": false
     },
     {
       "id": "starcraft-ghost-full-game-restored-mostly",
@@ -143,30 +143,10 @@
       ],
       "signal": 0.4,
       "url": "https://news.ycombinator.com/item?id=51156201",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
-    },
-    {
-      "id": "rosario-dawson",
-      "name": "rosario dawson",
-      "aliases": [
-        "rosario dawson"
-      ],
-      "phase": "new",
-      "first_seen": "2027-01-02",
-      "last_seen": "2027-01-02",
-      "days_seen": 1,
-      "sources_seen": [
-        "google-trends"
-      ],
-      "signal": 0.267,
-      "url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
-      "needs_research": true
+      "summary": "StarCraft: Ghost Restored is a fan project that makes Blizzard's cancelled stealth shooter playable in a web browser. It is partly a reconstruction, not a recovered finished game.",
+      "why_now": "The project was published on January 2 and reached the Hacker News front page. It runs from title screen to credits, combining seven levels that survived in a leaked 2004 Xbox development build with 33 lost levels rebuilt from fragments, each marked as known or guessed.",
+      "researched_at": "2027-01-02T07:35:47.481Z",
+      "needs_research": false
     },
     {
       "id": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
@@ -189,23 +169,23 @@
       "needs_research": false
     },
     {
-      "id": "mary-bell",
-      "name": "Mary Bell",
+      "id": "rosario-dawson",
+      "name": "rosario dawson",
       "aliases": [
-        "Mary Bell"
+        "rosario dawson"
       ],
-      "phase": "climbing",
-      "first_seen": "2027-01-01",
+      "phase": "new",
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "days_seen": 2,
+      "days_seen": 1,
       "sources_seen": [
-        "wikipedia"
+        "google-trends"
       ],
-      "signal": 0.2,
-      "url": "https://en.wikipedia.org/wiki/Mary_Bell",
-      "summary": null,
-      "why_now": null,
-      "researched_at": null,
+      "signal": 0.267,
+      "url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+      "summary": "Rosario Dawson is the actor who plays Ahsoka Tano in the Star Wars series Ahsoka, which returns to Disney+ for a second season on January 20, 2027.",
+      "why_now": "The final trailer for season 2 premiered on December 31 during Dick Clark's New Year's Rockin' Eve. It shows Ahsoka confessing that she is tempted to stray from the light side, alongside Hayden Christensen's Anakin Skywalker.",
+      "researched_at": "2027-01-02T07:35:47.524Z",
       "needs_research": false
     },
     {
@@ -223,6 +203,26 @@
       ],
       "signal": 0.2,
       "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+      "summary": null,
+      "why_now": null,
+      "researched_at": null,
+      "needs_research": false
+    },
+    {
+      "id": "mary-bell",
+      "name": "Mary Bell",
+      "aliases": [
+        "Mary Bell"
+      ],
+      "phase": "climbing",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "days_seen": 2,
+      "sources_seen": [
+        "wikipedia"
+      ],
+      "signal": 0.2,
+      "url": "https://en.wikipedia.org/wiki/Mary_Bell",
       "summary": null,
       "why_now": null,
       "researched_at": null,
@@ -2425,10 +2425,5 @@
       "needs_research": false
     }
   ],
-  "research_queue": [
-    "stewart-brand-has-died",
-    "skispringen",
-    "starcraft-ghost-full-game-restored-mostly",
-    "rosario-dawson"
-  ]
+  "research_queue": []
 }
